@@ -27,6 +27,8 @@ import AddPictograms from 'containers/AddPictograms/Loadable'
 import PictogramView from 'containers/PictogramView'
 import WorldLocationsView from 'containers/WorldLocationsView/Loadable'
 import PublicIcon from '@material-ui/icons/Public'
+import SharedActivitiesIcon from '@material-ui/icons/Extension'
+import SharedActivitiesView from 'containers/SharedActivitiesView/Loadable'
 
 import { userIsAuthenticatedRedir, userIsAdminRedir, userIsTranslatorRedir } from 'utils/auth'
 
@@ -47,6 +49,7 @@ const AuthCategoriesView = userIsAuthenticatedRedir(userIsTranslatorRedir(Catego
 const AuthPictogramsView = userIsAuthenticatedRedir(userIsTranslatorRedir(PictogramsView))
 const AuthPictogramView = userIsAuthenticatedRedir(userIsTranslatorRedir(PictogramView))
 const AuthWorldLocationsView = userIsAuthenticatedRedir(userIsAdminRedir(WorldLocationsView))
+const AuthSharedActivitiesView = userIsAuthenticatedRedir(userIsAdminRedir(SharedActivitiesView))
 // const AuthUsersView = userIsAuthenticatedRedir(UsersView)
 // using sagas instead of redux-auth:
 // const AuthSigninView = userIsNotAuthenticatedRedir(SigninView)
@@ -127,6 +130,13 @@ const sidebarRoutes = [
     icon: PublicIcon,
     isSidebar: true,
     component: AuthWorldLocationsView,
+  },
+  {
+    path: '/shared-activities',
+    title: <FormattedMessage {...messages.sharedActivities} />,
+    icon: SharedActivitiesIcon,
+    isSidebar: true,
+    component: AuthSharedActivitiesView,
   },
   {
     path: '/pictograms/search/:searchText',

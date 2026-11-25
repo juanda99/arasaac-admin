@@ -50,4 +50,8 @@ export default defineMessages({
     id: 'arasaacadmin.components.Sidebar.menu.worldLocations',
     defaultMessage: 'ARASAAC in the World',
   },
+  sharedActivities: {
+    id: 'arasaacadmin.components.Sidebar.menu.sharedActivities',
+    defaultMessage: 'Shared activities',
+  },
 })

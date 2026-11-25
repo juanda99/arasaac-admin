@@ -84,11 +84,7 @@ const api = {
       search: search || undefined,
       _t: Date.now(),
     })
-    return callApi(
-      `${PRIVATE_API_ROOT}/world${query ? `?${query}` : ''}`,
-      { config: { cache: 'no-store' } },
-      token,
-    )
+    return callApi(`${PRIVATE_API_ROOT}/world${query ? `?${query}` : ''}`, { config: { cache: 'no-store' } }, token)
   },
   WORLD_LOCATION_REQUEST: ({ id, token }) => callApi(`${PRIVATE_API_ROOT}/world/${id}`, null, token),
   WORLD_LOCATION_CREATE_REQUEST: ({ data, token }) => {
@@ -119,6 +115,33 @@ const api = {
       token,
     )
   },
+  // ARActivities shared links (moderation)
+  SHARES_ADMIN_REQUEST: ({ token, status, q, generator, sort, page, limit } = {}) => {
+    const query = qs.stringify({
+      status: status || undefined,
+      q: q || undefined,
+      generator: generator || undefined,
+      sort: sort || undefined,
+      page: page || undefined,
+      limit: limit || undefined,
+      _t: Date.now(),
+    })
+    return callApi(`${PRIVATE_API_ROOT}/shares/admin?${query}`, { config: { cache: 'no-store' } }, token)
+  },
+  SHARE_UPDATE_REQUEST: ({ id, data, token }) =>
+    callApi(
+      `${PRIVATE_API_ROOT}/shares/${id}`,
+      {
+        config: {
+          method: 'PATCH',
+          body: JSON.stringify(data),
+          headers: { 'Content-Type': 'application/json' },
+        },
+      },
+      token,
+    ),
+  SHARE_DELETE_REQUEST: ({ id, token }) =>
+    callApi(`${PRIVATE_API_ROOT}/shares/${id}`, { config: { method: 'DELETE' } }, token),
   WORLD_LOCATION_DELETE_REQUEST: ({ id, token }) =>
     callApi(
       `${PRIVATE_API_ROOT}/world/${id}`,
