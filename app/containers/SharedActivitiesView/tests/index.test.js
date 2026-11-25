@@ -52,7 +52,7 @@ const page = (items, extra = {}) => ({
   total: items.length,
   page: 1,
   limit: 25,
-  counts: { all: 5, reported: 1, hidden: 1, listed: 3 },
+  counts: { all: 5, reported: 1, hidden: 1, featured: 1, listed: 3 },
   items,
   ...extra,
 })
@@ -87,7 +87,7 @@ describe('<SharedActivitiesView />', () => {
       limit: 25,
     })
     expect(wrapper.state('items')).toEqual([reported])
-    expect(wrapper.state('counts')).toEqual({ all: 5, reported: 1, hidden: 1, listed: 3 })
+    expect(wrapper.state('counts')).toEqual({ all: 5, reported: 1, hidden: 1, featured: 1, listed: 3 })
     expect(wrapper.find('[data-test="share-row"]').length).toBe(1)
   })
 
@@ -235,6 +235,46 @@ describe('<SharedActivitiesView />', () => {
     resolveFirst(page([reported]))
     await Promise.resolve()
     expect(wrapper.state('items')).toEqual([hiddenItem])
+  })
+
+  it('features a published activity and removes it from featured', async () => {
+    const wrapper = await mount()
+    expect(wrapper.find('[data-test="featured-chip"]').length).toBe(0)
+    await wrapper.instance().handleToggleFeatured(reported)
+    expect(api.SHARE_UPDATE_REQUEST).toHaveBeenCalledWith({
+      id: 'Ab3xK9pQ',
+      data: { featured: true },
+      token: 'test_token',
+    })
+    expect(wrapper.state('snackbar')).toBe('Activity featured')
+    await wrapper.instance().handleToggleFeatured({ ...reported, featured: true })
+    expect(api.SHARE_UPDATE_REQUEST).toHaveBeenLastCalledWith({
+      id: 'Ab3xK9pQ',
+      data: { featured: false },
+      token: 'test_token',
+    })
+    expect(wrapper.state('snackbar')).toBe('Activity no longer featured')
+  })
+
+  it('shows the featured label, and only lets feature activities in the search', async () => {
+    api.SHARES_ADMIN_REQUEST.mockResolvedValue(
+      page([{ ...reported, featured: true }, { ...hiddenItem, listed: false }]),
+    )
+    const wrapper = await mount()
+    expect(wrapper.find('[data-test="featured-chip"]').length).toBe(1)
+    const stars = wrapper.find('[data-test="feature"]')
+    expect(stars.at(0).prop('disabled')).toBe(false)
+    expect(stars.at(1).prop('disabled')).toBe(true)
+  })
+
+  it('has a featured tab with its own empty message', async () => {
+    api.SHARES_ADMIN_REQUEST.mockResolvedValue(page([]))
+    const wrapper = await mount()
+    wrapper.instance().handleTabChange(null, TABS.indexOf('featured'))
+    expect(lastRequest()).toMatchObject({ status: 'featured', page: 1 })
+    await wrapper.instance().fetchShares()
+    wrapper.update()
+    expect(wrapper.find('[data-test="empty"]').html()).toContain('No featured activities yet')
   })
 })
 

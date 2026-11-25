@@ -37,6 +37,8 @@ import VisibilityOffIcon from '@material-ui/icons/VisibilityOff'
 import DoneAllIcon from '@material-ui/icons/DoneAll'
 import DeleteIcon from '@material-ui/icons/Delete'
 import FlagIcon from '@material-ui/icons/Flag'
+import StarIcon from '@material-ui/icons/Star'
+import StarBorderIcon from '@material-ui/icons/StarBorder'
 
 import View from 'components/View'
 import api from 'services'
@@ -44,7 +46,7 @@ import { makeSelectHasUser } from 'containers/App/selectors'
 import messages from './messages'
 
 // Tabs, in order: the status filter of private-api /shares/admin
-export const TABS = ['reported', 'hidden', 'listed', 'all']
+export const TABS = ['reported', 'hidden', 'featured', 'listed', 'all']
 export const SORTS = [
   { value: 'recent', messageKey: 'sortRecent' },
   { value: 'reports', messageKey: 'sortReports' },
@@ -132,7 +134,7 @@ export class SharedActivitiesView extends PureComponent {
       rowsPerPage: 25,
       items: [],
       total: 0,
-      counts: { all: 0, reported: 0, hidden: 0, listed: 0 },
+      counts: { all: 0, reported: 0, hidden: 0, featured: 0, listed: 0 },
       loading: false,
       error: false,
       expanded: {},
@@ -224,6 +226,9 @@ export class SharedActivitiesView extends PureComponent {
 
   handleDismiss = item => this.moderate(item, { dismissReports: true }, 'dismissedOk')
 
+  handleToggleFeatured = item =>
+    this.moderate(item, { featured: !item.featured }, item.featured ? 'unfeaturedOk' : 'featuredOk')
+
   handleAskDelete = item => this.setState({ toDelete: item })
 
   handleCancelDelete = () => this.setState({ toDelete: null })
@@ -260,10 +265,20 @@ export class SharedActivitiesView extends PureComponent {
     } else {
       chip = <Chip size="small" style={styles.chipUnlisted} label={formatMessage(messages.statusUnlisted)} />
     }
+    const featured = item.featured ? (
+      <Chip
+        size="small"
+        icon={<StarIcon style={{ color: '#f9a825' }} />}
+        style={{ ...styles.chipListed, marginLeft: '4px' }}
+        label={formatMessage(messages.statusFeatured)}
+        data-test="featured-chip"
+      />
+    ) : null
     const moderation = item.moderation && MODERATION_MESSAGES[item.moderation.action]
     return (
       <Fragment>
         {chip}
+        {featured}
         {moderation && (
           <div style={{ ...styles.small, marginTop: '4px' }} data-test="moderation">
             {formatMessage(messages[moderation], {
@@ -315,6 +330,11 @@ export class SharedActivitiesView extends PureComponent {
     const { expanded, busyId } = this.state
     const busy = busyId === item.id
     const canDismiss = item.reportsCount > 0 && !item.hidden
+    // Featuring only makes sense for activities shown in the public search
+    const canFeature = item.featured || (item.listed && !item.hidden)
+    let featureTitle = messages.feature
+    if (item.featured) featureTitle = messages.unfeature
+    else if (!canFeature) featureTitle = messages.featureOnlyListed
     const title = item.title || formatMessage(messages.untitled)
     const openUrl = `${item.url}?edit`
     const author = item.author || {}
@@ -402,6 +422,19 @@ export class SharedActivitiesView extends PureComponent {
                   </span>
                 </Tooltip>
               )}
+              <Tooltip title={formatMessage(featureTitle)}>
+                <span>
+                  <IconButton
+                    size="small"
+                    onClick={() => this.handleToggleFeatured(item)}
+                    disabled={busy || !canFeature}
+                    style={item.featured ? { color: '#f9a825' } : undefined}
+                    data-test="feature"
+                  >
+                    {item.featured ? <StarIcon fontSize="small" /> : <StarBorderIcon fontSize="small" />}
+                  </IconButton>
+                </span>
+              </Tooltip>
               <Tooltip title={formatMessage(messages.delete)}>
                 <span>
                   <IconButton
@@ -448,7 +481,14 @@ export class SharedActivitiesView extends PureComponent {
       return (
         <div style={{ textAlign: 'center', padding: '40px' }} data-test="empty">
           <Typography color="textSecondary">
-            {formatMessage(TABS[tab] === 'reported' ? messages.emptyReported : messages.empty)}
+            {formatMessage(
+              // eslint-disable-next-line no-nested-ternary
+              TABS[tab] === 'reported'
+                ? messages.emptyReported
+                : TABS[tab] === 'featured'
+                  ? messages.emptyFeatured
+                  : messages.empty,
+            )}
           </Typography>
         </div>
       )
@@ -562,6 +602,7 @@ export class SharedActivitiesView extends PureComponent {
           <Tabs value={tab} onChange={this.handleTabChange} indicatorColor="primary" textColor="primary">
             <Tab label={tabLabel('reportedTab', counts.reported, 'secondary')} />
             <Tab label={tabLabel('hiddenTab', counts.hidden, 'default')} />
+            <Tab label={tabLabel('featuredTab', counts.featured, 'default')} />
             <Tab label={tabLabel('listedTab', counts.listed, 'default')} />
             <Tab label={tabLabel('allTab', counts.all, 'default')} />
           </Tabs>

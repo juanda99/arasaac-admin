@@ -8,7 +8,7 @@ export default defineMessages({
   intro: {
     id: 'arasaacadmin.containers.SharedActivitiesView.intro',
     defaultMessage:
-      'Activities that teachers shared from ARActivities. Review the reported ones, open any of them, hide them from the public search or delete them.',
+      'Activities that teachers shared from ARActivities. Review the reported ones, open any of them, feature good examples, hide them or delete them.',
   },
   refresh: {
     id: 'arasaacadmin.containers.SharedActivitiesView.refresh',
@@ -140,7 +140,7 @@ export default defineMessages({
   },
   hide: {
     id: 'arasaacadmin.containers.SharedActivitiesView.hide',
-    defaultMessage: 'Hide from the search',
+    defaultMessage: 'Hide (withdraw)',
   },
   show: {
     id: 'arasaacadmin.containers.SharedActivitiesView.show',
@@ -169,7 +169,7 @@ export default defineMessages({
   confirmDelete: {
     id: 'arasaacadmin.containers.SharedActivitiesView.confirmDelete',
     defaultMessage:
-      '"{title}" will stop working for everyone, including its author. This cannot be undone. To keep it but take it out of the search, use "Hide from the search".',
+      '"{title}" will stop working for everyone, including its author. This cannot be undone. To withdraw it while keeping it, use "Hide".',
   },
   cancel: {
     id: 'arasaacadmin.containers.SharedActivitiesView.cancel',
@@ -218,7 +218,7 @@ export default defineMessages({
   hiddenHelp: {
     id: 'arasaacadmin.containers.SharedActivitiesView.hiddenHelp',
     defaultMessage:
-      'Hidden activities do not appear in the public search. Their link still opens for whoever has it, until you delete it.',
+      'Hidden activities do not appear in the search and their link does not open (except for their author and admins).',
   },
   genGeneric: {
     id: 'arasaacadmin.containers.SharedActivitiesView.genGeneric',
@@ -251,5 +251,37 @@ export default defineMessages({
   genArawrite: {
     id: 'arasaacadmin.containers.SharedActivitiesView.genArawrite',
     defaultMessage: 'AraWrite',
+  },
+  featuredTab: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.featuredTab',
+    defaultMessage: 'Featured',
+  },
+  feature: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.feature',
+    defaultMessage: 'Feature in the search',
+  },
+  unfeature: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.unfeature',
+    defaultMessage: 'Remove from featured',
+  },
+  featureOnlyListed: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.featureOnlyListed',
+    defaultMessage: 'Only activities published in the search can be featured',
+  },
+  featuredOk: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.featuredOk',
+    defaultMessage: 'Activity featured',
+  },
+  unfeaturedOk: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.unfeaturedOk',
+    defaultMessage: 'Activity no longer featured',
+  },
+  statusFeatured: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.statusFeatured',
+    defaultMessage: 'Featured',
+  },
+  emptyFeatured: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.emptyFeatured',
+    defaultMessage: 'No featured activities yet. Mark good examples with the star.',
   },
 })
