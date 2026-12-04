@@ -1,0 +1,3906 @@
+{
+  "data": {
+    "movement": {
+      "text": "Движение",
+      "tags": ["movement"],
+      "keywords": [
+        "местене",
+        "раздвижване",
+        "придвижване ",
+        "движение",
+        "разходка ",
+        "трафик",
+        "превозно средство",
+        "превозни средства"
+      ],
+      "children": {
+        "traffic": {
+          "text": "Трафик",
+          "tags": ["movement", "traffic"],
+          "keywords": ["Трафик", "Циркулация на превозното средство", "Пътен трафик", "движение"],
+          "children": {
+            "road safety": {
+              "text": "Бзопасност на пътя",
+              "tags": ["movement", "traffic", "road safety"],
+              "keywords": ["Безопасност на пътя ", " пътна безопасност", "обучение по пътна безопасност"],
+              "children": {
+                "traffic signal": {
+                  "text": "Сигнал за движение",
+                  "tags": ["movement", "traffic", "road safety", "traffic signal"],
+                  "keywords": ["пътни сигнализации", "пътна сигнализация", "пътен знак", "пътни знаци"]
+                }
+              }
+            },
+            "mode of transport": {
+              "text": "Вид транспорт",
+              "tags": ["movement", "traffic", "mode of transport"],
+              "keywords": ["Видове транспорт", "Вид транспорт", "Превозно средство", "Превозни средства", "Транспорт"],
+              "children": {
+                "water transport": {
+                  "text": "Воден транспорт",
+                  "tags": ["movement", "traffic", "mode of transport", "water transport"],
+                  "keywords": [
+                    "Воден транспорт",
+                    "Морски транспорт",
+                    "Речен транспорт",
+                    "Водни превозни средства",
+                    "Водно превозно средство"
+                  ]
+                },
+                "aerial transport": {
+                  "text": "Въздушен транспорт",
+                  "tags": ["movement", "traffic", "mode of transport", "air transport"],
+                  "keywords": ["Въздушен транспорт", "Въздушни превозни средства", "Въздушно превозно средство"]
+                },
+                "land transport": {
+                  "text": "Сухопътен транспорт",
+                  "tags": ["movement", "traffic", "mode of transport", "land transport"],
+                  "keywords": [
+                    "Сухопътни превозни средства",
+                    "Сухопътно превозно средство",
+                    "Земен транспорт",
+                    "Земно превозно средство",
+                    "Земни превозни средства",
+                    "Наземен транспорт",
+                    "Наземно превозно средство",
+                    "Наземни превозни средства"
+                  ]
+                },
+                "vehicle component": {
+                  "tags": ["movement", "traffic", "mode of transport", "vehicle component"],
+                  "text": "Компонент на превозното средство",
+                  "keywords": ["Компоненти на превозното средство", "Компонент на превозно средство"]
+                }
+              }
+            },
+            "route": {
+              "tags": ["movement", "traffic", "route", "accessories"],
+              "text": "Маршрут",
+              "keywords": [
+                "транспортни маршрути",
+                "транспортен маршрут",
+                "маршрути",
+                " маршрут",
+                " пътуване",
+                "пътувания",
+                "път",
+                "пътища"
+              ]
+            },
+            "traffic accident": {
+              "tags": ["movement", "traffic", "traffic accident"],
+              "text": "Пътен инцидент",
+              "keywords": [
+                "Пътни инциденти",
+                "Пътен инцидент",
+                "Катастрофа",
+                "Катастрофи",
+                "Пътна катастрофа",
+                "Пътни катастрофи"
+              ]
+            }
+          }
+        },
+        "core vocabulary-movement": {
+          "tags": ["movement", "core vocabulary"],
+          "text": "Основен речник",
+          "keywords": ["Основен речник, свързан с движението", "освен речник"]
+        }
+      }
+    },
+    "feeding": {
+      "text": "Хранене",
+      "tags": ["feeding"],
+      "keywords": [
+        "хранене",
+        "храна",
+        "закуска ",
+        "обяд ",
+        "вечеря ",
+        "междинно хранене ",
+        "хапване ",
+        "ям ",
+        "ядене ",
+        "пия ",
+        "пиене ",
+        "междинна закуска "
+      ],
+      "children": {
+        "food": {
+          "text": "Храна",
+          "tags": ["feeding", "food"],
+          "keywords": ["храна", "ястие", "закуска", "обяд", "вечеря"],
+          "children": {
+            "animal-based food": {
+              "text": "Храна  от животински произход",
+              "tags": ["feeding", "food", "animal-based food"],
+              "keywords": [
+                "животински продукт",
+                "храна на животински произход",
+                "животински продукти",
+                "продукт от животински източник"
+              ],
+              "children": {
+                "meat": {
+                  "text": "Месо",
+                  "tags": ["feeding", "food", "animal-based food", "meat"],
+                  "keywords": ["Месо"]
+                },
+                "fish": {
+                  "text": "Риба",
+                  "tags": ["feeding", "food", "animal-based food", "fish"],
+                  "keywords": ["Риба"]
+                },
+                "seafood": {
+                  "text": "Морска храна",
+                  "tags": ["feeding", "food", "animal-based food", "seafood"],
+                  "keywords": ["Морска храна", "Храна от морски произход"]
+                },
+                "dairy product": {
+                  "text": "Млечен продукт",
+                  "tags": ["feeding", "food", "animal-based food", "dairy product"],
+                  "keywords": ["млечни продукти", "млечен продукт"]
+                },
+                "egg product": {
+                  "tags": ["feeding", "food", "animal-based food", "egg product"],
+                  "text": "Яйчен продукт",
+                  "keywords": ["яйчен продукт", "яйчни продукти", "Яйчни", "Яйца", "Яйце"]
+                }
+              }
+            },
+            "mineral rich food": {
+              "text": "Храна, богата на минерали",
+              "tags": ["feeding", "food", "mineral rich food"],
+              "keywords": [
+                "минерална храна",
+                "Храна богата на минерали",
+                "храна от минерални източници",
+                "храна от минерален произход"
+              ]
+            },
+            "plant-based food": {
+              "text": "Храна на растителна основа",
+              "tags": ["feeding", "food", "plant-based food"],
+              "keywords": ["Вегетарианска храна", "веганска храна", "растителна храна", "храна на растителна основа"],
+              "children": {
+                "fruit": {
+                  "text": "Плод",
+                  "tags": ["feeding", "food", "plant-based food", "fruit"],
+                  "keywords": ["Плод", "Плодове"]
+                },
+                "vegetable": {
+                  "text": "Зеленчук ",
+                  "tags": ["feeding", "food", "plant-based food", "vegetable"],
+                  "keywords": ["Зеленчуци", "Зеленчук"]
+                },
+                "dried fruit": {
+                  "text": "Сушени плодове",
+                  "tags": ["feeding", "food", "plant-based food", "dried fruit"],
+                  "keywords": ["Сушени плодове", "Сухи плодове", "ядки"]
+                },
+                "legume": {
+                  "tags": ["feeding", "food", "plant-based food", "legume"],
+                  "text": "Бобови растения",
+                  "keywords": ["бобови растения"]
+                },
+                "cereal": {
+                  "tags": ["feeding", "food", "plant-based food", "cereal"],
+                  "text": "Зърнен",
+                  "keywords": ["зърнени храни", "Зърнена храна"]
+                },
+                "spices": {
+                  "tags": ["feeding", "food", "plant-based food", "spices"],
+                  "text": "Подправка ",
+                  "keywords": ["Подправка", "Подправки"]
+                },
+                "aromatic herb": {
+                  "tags": ["feeding", "food", "plant-based food", "aromatic plant"],
+                  "text": "Билка",
+                  "keywords": ["ароматни билки", "Билка", "Билки", "Ароматна билка", "Ароматни растения"]
+                }
+              }
+            },
+            "processed food": {
+              "text": "преработена храна",
+              "tags": ["feeding", "food", "processed food"],
+              "keywords": ["преработено ястие", "преработени ястия", "преработена храна"],
+              "children": {
+                "cold meat": {
+                  "tags": ["feeding", "food", "processed food", "cold meat"],
+                  "text": "Студено месо",
+                  "keywords": ["Студено месо"]
+                }
+              }
+            },
+            "ultra-processed food": {
+              "text": "Ултра обработена храна",
+              "tags": ["feeding", "food", "ultra-processed food"],
+              "keywords": ["ултра обработена храна", "ултра обработени храни"],
+              "children": {
+                "dessert": {
+                  "text": "Десерт",
+                  "tags": ["feeding", "food", "ultra-processed food", "dessert"],
+                  "keywords": ["Десерт", "Десерти"],
+                  "children": {
+                    "baking": {
+                      "tags": ["feeding", "food", "ultra-processed food", "dessert", "baking"],
+                      "text": "Печени",
+                      "keywords": ["Печени", "сладкарски изделия", "сладкарско изделие"]
+                    }
+                  }
+                },
+                "sweets": {
+                  "text": "Сладкарски изделия",
+                  "tags": ["feeding", "food", "ultra-processed food", "sweets"],
+                  "keywords": ["Сладки", "Сладко", "Бонбон", "Бонбони", "Сладкиш", "Сладкиши"]
+                },
+                "condiment": {
+                  "tags": ["feeding", "food", "ultra-processed food", "condiment"],
+                  "text": "Подправка",
+                  "keywords": ["Подправка", "Подправки"]
+                }
+              }
+            }
+          }
+        },
+        "beverage": {
+          "text": "Напитка",
+          "tags": ["feeding", "food", "beverage"],
+          "keywords": ["напитки", "питие", "напитка", "Газирани напитки", "газирана напитка", "безалкохолно", "питиета"]
+        },
+        "gastronomy": {
+          "text": "Гастрономия",
+          "tags": ["feeding", "food", "gastronomy"],
+          "keywords": ["гастрономия", "съдове", " блюда", "блюдо", "кулинарно"],
+          "children": {
+            "traditional dish": {
+              "tags": ["feeding", "food", "gastronomy", "traditional dish"],
+              "text": "Традиционно ястие",
+              "keywords": [
+                "традиционно ястие",
+                "национална кухня",
+                "национално ястие",
+                "национални ястия",
+                "традиционни ястия",
+                "типична храна",
+                "типични храни",
+                "национална храна",
+                "национални храни"
+              ]
+            }
+          }
+        },
+        "taste": {
+          "text": "Вкус",
+          "tags": ["feeding", "food", "taste"],
+          "keywords": ["аромати", "аромат", "вкус", "вкусотии"]
+        },
+        "cookery": {
+          "tags": ["feeding", "cookery"],
+          "text": "Кулинария",
+          "keywords": ["готварство", "готварско заведение"]
+        },
+        "core vocabulary-feeding": {
+          "tags": ["feeding", "core vocabulary"],
+          "text": "Освен речник",
+          "keywords": ["Основен речник, свързан с храненето", "освен речник"]
+        }
+      }
+    },
+    "communication": {
+      "text": "Комуникация",
+      "tags": ["communication"],
+      "keywords": ["общуване", "социален контакт", "взаимодействие", "разговор", "социални контакти ", "разговори "],
+      "children": {
+        "augmentative communication": {
+          "text": "Увеличаваща комуникация",
+          "tags": ["communication", "augmentative communication"],
+          "keywords": ["aac", "увеличаваща комуникация", "алтернативна комуникация"],
+          "children": {
+            "communication system": {
+              "text": "Комуникационна система",
+              "tags": ["communication", "augmentative communication", "communication system"],
+              "keywords": ["комуникационна система", "комуникационни системи"]
+            },
+            "communication aid": {
+              "tags": ["communication", "augmentative communication", "communication aid"],
+              "text": "Помощ за комуникация",
+              "keywords": [
+                "средства за комуникационна подкрепа",
+                "средство за комуникационна подкрепа",
+                "помощни средства за комуникация",
+                "помощно средство за комуникация"
+              ]
+            },
+            "aac implementation": {
+              "tags": ["communication", "augmentative communication", "AAC implementation"],
+              "text": "AAC implementation",
+              "keywords": []
+            }
+          }
+        },
+        "language": {
+          "text": "Език",
+          "tags": ["communication", "language"],
+          "keywords": ["език"],
+          "children": {
+            "lexicon": {
+              "text": "Лексикон",
+              "tags": [],
+              "keywords": [],
+              "children": {
+                "adjective": {
+                  "text": "Прилагателно",
+                  "tags": ["communication", "language", "adjective"],
+                  "keywords": ["прилагателни", "прилагателно", "прилагателно име", "прилагателни имена"],
+                  "children": {
+                    "qualifying adjective": {
+                      "text": "Качествено прилагателно",
+                      "tags": ["communication", "language", "adjective", "qualifying adjective"],
+                      "keywords": ["качество", "качества", "качествени прилагателни", "качествено прилагателно"]
+                    },
+                    "comparative adjective": {
+                      "text": "Сравнително прилагателно",
+                      "tags": ["communication", "language", "adjective", "comparative adjective"],
+                      "keywords": ["сравнително прилагателно", "сравнителни прилагателни"]
+                    },
+                    "indefinite adjective": {
+                      "text": "Неопределено прилагателно",
+                      "tags": ["communication", "language", "adjective", "indefinite adjective"],
+                      "keywords": ["неопределени прилагателни", "неопределено прилагателно"]
+                    },
+                    "numeral adjective": {
+                      "text": "числително прилагателно",
+                      "tags": ["communication", "language", "adjective", "numeral adjective"],
+                      "keywords": ["числително прилагателно", "числителни прилагателни"]
+                    },
+                    "ordinal adjective": {
+                      "text": "поредно прилагателно",
+                      "tags": ["communication", "language", "adjective", "ordinal adjective"],
+                      "keywords": ["поредни прилагателни", "поредно прилагателно"]
+                    },
+                    "possessive adjective": {
+                      "text": "притежателно прилагателно",
+                      "tags": ["communication", "language", "adjective", "possessive adjective"],
+                      "keywords": ["притежателни прилагателни", "притежателно прилагателно"]
+                    },
+                    "superlative adjective": {
+                      "text": "превъзходно прилагателно",
+                      "tags": ["communication", "language", "adjective", "superlative adjective"],
+                      "keywords": ["превъзходни прилагателни", "превъзходно прилагателно"]
+                    },
+                    "demonym": {
+                      "text": "Demonym",
+                      "tags": ["communication", "language", "adjective", "demonym"],
+                      "keywords": ["demonyms", "demonym"]
+                    },
+                    "demonstrative adjective": {
+                      "tags": ["communication", "language", "adjective", "demonstrative adjective"],
+                      "text": "демонстративно прилагателно",
+                      "keywords": ["демонстративни прилагателни", "демонстративно прилагателно"]
+                    }
+                  }
+                },
+                "adverb": {
+                  "text": "наречие",
+                  "tags": ["communication", "language", "adverb"],
+                  "keywords": ["наречия", "наречие"],
+                  "children": {
+                    "adverb of addition": {
+                      "text": "Допълнителни наречия",
+                      "tags": ["communication", "language", "adverb", "adverb of addition"],
+                      "keywords": ["допълнителни наречия", "допълнително наречие"]
+                    },
+                    "adverb of affirmation": {
+                      "text": "наречие за потвърждение",
+                      "tags": ["communication", "language", "adverb", "adverb of affirmation"],
+                      "keywords": ["наречия за потвърждение", "наречие за потвърждение"]
+                    },
+                    "adverb of degree": {
+                      "text": "Наречие за степен",
+                      "tags": ["communication", "language", "adverb", "adverb of degree"],
+                      "keywords": [
+                        "степенни наречия",
+                        "наречие за количество",
+                        "наречия за количество",
+                        "наречие за степен",
+                        "наречия за степен"
+                      ]
+                    },
+                    "adverb of doubt": {
+                      "text": "наречие за съмнение",
+                      "tags": ["communication", "language", "adverb", "adverb of doubt"],
+                      "keywords": ["наречия за съмнение", "наречие за съмнение"]
+                    },
+                    "adverb of exclusion": {
+                      "text": "Наречие за изключение",
+                      "tags": ["communication", "language", "adverb", "adverb of exclusion"],
+                      "keywords": ["наречия за изключение", "наречие за изключение", "изключително наречие"]
+                    },
+                    "adverb of place": {
+                      "text": "Наречие за място",
+                      "tags": ["communication", "language", "adverb", "adverb of place"],
+                      "keywords": ["наречия за място", "наречие за място"]
+                    },
+                    "adverb of manner": {
+                      "text": "наречие за начин",
+                      "tags": ["communication", "language", "adverb", "adverb of manner"],
+                      "keywords": ["наречия за начин", "наречие за начин"]
+                    },
+                    "adverb of denial": {
+                      "text": "Отрицателни наречие",
+                      "tags": ["communication", "language", "adverb", "adverb of denial"],
+                      "keywords": [
+                        "отрицателни наречия",
+                        "отрицателно наречие",
+                        "наречие за отричане",
+                        "наречия за отричане"
+                      ]
+                    },
+                    "adverb of time": {
+                      "tags": ["communication", "language", "adverb", "adverb of time"],
+                      "text": "Наречие за време",
+                      "keywords": ["наречия за време", "наречие за време"]
+                    }
+                  }
+                },
+                "alphabet": {
+                  "text": "Азбука",
+                  "tags": ["communication", "language", "alphabet"],
+                  "keywords": ["азбука"],
+                  "children": {
+                    "letter": {
+                      "text": "Буква",
+                      "tags": ["communication", "language", "alphabet", "letter"],
+                      "keywords": ["букви", "буква", "графема", "графеми", "фонема", "фонеми", "звук", "звуци"]
+                    },
+                    "number": {
+                      "text": "Число",
+                      "tags": ["communication", "language", "alphabet", "number", "mathematics"],
+                      "keywords": ["числа", "число", "цифра", "цифри", "номерация", "брой", "броене", "номериране"]
+                    },
+                    "orthographic sign": {
+                      "text": "Правописен знак",
+                      "tags": ["communication", "language", "alphabet", "orthographic sign"],
+                      "keywords": ["правописни знаци", "правописен знак"]
+                    }
+                  }
+                },
+                "article": {
+                  "text": "Article",
+                  "tags": ["communication", "language", "article"],
+                  "keywords": ["articles", "article"]
+                },
+                "conjunction": {
+                  "text": "Съчетание",
+                  "tags": ["communication", "language", "conjunction"],
+                  "keywords": ["съчетания", "съчетание"],
+                  "children": {
+                    "adversative conjunction": {
+                      "text": "Adversative conjunction",
+                      "tags": ["communication", "language", "conjunction", "adversative conjunction"],
+                      "keywords": ["adversative conjunctions", "adversative conjunction"]
+                    },
+                    "causal conjunction": {
+                      "text": "Causal conjunction",
+                      "tags": ["communication", "language", "conjunction", "causal conjunction"],
+                      "keywords": ["causal conjunctions", "causal conjunction"]
+                    },
+                    "comparative conjunction": {
+                      "text": "Comparative conjunction",
+                      "tags": ["communication", "language", "conjunction", "comparative conjunction"],
+                      "keywords": ["comparative conjunctions", "comparative conjunction"]
+                    },
+                    "concessive conjunction": {
+                      "text": "Concessive conjunction",
+                      "tags": ["communication", "language", "conjunction", "concessive conjunction"],
+                      "keywords": ["concessive conjunctions", "concessive conjunction"]
+                    },
+                    "conditional conjunction": {
+                      "text": "Conditional conjunction",
+                      "tags": ["communication", "language", "conjunction", "conditional conjunction"],
+                      "keywords": ["conditional conjunctions", "conditional conjunction"]
+                    },
+                    "consecutive conjunction": {
+                      "text": "Consecutive conjunction",
+                      "tags": ["communication", "language", "conjunction", "consecutive conjunction"],
+                      "keywords": ["consecutive conjunctions", "consecutive conjunction"]
+                    },
+                    "copulative conjunction": {
+                      "text": "Copulative conjunction",
+                      "tags": ["communication", "language", "conjunction", "copulative conjunction"],
+                      "keywords": ["copulative conjunctions", "copulative conjunction"]
+                    },
+                    "disjunctive conjunction": {
+                      "text": "Disjunctive conjunction",
+                      "tags": ["communication", "language", "conjunction", "disjunctive conjunction"],
+                      "keywords": ["disjunctive conjunctions", "disjunctive conjunction"]
+                    },
+                    "final conjunction": {
+                      "text": "Final conjunction",
+                      "tags": ["communication", "language", "conjunction", "final conjunction"],
+                      "keywords": [
+                        "final conjunctions",
+                        "final conjunction",
+                        "illative conjunction",
+                        "illative conjunctions"
+                      ]
+                    },
+                    "temporal conjunction": {
+                      "text": "Temporal conjunction",
+                      "tags": ["communication", "language", "conjunction", "temporal conjunction"],
+                      "keywords": ["temporal conjunctions", "temporal conjunction"]
+                    }
+                  }
+                },
+                "expression": {
+                  "text": "Expression",
+                  "tags": ["communication", "language", "expression"],
+                  "keywords": ["expressions", "expression"],
+                  "children": {
+                    "polite set expression": {
+                      "text": "Polite set expression",
+                      "tags": ["communication", "language", "expression", "polite set expression"],
+                      "keywords": [
+                        "polite set expressions",
+                        "courtesy forms",
+                        "polite formulas",
+                        "greeting",
+                        "greetings",
+                        "courtesy form",
+                        "polite formula",
+                        "polite set expression",
+                        "courtesy expression",
+                        "courtesy expressions",
+                        "politeness expression",
+                        "politeness expressions"
+                      ]
+                    },
+                    "set phrase": {
+                      "text": "Set phrase",
+                      "tags": ["communication", "language", "expression", "set phrase"],
+                      "keywords": [
+                        "set phrases",
+                        "fixed expression",
+                        "fixed expressions",
+                        "set phrase",
+                        "idiom",
+                        "idioms"
+                      ]
+                    }
+                  }
+                },
+                "interjection": {
+                  "text": "Interjection",
+                  "tags": ["communication", "language", "interjection"],
+                  "keywords": ["interjections", "interjection", "exclamation", "exclamations"],
+                  "children": {
+                    "onomatopoeia": {
+                      "text": "Onomatopoeia",
+                      "tags": ["communication", "language", "interjection", "onomatopoeia"],
+                      "keywords": ["onomatopoeias", "onomatopoeia", "sound", "sounds"]
+                    }
+                  }
+                },
+                "pronoun": {
+                  "text": "Pronoun",
+                  "tags": ["communication", "language", "pronoun"],
+                  "keywords": ["pronouns", "pronoun"],
+                  "children": {
+                    "demonstrative pronoun": {
+                      "text": "Demonstrative pronoun",
+                      "tags": ["communication", "language", "pronoun", "demonstrative pronoun"],
+                      "keywords": ["demonstrative pronouns", "demonstrative pronoun"]
+                    },
+                    "exclamatory pronoun": {
+                      "text": "Exclamatory  pronoun",
+                      "tags": ["communication", "language", "pronoun", "exclamatory pronoun"],
+                      "keywords": ["exclamatory  pronouns", "exclamatory  pronoun"]
+                    },
+                    "indefinite pronoun": {
+                      "text": "Indefinite pronoun",
+                      "tags": ["communication", "language", "pronoun", "indefinite pronoun"],
+                      "keywords": ["indefinite pronouns", "indefinite pronoun"]
+                    },
+                    "interrogative pronoun": {
+                      "text": "Interrogative pronoun",
+                      "tags": ["communication", "language", "pronoun", "interrogative pronoun"],
+                      "keywords": ["interrogative pronouns", "interrogative pronoun"]
+                    },
+                    "personal pronoun": {
+                      "text": "Personal pronoun",
+                      "tags": ["communication", "language", "pronoun", "personal pronoun"],
+                      "keywords": ["personal pronouns", "personal pronoun"]
+                    },
+                    "possessive pronoun": {
+                      "text": "Possessive pronoun",
+                      "tags": ["communication", "language", "pronoun", "possessive pronoun"],
+                      "keywords": ["possessive pronouns", "possessive pronoun"]
+                    }
+                  }
+                },
+                "verb": {
+                  "text": "Verb",
+                  "tags": ["communication", "language", "verb"],
+                  "keywords": ["verbs", "actions", "verb", "action"],
+                  "children": {
+                    "usual verbs": {
+                      "tags": ["communication", "language", "verb", "usual verbs"],
+                      "text": "Usual verbs",
+                      "keywords": ["usual verbs", "common verbs"]
+                    }
+                  }
+                },
+                "preposition": {
+                  "tags": ["communication", "language", "preposition"],
+                  "text": "Preposition",
+                  "keywords": ["prepositions", "preposition"]
+                }
+              }
+            }
+          }
+        },
+        "mass media": {
+          "text": "Средства за масова информация",
+          "tags": ["communication", "mass media"],
+          "keywords": ["mass media"],
+          "children": {
+            "tv show": {
+              "tags": ["communication", "mass media", "tertiary sector", "TV show"],
+              "text": "ТВ предаване",
+              "keywords": ["tv show", "tv shows", "TV shows", "TV Show", "tv programme", "tv programmes"]
+            }
+          }
+        },
+        "signaling system": {
+          "text": "Сигнална система",
+          "tags": ["communication", "signaling system"],
+          "keywords": [
+            "signalling systems",
+            "graphic signs",
+            "graphic sign",
+            "signaling system",
+            "signaling systems",
+            "sign",
+            "signs",
+            "icon",
+            "icons",
+            "symbol",
+            "symbols",
+            "signalling system"
+          ]
+        },
+        "core vocabulary-communication": {
+          "tags": ["communication", "core vocabulary"],
+          "text": "Основен речник",
+          "keywords": ["освен речник, свързан с комуникация", "освен речник"]
+        },
+        "multimedia buttons": {
+          "tags": ["communication", "computing", "communication system"],
+          "text": "Multimedia buttons",
+          "keywords": ["icons", "icon", "multimedia buttons"]
+        }
+      }
+    },
+    "education": {
+      "text": "Образование",
+      "tags": ["education"],
+      "keywords": [
+        "образование",
+        "обучение",
+        "преподаване",
+        "учене",
+        "знание",
+        "наука",
+        "просвета",
+        "училище",
+        "детска градина",
+        "университет",
+        "учител",
+        "учители",
+        "преподавател",
+        "ученик",
+        "ученици",
+        "класна стая",
+        "училища",
+        "преподаватели"
+      ],
+      "children": {
+        "teaching activity": {
+          "text": "Преподавателска дейност",
+          "tags": ["education", "teaching activity"],
+          "keywords": [
+            "преподавателски дейности",
+            "преподавателска дейност",
+            "академична дейност",
+            "академични дейности",
+            "училищна дейност",
+            "училищни дейности"
+          ]
+        },
+        "subject": {
+          "text": "Предмет",
+          "tags": ["education", "subject"],
+          "keywords": ["предмети", "предмет", "курс", "курсове", "клас", "класове"]
+        },
+        "educational institution": {
+          "text": "Образователна институция",
+          "tags": ["education", "educational institution"],
+          "keywords": ["образователни институции", "образователна институция"]
+        },
+        "educational task": {
+          "text": "Образователна задача",
+          "tags": ["education", "educational task"],
+          "keywords": [
+            "образователни задачи",
+            "домашни работи",
+            "домашни",
+            "домашна работа",
+            "домашно",
+            " образователна задача",
+            "образователни упражнения",
+            "образователно упражнение"
+          ]
+        },
+        "educational material": {
+          "tags": ["education", "educational material"],
+          "text": "Учебен материал",
+          "keywords": ["учебен материал", "учебни материали"]
+        },
+        "educational equipment": {
+          "tags": ["education", "educational equipment"],
+          "text": "Образователно оборудване",
+          "keywords": ["образователно оборудване"]
+        },
+        "educational space": {
+          "tags": ["education", "educational space"],
+          "text": "Образователно пространство",
+          "keywords": ["образователни пространствата", "образователно пространство", "класна стая", "класни стаи"]
+        },
+        "educational organization": {
+          "tags": ["education", "organization"],
+          "text": "Образователна организация",
+          "keywords": ["образователна организация"]
+        },
+        "educational building": {
+          "tags": ["education", "building"],
+          "text": "Учебно заведение",
+          "keywords": [
+            "образователни сгради",
+            "образователна сграда",
+            "училище",
+            "училища",
+            "институт",
+            "университет",
+            "колеж",
+            "университети",
+            "гимназия",
+            "учебни заведения",
+            "учебно заведение",
+            "гимназии",
+            "школа",
+            "школи"
+          ]
+        },
+        "special education": {
+          "tags": ["education", "special education"],
+          "text": "Специално образование",
+          "keywords": ["специално образование"]
+        },
+        "educational staff": {
+          "tags": ["education", "professional"],
+          "text": "Образователен персонал",
+          "keywords": ["образователен персонал", "преподавателски персонал"]
+        },
+        "educational documentation": {
+          "tags": ["education", "document"],
+          "text": "Образователна документация",
+          "keywords": ["образователна документация", "училищни документи", "училищен документ"]
+        },
+        "students": {
+          "tags": ["education", "students"],
+          "text": "Ученици",
+          "keywords": ["ученици", "ученик"]
+        },
+        "educational methodology": {
+          "tags": ["education", "methodology"],
+          "text": "Образователна методология",
+          "keywords": ["образователна методология"]
+        },
+        "core vocabulary-education": {
+          "tags": ["education", "core vocabulary"],
+          "text": "Основен речник",
+          "keywords": ["освен речник, свързан с образованието", "освен речник"]
+        }
+      }
+    },
+    "work": {
+      "text": "Работа",
+      "tags": ["work"],
+      "keywords": ["труд", "дейност", "занятие", "професия", "длъжност", "служба", "поминък", "професии"],
+      "children": {
+        "economic sector": {
+          "text": "Икономически сектор",
+          "tags": [],
+          "keywords": [],
+          "children": {
+            "primary sector": {
+              "tags": ["work", "primary sector"],
+              "text": "Първичен сектор",
+              "keywords": ["работа в първичен сектор", "първичен сектор"],
+              "children": {
+                "cattle farming": {
+                  "tags": ["work", "primary sector", "cattle farming"],
+                  "text": "Говедовъдство",
+                  "keywords": [
+                    "говедовъдство",
+                    "ранчо",
+                    "млечно животновъдство",
+                    "производство на месо",
+                    "животновъдство"
+                  ]
+                },
+                "fishing": {
+                  "tags": ["work", "primary sector", "fishing"],
+                  "text": "Риболов",
+                  "keywords": ["риболов"]
+                },
+                "agriculture": {
+                  "tags": ["work", "primary sector", "agriculture"],
+                  "text": "Селско стопанство",
+                  "keywords": ["селско стопанство", "земеделие"]
+                },
+                "mining industry": {
+                  "tags": ["work", "primary sector", "mining"],
+                  "text": "Минна индустрия",
+                  "keywords": ["минна индустрия", "миньорство"]
+                },
+                "forestry": {
+                  "tags": ["work", "primary sector", "forestry"],
+                  "text": "Горско стопанство",
+                  "keywords": ["горско стопанство"]
+                },
+                "apiculture": {
+                  "tags": ["work", "primary sector", "apiculture"],
+                  "text": "Пчеларство",
+                  "keywords": ["пчеларство"]
+                },
+                "gardening": {
+                  "tags": ["work", "primary sector", "gardening"],
+                  "text": "Градинарство",
+                  "keywords": ["градинарство", "цветно градинарство", "цветарство"]
+                },
+                "hunting": {
+                  "tags": ["work", "primary sector", "hunting"],
+                  "text": "Лов",
+                  "keywords": ["лов"]
+                }
+              }
+            },
+            "secondary sector": {
+              "tags": ["work", "secondary sector"],
+              "text": "Вторичен сектор",
+              "keywords": ["вторичен сектор"],
+              "children": {
+                "industry": {
+                  "tags": ["work", "secondary sector", "industry", "manufacturing industry"],
+                  "text": "Промишленост",
+                  "keywords": ["промишленост", "производствена индустрия", "индустрия"]
+                },
+                "energy": {
+                  "tags": ["work", "secondary sector", "energy"],
+                  "text": "Енергия",
+                  "keywords": ["енергийна индустрия", "производство на енергия", "енергия"]
+                },
+                "construction": {
+                  "tags": ["work", "secondary sector", "construction"],
+                  "text": "Строителство",
+                  "keywords": ["строителна индустрия", "сграда", "изграждане", "строителство"]
+                },
+                "craftsmanship": {
+                  "tags": ["work", "secondary sector", "craftsmanship"],
+                  "text": "Майсторство",
+                  "keywords": ["майсторство"]
+                },
+                "clothing industry": {
+                  "tags": ["work", "secondary sector", "clothing industry"],
+                  "text": "Облекло",
+                  "keywords": ["облекло", "индустрия за облекло", "шевна индустрия", "модна индустрия"]
+                },
+                "carpentry": {
+                  "tags": ["work", "secondary sector", "carpentry"],
+                  "text": "Дърводелство",
+                  "keywords": ["дърводелство"]
+                }
+              }
+            },
+            "tertiary sector": {
+              "tags": ["work", "tertiary sector"],
+              "text": "Третичен сектор",
+              "keywords": ["работа в третия сектор", "третичен сектор", "трети сектор", "сектор на услугите"],
+              "children": {
+                "tourism": {
+                  "tags": ["work", "tertiary sector", "tourism"],
+                  "text": "Туризъм",
+                  "keywords": ["туризъм"]
+                },
+                "financial services": {
+                  "tags": ["work", "tertiary sector", "financial services"],
+                  "text": "Финансови услуги",
+                  "keywords": [
+                    "финансови услуги",
+                    "икономически услуги",
+                    "банково дело",
+                    "застраховка",
+                    "управление на инвестициите",
+                    "инвестиции"
+                  ]
+                },
+                "public administration": {
+                  "tags": ["work", "tertiary sector", "public administration"],
+                  "text": "Публична администрация",
+                  "keywords": ["публична администрация", "държавна администрация"]
+                },
+                "trade": {
+                  "tags": ["work", "tertiary sector", "trade"],
+                  "text": "Търговия",
+                  "keywords": ["търговия", "продажба", "на дребно"]
+                },
+                "hospitality industry": {
+                  "tags": ["work", "tertiary sector", "hospitality industry"],
+                  "text": "Хотелиерска индустрия",
+                  "keywords": ["хотелиерство", "хотелиерска индустрия", "хотел и кетъринг"]
+                },
+                "security and defense": {
+                  "tags": ["work", "tertiary sector", "defense", "security"],
+                  "text": "Сигурност и отбрана",
+                  "keywords": ["охранителна услуга", "служба за сигурност", "защита", "военна услуга", "пожарникари"]
+                },
+                "telecommunication": {
+                  "tags": ["work", "tertiary sector", "telecommunication"],
+                  "text": "Телекомуникация",
+                  "keywords": ["телекомуникации", "телекомуникация"]
+                },
+                "culture": {
+                  "tags": ["work", "tertiary sector", "culture"],
+                  "text": "Култура",
+                  "keywords": ["култура"]
+                },
+                "transport services": {
+                  "tags": ["work", "tertiary sector", "transport services"],
+                  "text": "Транспортни услуги",
+                  "keywords": [
+                    "транспортни услуги",
+                    "транспорт",
+                    "транспортна дейност",
+                    "търговски транспорт",
+                    "превоз",
+                    "спедиция",
+                    "товарен превоз"
+                  ]
+                },
+                "professional services": {
+                  "tags": ["work", "tertiary sector", "professional services"],
+                  "text": "Професионални услуги",
+                  "keywords": [
+                    "management",
+                    "професионални услуги",
+                    "фирмено обслужване",
+                    "счетоводство",
+                    "юридически сервиз",
+                    "правни услуги",
+                    "управление",
+                    "мениджмънт",
+                    "ръководство"
+                  ]
+                },
+                "consultancy": {
+                  "tags": ["work", "tertiary sector", "consultancy"],
+                  "text": "Консултации",
+                  "keywords": ["консултации", "съвет"]
+                },
+                "waste disposal": {
+                  "tags": ["work", "tertiary sector", "waste disposal"],
+                  "text": "Изхвърляне на отпадъци",
+                  "keywords": ["изхвърляне на отпадъци", "почистваща услуга", "чистене"]
+                },
+                "personal services": {
+                  "tags": ["work", "tertiary sector", "personal services"],
+                  "text": "Лични услуги",
+                  "keywords": ["лични услуги"],
+                  "children": {
+                    "hairdresser": {
+                      "tags": ["work", "tertiary sector", "personal services", "hairdresser"],
+                      "text": "Фризьор",
+                      "keywords": ["фризьор", "фризьорство", "прическа", "прически"]
+                    }
+                  }
+                },
+                "political representation": {
+                  "tags": ["work", "tertiary sector", "political representation"],
+                  "text": "Политическо представителство",
+                  "keywords": [
+                    "политическо представителство",
+                    "политици",
+                    "политика",
+                    "политик",
+                    "представители",
+                    "представител",
+                    "представителство",
+                    "правителство",
+                    "политическо правителство"
+                  ],
+                  "children": {
+                    "election": {
+                      "tags": ["work", "tertiary sector", "political representation", "election"],
+                      "text": "Избори",
+                      "keywords": ["elections", "election"]
+                    }
+                  }
+                },
+                "law and justice": {
+                  "tags": ["work", "tertiary sector", "law", "justice"],
+                  "text": "Закон и справедливост",
+                  "keywords": ["закон", "справедливост", "законен", "юридически", "легален", "съдебен"],
+                  "children": {
+                    "legal institution": {
+                      "tags": ["work", "tertiary sector", "law", "justice", "legal institution"],
+                      "text": "Правна институция",
+                      "keywords": ["правни институции", "правна институция"]
+                    }
+                  }
+                },
+                "information technology": {
+                  "tags": ["work", "tertiary sector", "computing"],
+                  "text": "Информационни технологии",
+                  "keywords": ["информационна технология", "интернет", "информатика"]
+                }
+              }
+            }
+          }
+        },
+        "professional": {
+          "tags": ["work", "professional"],
+          "text": "Професия",
+          "keywords": [
+            " професионални",
+            "работници",
+            "работник",
+            "специалист",
+            "специалисти",
+            "професионален",
+            "професия",
+            "професии",
+            "работа",
+            "работи",
+            "служители",
+            "служител",
+            "служба"
+          ],
+          "children": {
+            "education professionals": {
+              "tags": ["work", "professional", "education"],
+              "text": "Специалисти в образованието",
+              "keywords": ["специалности в образованието", "учебни специалисти"]
+            },
+            "sanitary professional": {
+              "tags": ["work", "professional", "medicine"],
+              "text": "Санитарен специалист",
+              "keywords": ["санитарен специалист", "санитарни специалисти"]
+            },
+            "artist": {
+              "tags": ["work", "professional", "artist"],
+              "text": "Артист",
+              "keywords": ["артисти", "артист"],
+              "children": {
+                "musical artist": {
+                  "tags": ["work", "professional", "artist", "music"],
+                  "text": "Музикант",
+                  "keywords": ["музикални изкуства", "музикално изкуство", "музикант", "композитор"]
+                },
+                "performing artist": {
+                  "tags": ["work", "professional", "artist", "scenic art"],
+                  "text": "Актьор",
+                  "keywords": ["изпълнителни артисти", "изпълнителен артист", "актрисата", "актьор"]
+                },
+                "visual artist": {
+                  "tags": ["work", "professional", "artist", "visual art"],
+                  "text": "Художник",
+                  "keywords": ["визуални изкуства", "визуално изкуство", "художник", "художествено изкуство"]
+                }
+              }
+            },
+            "seller": {
+              "tags": ["work", "professional", "seller"],
+              "text": "Продавач",
+              "keywords": ["продавачи", "продавач", "търговци", "търговец"]
+            }
+          }
+        },
+        "work tool": {
+          "tags": ["work", "tool"],
+          "text": "Работен инструмент",
+          "keywords": ["работни инструменти", "работен инструмент", "инструменти", "инструмент", "средство"]
+        },
+        "work machine": {
+          "tags": ["work", "work machine"],
+          "text": "Работна машина",
+          "keywords": ["работни машини", "работна машина", "работна техника"]
+        },
+        "worksite": {
+          "tags": ["work", "workplace"],
+          "text": "Работно място",
+          "keywords": ["работни места", "работно място", "работна площадка", "работна зона"]
+        },
+        "workwear": {
+          "tags": ["work", "clothes", "workwear"],
+          "text": "Работно облекло",
+          "keywords": [],
+          "children": {
+            "protective equipment": {
+              "tags": ["work", "clothes", "workwear", "protective equipment"],
+              "text": "Защитно оборудване",
+              "keywords": ["защитно оборудване"]
+            }
+          }
+        },
+        "work accident": {
+          "tags": ["work", "work accident"],
+          "text": "Трудова злополука",
+          "keywords": [
+            "работни злополуки",
+            "работна злополука",
+            "злополука на работа",
+            "производствена авария",
+            "трудова злополука",
+            "трудови злополуки",
+            "производствени аварии"
+          ]
+        },
+        "work organization": {
+          "tags": ["work", "organization"],
+          "text": "Организация на работата",
+          "keywords": ["трудово организиране", "работно организиране", "организация на работата"]
+        },
+        "core vocabulary-work": {
+          "tags": ["work", "core vocabulary"],
+          "text": "Освен речник",
+          "keywords": ["основен речник, свързан с работата", "освен речник"]
+        }
+      }
+    },
+    "leisure": {
+      "text": "Свободно време",
+      "tags": ["leisure"],
+      "keywords": ["отдих", "почивка", "развлечение", "игри", "игра", "хоби", "релакс", "свободно време", "ваканция "],
+      "children": {
+        "sport": {
+          "text": "Спорт",
+          "tags": ["leisure", "sport"],
+          "keywords": ["спорт"],
+          "children": {
+            "sport event": {
+              "text": "Спортно събитие",
+              "tags": ["leisure", "sport", "event", "sport event"],
+              "keywords": ["спортни събития", "спортно събитие"],
+              "children": {
+                "olympic games": {
+                  "tags": ["leisure", "sport", "event", "sport event", "olympic games"],
+                  "text": "Олимпийски игри",
+                  "keywords": ["олимпиада", "олимпиади", "олимпийски игри"]
+                }
+              }
+            },
+            "sport modality": {
+              "text": "Спортна модалност",
+              "tags": ["leisure", "sport", "sport modality"],
+              "keywords": ["спортни модалности", "спортна модалност", "видове спорт", "тип спорт"]
+            },
+            "sport rules": {
+              "text": "Спортни правила",
+              "tags": ["leisure", "sport", "sport rules"],
+              "keywords": ["спортни правила", "спортни разпоредби"]
+            },
+            "adapted sport": {
+              "tags": ["leisure", "sport", "adapted sport"],
+              "text": "Адаптиран спорт",
+              "keywords": [
+                "адаптирани спортове",
+                "адаптиран спорт",
+                "параспортове",
+                "параспорт",
+                "адаптивни спортове",
+                "адаптивен спорт",
+                "спорт с увреждания"
+              ]
+            },
+            "sportswear": {
+              "tags": ["leisure", "sport", "sportswear", "clothing"],
+              "text": "Спортно облекло",
+              "keywords": ["спортно облекло", "спортни дрехи", "спортна екипировка"]
+            },
+            "sport material": {
+              "tags": ["leisure", "sport", "sport material"],
+              "text": "Спортен материал",
+              "keywords": ["спортен материал"]
+            },
+            "sports facility": {
+              "tags": ["leisure", "sport", "facility", "sports facility", "place"],
+              "text": "Спортно съоръжение",
+              "keywords": ["спортни съоръжения", "спортно съоръжение"]
+            },
+            "athlete": {
+              "tags": ["leisure", "sport", "person"],
+              "text": "Спортист",
+              "keywords": ["athlete", "спортисти", "спортист", "спортистка", "спортистки", "играчи", "играч"]
+            },
+            "sports group": {
+              "tags": ["leisure", "sport"],
+              "text": "Спортна група",
+              "keywords": [],
+              "children": {
+                "karate": {
+                  "tags": ["leisure", "sport", "karate"],
+                  "text": "Карате",
+                  "keywords": []
+                },
+                "skating": {
+                  "tags": ["leisure", "sport", "skating"],
+                  "text": "Кънки",
+                  "keywords": ["кънки", "ролкови кънки", "фигурно пързаляне", "кънки на лед"]
+                },
+                "diving": {
+                  "tags": ["leisure", "sport", "diving"],
+                  "text": "Гмуркане",
+                  "keywords": ["гмуркане"]
+                },
+                "basketball": {
+                  "tags": ["leisure", "sport", "basketball"],
+                  "text": "Баскетбол",
+                  "keywords": ["баскетбол"]
+                },
+                "surf": {
+                  "tags": ["leisure", "sport", "surf"],
+                  "text": "Сърфиране",
+                  "keywords": ["сърфиране", "сърф"]
+                },
+                "cycling": {
+                  "tags": ["leisure", "sport", "cycling"],
+                  "text": "Колоездене",
+                  "keywords": ["колоездене", "колоезда"]
+                },
+                "football": {
+                  "tags": ["leisure", "sport", "football"],
+                  "text": "Футбол",
+                  "keywords": ["футбол"]
+                },
+                "swimming": {
+                  "tags": ["leisure", "sport", "swimming"],
+                  "text": "Плуване",
+                  "keywords": ["плуване", "водни спортове", "подводно плуване"]
+                },
+                "chess": {
+                  "tags": ["leisure", "sport", "chess"],
+                  "text": "Шах",
+                  "keywords": ["шах", "шахмат"]
+                },
+                "horse riding": {
+                  "tags": ["leisure", "sport", "horse riding"],
+                  "text": "Конна езда",
+                  "keywords": ["конна езда", "езда", "яздене"]
+                },
+                "physical exercise": {
+                  "tags": ["leisure", "sport", "physical exercise"],
+                  "text": "Физически упражнения",
+                  "keywords": ["физическо упражнение"]
+                },
+                "athletics": {
+                  "tags": ["leisure", "sport", "athletics"],
+                  "text": "Атлетика",
+                  "keywords": ["атлетика"]
+                },
+                "gymnastics": {
+                  "tags": ["leisure", "sport", "gymnastics"],
+                  "text": "Gymnastics",
+                  "keywords": ["gymnastics"],
+                  "children": {
+                    "rhythmic gymnastics": {
+                      "tags": ["leisure", "sport", "gymnastics", "rhythmic gymnastics"],
+                      "text": "Rhythmic gymnastics",
+                      "keywords": []
+                    },
+                    "acrobatic gymnastics": {
+                      "tags": ["leisure", "sport", "gymnastics", "acrobatic gymnastics"],
+                      "text": "Acrobatic gymnastics",
+                      "keywords": ["acrobatic gymnastics"]
+                    }
+                  }
+                },
+                "baseball": {
+                  "tags": ["leisure", "sport"],
+                  "text": "Baseball",
+                  "keywords": ["baseball"]
+                }
+              }
+            }
+          }
+        },
+        "traditional game": {
+          "tags": ["leisure", "sport", "traditional game"],
+          "text": "Традиционна игра",
+          "keywords": ["традиционни игри", "традиционна игра", "популярни игри", "популярна игра"]
+        },
+        "toy": {
+          "tags": ["leisure", "sport", "toy"],
+          "text": "Играчка",
+          "keywords": ["играчки", "играчка"]
+        },
+        "game": {
+          "tags": ["leisure", "game"],
+          "text": "Игра",
+          "keywords": ["игри", "игра"],
+          "children": {
+            "gambling": {
+              "tags": ["leisure", "game", "gambling"],
+              "text": "Хазарт",
+              "keywords": ["хазарт", "хазартна игра"]
+            },
+            "card game": {
+              "tags": ["leisure", "game", "card game"],
+              "text": "Игра на карти",
+              "keywords": ["игри на карти", "игра на карти"]
+            },
+            "board game": {
+              "tags": ["leisure", "game", "board game"],
+              "text": "Настолна игра",
+              "keywords": ["настолни игри", "настолна игра"]
+            },
+            "video game": {
+              "tags": ["leisure", "game", "video game"],
+              "text": "Видео игра",
+              "keywords": [
+                "видео игри",
+                "електронна игра",
+                "електронни игри",
+                "видео игра",
+                "видеоигра",
+                "аркадна игра",
+                "аркадни игри",
+                "конзолна игра",
+                "онлайн игра",
+                "онлайн игри",
+                "компютърна игра",
+                "компютърни игри"
+              ]
+            }
+          }
+        },
+        "show": {
+          "tags": ["leisure", "show", "work"],
+          "text": "Шоу",
+          "keywords": ["шоу"]
+        },
+        "hobby": {
+          "tags": ["leisure", "hobby"],
+          "text": "Хоби",
+          "keywords": ["хобита", "хоби"]
+        },
+        "outdoor activity": {
+          "tags": ["leisure", "outdoor activity"],
+          "text": "Външна дейност",
+          "keywords": [
+            "външна дейност",
+            "дейност на открито",
+            "външни дейности",
+            "дейности на открито",
+            "занимания на открито",
+            "външни занимания"
+          ],
+          "children": {
+            "beach": {
+              "tags": ["leisure", "outdoor activity", "beach"],
+              "text": "Плаж",
+              "keywords": ["плаж", "море"]
+            },
+            "swimming pool": {
+              "tags": ["leisure", "outdoor activity", "swimming pool"],
+              "text": "Басейн",
+              "keywords": ["басейни", "басейн"]
+            },
+            "mountain": {
+              "tags": ["leisure", "outdoor activity", "mountain"],
+              "text": "Планина",
+              "keywords": ["планини", "планина"]
+            }
+          }
+        },
+        "entertainment facility": {
+          "tags": ["leisure", "place", "facility", "recreational facility"],
+          "text": "Развлекателно съоръжение",
+          "keywords": ["развлекателни съоражения", "развлекателно съоражение", "развлечение"]
+        },
+        "core vocabulary-leisure": {
+          "tags": ["leisure"],
+          "text": "Основен речник",
+          "keywords": [
+            "основен речник, свързан с отдих",
+            "основен речник, свързан със свободно време",
+            "основен речник"
+          ]
+        }
+      }
+    },
+    "knowledge": {
+      "text": "Знание",
+      "tags": [],
+      "keywords": [
+        "умение",
+        "компетентност",
+        "осведоменост",
+        "образование",
+        "познания",
+        "обучение",
+        "уроци",
+        "училище ",
+        "наука ",
+        "информация ",
+        "знам "
+      ],
+      "children": {
+        "art": {
+          "text": "Изкуство",
+          "tags": [],
+          "keywords": ["изкуство"],
+          "children": {
+            "scenic art": {
+              "text": "Живописно изкуство",
+              "tags": ["scenic art"],
+              "keywords": ["живописни изкуства", "живописно изкуство"],
+              "children": {
+                "cinema": {
+                  "text": "Кино",
+                  "tags": ["scenic art", "cinema", "show"],
+                  "keywords": ["кино"]
+                },
+                "circus": {
+                  "text": "Цирк",
+                  "tags": ["scenic art", "circus", "show"],
+                  "keywords": ["цирк"]
+                },
+                "dance": {
+                  "text": "Танци",
+                  "tags": ["scenic art", "dance", "show"],
+                  "keywords": ["танци", "танц", "балет", "хореография"],
+                  "children": {
+                    "regional dance": {
+                      "text": "Регионален танц",
+                      "tags": ["scenic art", "dance", "regional dance", "show"],
+                      "keywords": ["регионални танци", "народни танци", "регионален танц", "народен танц"]
+                    }
+                  }
+                },
+                "bullfighting": {
+                  "text": "Бикоборство",
+                  "tags": ["scenic art", "bullfighting"],
+                  "keywords": ["бикоборство", "корида", "тавромахия"]
+                },
+                "theater": {
+                  "text": "Театър",
+                  "tags": ["scenic art", "theater", "show"],
+                  "keywords": ["театър", "пиеса"]
+                }
+              }
+            },
+            "musical art": {
+              "text": "Музикално изкуство",
+              "tags": ["music"],
+              "keywords": ["музикално изкуство", "музика"],
+              "children": {
+                "musical notation": {
+                  "text": "Музикална нотация",
+                  "tags": ["music", "musical notation", "musical composition"],
+                  "keywords": [
+                    "музикална нотация",
+                    "музикална композиция",
+                    "музикални композиции",
+                    "музикална нота",
+                    "музикални ноти"
+                  ]
+                },
+                "musical instrument": {
+                  "text": "Музикален инструмент",
+                  "tags": ["music", "musical instrument"],
+                  "keywords": ["музикални инструменти", "музикален инструмент"],
+                  "children": {
+                    "string instrument": {
+                      "text": "Струнен инструмент",
+                      "tags": ["music", "musical instrument", "string instrument"],
+                      "keywords": ["струнни инструменти", "струнен инструмент"]
+                    },
+                    "percussion instrument": {
+                      "text": "Ударен инструмент",
+                      "tags": ["music", "musical instrument", "percussion instrument"],
+                      "keywords": ["ударни инструменти", "ударен инструмент"]
+                    },
+                    "keyboard instrument": {
+                      "text": "Клавишен инструмент",
+                      "tags": ["music", "musical instrument", "keyboard instrument"],
+                      "keywords": ["клавишни инструменти", "клавишен инструмент"]
+                    },
+                    "wind instrument": {
+                      "text": "Духов инструмент",
+                      "tags": ["music", "musical instrument", "wind instrument"],
+                      "keywords": ["духови инструменти", "духов инструмент"]
+                    }
+                  }
+                },
+                "opera": {
+                  "text": "Опера",
+                  "tags": ["music", "show", "opera"],
+                  "keywords": ["опера"]
+                },
+                "zarzuela": {
+                  "text": "Оперета",
+                  "tags": ["music", "show", "zarzuela"],
+                  "keywords": ["оперета"]
+                }
+              }
+            },
+            "visual art": {
+              "text": "Визуално изкуство",
+              "tags": ["visual art"],
+              "keywords": ["визуално изкуство"],
+              "children": {
+                "drawing": {
+                  "text": "Рисуване",
+                  "tags": ["visual art", "drawing"],
+                  "keywords": ["drawing"]
+                },
+                "photography": {
+                  "text": "Фотография",
+                  "tags": ["visual art", "photography"],
+                  "keywords": ["photography"]
+                },
+                "painting": {
+                  "text": "Живопис",
+                  "tags": ["visual art", "painting"],
+                  "keywords": ["paintings", "painting"]
+                },
+                "sculpture": {
+                  "tags": ["visual art", "sculpture"],
+                  "text": "Скулптура",
+                  "keywords": ["sculptures", "sculpture"]
+                }
+              }
+            },
+            "professional artist": {
+              "tags": ["visual art", "artist"],
+              "text": "Професионален художник",
+              "keywords": ["професионални художници", "професионален художник", "художник", "художници"]
+            }
+          }
+        },
+        "science": {
+          "text": "Наука",
+          "tags": [],
+          "keywords": [],
+          "children": {
+            "environmental science": {
+              "text": "Природознание",
+              "tags": ["environmental science"],
+              "keywords": ["природознание"],
+              "children": {
+                "recycling": {
+                  "tags": ["environmental science", "recycling"],
+                  "text": "Рециклиране",
+                  "keywords": ["рециклиране"]
+                },
+                "pollution": {
+                  "tags": ["environmental science", "pollution"],
+                  "text": "Замърсяване",
+                  "keywords": ["замърсяване"]
+                }
+              }
+            },
+            "health sciences": {
+              "text": "Здравеопазване",
+              "tags": ["health"],
+              "keywords": [
+                "здравеопазване",
+                "здравни науки",
+                "здравна наука",
+                "здравна услуга",
+                "здравни услуги",
+                "здравен сектор",
+                "здраве"
+              ],
+              "children": {
+                "dietetics": {
+                  "text": "Диететика",
+                  "tags": ["health", "dietetics"],
+                  "keywords": ["диететика", "диетични", "диета", "хранене", "здравословно хранене"]
+                },
+                "physiotherapy": {
+                  "text": "Физиотерапия",
+                  "tags": ["health", "physiotherapy"],
+                  "keywords": ["физиотерапия"]
+                },
+                "medicine": {
+                  "text": "Медицина",
+                  "tags": ["health", "medicine"],
+                  "keywords": ["медицина"],
+                  "children": {
+                    "medicament": {
+                      "text": "Лекарство",
+                      "tags": ["health", "medicine", "medicament"],
+                      "keywords": ["медикаменти", "медикамент", "лекарство", "лекарства"]
+                    },
+                    "medical procedure": {
+                      "text": "Медицинска процедура",
+                      "tags": ["health", "medicine", "medical procedure"],
+                      "keywords": ["медицински процедури", "медицинска процедура"],
+                      "children": {
+                        "medical test": {
+                          "text": "Медицински преглед",
+                          "tags": ["health", "medicine", "medical procedure", "medical test"],
+                          "keywords": [
+                            "медицински прегледи",
+                            "диагностичен тест",
+                            "диагностични тестове",
+                            "медицински преглед",
+                            "медицинска диагноза",
+                            "медицинска проба",
+                            "лекарска проба"
+                          ]
+                        }
+                      }
+                    },
+                    "symptom": {
+                      "text": "Симптом",
+                      "tags": ["health", "medicine", "symptom"],
+                      "keywords": ["симтоми на заболявания", "симптоми", "симптом", "симптом на заболяване"]
+                    },
+                    "medical treatment": {
+                      "text": "Лечение",
+                      "tags": ["health", "medicine", "treatment"],
+                      "keywords": ["лечения", "лечение", "лекарско лечение", "медицинско лечение", "лечение на болест"]
+                    },
+                    "disease": {
+                      "text": "Болест",
+                      "tags": ["health", "medicine", "disease"],
+                      "keywords": [
+                        "болести",
+                        "болест",
+                        "състояние",
+                        "разстройство",
+                        "неразположение",
+                        "страдание",
+                        "страдания"
+                      ]
+                    },
+                    "medical equipment": {
+                      "text": "Медицинско оборудване",
+                      "tags": ["health", "medicine", "medical equipment"],
+                      "keywords": [
+                        "медицинско оборудване",
+                        "лекарско оборудване",
+                        "медицински материал",
+                        "медицински материали",
+                        "лекарски материал",
+                        "медицински инструменти",
+                        "лекарски инструменти",
+                        "медицински устройства",
+                        "лекарски устройства",
+                        "медицинско устройство",
+                        "лекарски устройство"
+                      ],
+                      "children": {
+                        "physiotherapy equipment": {
+                          "text": "Оборудване за физиотерапия",
+                          "tags": ["health", "medicine", "medical equipment", "physiotherapy equipment"],
+                          "keywords": [
+                            "оборудване за физиотерапия",
+                            "физиотерапевтично оборудване",
+                            "физиотерапевтичен материал"
+                          ]
+                        },
+                        "nursing equipment": {
+                          "text": "Сестринско оборудване",
+                          "tags": ["health", "medicine", "medical equipment", "nursing equipment"],
+                          "keywords": ["сестрински материал", "сестринско оборудване"]
+                        },
+                        "medical device": {
+                          "tags": ["health", "medicine", "medical equipment", "medical device"],
+                          "text": "Медицински продукти",
+                          "keywords": ["медицински продукт", "медицински продукти", "лекарски продукти"]
+                        }
+                      }
+                    },
+                    "medical center": {
+                      "tags": ["health", "medicine", "medical center", "place", "building"],
+                      "text": "Медицински център",
+                      "keywords": [
+                        "медицински център",
+                        "клиника",
+                        "клиники",
+                        "поликлиники",
+                        "поликлиника",
+                        "болница",
+                        "болници",
+                        "здравно заведение"
+                      ]
+                    },
+                    "health personnel": {
+                      "tags": ["health", "medicine", "professional"],
+                      "text": "Здравен персонал",
+                      "keywords": ["здравен персонал", "лекарски персонал", "медицински персонал"]
+                    },
+                    "medical specialties": {
+                      "tags": ["health", "medicine"],
+                      "text": "Медицински специалности",
+                      "keywords": [],
+                      "children": {
+                        "gynecology": {
+                          "tags": ["health", "medicine", "gynecology"],
+                          "text": "Гинекология",
+                          "keywords": ["гинекология"],
+                          "children": {
+                            "obstetrics": {
+                              "tags": ["health", "medicine", "gynecology", "obstetrics"],
+                              "text": "Акушерство",
+                              "keywords": ["акушерство", "бременност", "раждане", "след раждане", "постнатален"]
+                            }
+                          }
+                        },
+                        "childcare": {
+                          "tags": ["health", "medicine", "babycare"],
+                          "text": "Педиатрия",
+                          "keywords": ["грижи за деца", "грижа за бебето", "педиатрия", "детски грижи"]
+                        },
+                        "ophthalmology": {
+                          "tags": ["health", "medicine", "ophthalmology"],
+                          "text": "Офталмология",
+                          "keywords": ["офталмология", "офталмолог", "окулист", "очен лекар", "очен специалист"]
+                        }
+                      }
+                    },
+                    "medical document": {
+                      "tags": ["health", "medicine", "document"],
+                      "text": "Медицински документ",
+                      "keywords": [
+                        "медицински документи",
+                        "лекарски документи",
+                        "медицински документ",
+                        "лекарски документ"
+                      ]
+                    },
+                    "patient": {
+                      "tags": ["health", "medicine", "person", "patient"],
+                      "text": "Пациент ",
+                      "keywords": ["пациенти", "пациент"]
+                    },
+                    "hospital room": {
+                      "tags": ["health", "medicine", "medical center", "place", "building", "room"],
+                      "text": "Болнична стая",
+                      "keywords": [
+                        "болнични стаи",
+                        "болнична стая",
+                        "болнична зона",
+                        "болнично пространство",
+                        "болнично отделение",
+                        "болнични отделения"
+                      ]
+                    }
+                  }
+                },
+                "odontology": {
+                  "text": "Одонтология",
+                  "tags": ["health", "odontology"],
+                  "keywords": ["одонтология", "зъболекарство", "зъболекар", "зъболекари", "стоматология", "стоматолог"]
+                },
+                "occupational therapy": {
+                  "text": "Ерготерапия",
+                  "tags": ["health", "occupational therapy"],
+                  "keywords": ["трудова терапия", "ерготерапия"]
+                },
+                "prevention measure": {
+                  "tags": ["health", "prevention measure"],
+                  "text": "Превантивна мярка",
+                  "keywords": ["превантивна мярка", "превантивни мерки"]
+                },
+                "lifestyle": {
+                  "tags": ["health", "lifestyle"],
+                  "text": "начин на живот",
+                  "keywords": ["начин на живот"],
+                  "children": {
+                    "healthy habit": {
+                      "tags": ["health", "lifestyle", "healthy habit"],
+                      "text": "Здравословен навик",
+                      "keywords": ["здравословни навици", "здравословен навик"]
+                    },
+                    "unhealthy habit": {
+                      "tags": ["health", "lifestyle", "unhealthy habit"],
+                      "text": "Нездравословен навик",
+                      "keywords": ["нездравословни навици", "нездравословен навик"],
+                      "children": {
+                        "addiction": {
+                          "tags": ["health", "lifestyle", "unhealthy habit", "addiction"],
+                          "text": "Пристрастяване",
+                          "keywords": ["пристрастяване"],
+                          "children": {
+                            "drug addiction": {
+                              "tags": ["health", "lifestyle", "unhealthy habit", "addiction", "drugs"],
+                              "text": "Наркомания",
+                              "keywords": [
+                                "пристрастяване към наркотици",
+                                "наркомания",
+                                "наркоманство",
+                                "наркозависимост",
+                                "веществена зависимост"
+                              ],
+                              "children": {
+                                "alcoholism": {
+                                  "tags": ["health", "lifestyle", "unhealthy habit", "addiction", "drugs", "alcohol"],
+                                  "text": "Алкохолизъм",
+                                  "keywords": ["разстройство при употреба на алкохол", "алкохолизъм"]
+                                },
+                                "smoking": {
+                                  "tags": ["health", "lifestyle", "unhealthy habit", "addiction", "drugs", "smoking"],
+                                  "text": "Тютюнопушене",
+                                  "keywords": ["тютюнопушене", "пушене"]
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "natural science": {
+              "text": "природни науки",
+              "tags": [],
+              "keywords": ["natural sciences"],
+              "children": {
+                "astronomy": {
+                  "text": "Астрономия",
+                  "tags": ["astronomy"],
+                  "keywords": ["astronomy"],
+                  "children": {
+                    "planet": {
+                      "tags": ["astronomy", "planet"],
+                      "text": "Планета",
+                      "keywords": ["planets", "planet"]
+                    }
+                  }
+                },
+                "biology": {
+                  "text": "Биология",
+                  "tags": ["biology"],
+                  "keywords": ["biology"],
+                  "children": {
+                    "ecology": {
+                      "tags": ["biology", "ecology"],
+                      "text": "Екология",
+                      "keywords": ["ecology"]
+                    }
+                  }
+                },
+                "geography": {
+                  "text": "Geography",
+                  "tags": ["geography"],
+                  "keywords": ["geography"],
+                  "children": {
+                    "physical geography": {
+                      "text": "Физическа география",
+                      "tags": ["geography", "physical geography"],
+                      "keywords": [
+                        "physical geography",
+                        "natural environment",
+                        "natural environments",
+                        "natural habitat",
+                        "natural habitats",
+                        "environment"
+                      ],
+                      "children": {
+                        "landform": {
+                          "tags": ["geography", "physical geography", "landform"],
+                          "text": "Релеф",
+                          "keywords": ["landforms", "landform"],
+                          "children": {
+                            "river": {
+                              "tags": ["geography", "physical geography", "landform", "river"],
+                              "text": "Река",
+                              "keywords": ["rivers", "river"]
+                            },
+                            "sea and oceans": {
+                              "tags": ["geography", "physical geography", "landform", "sea", "ocean"],
+                              "text": "Море и океани",
+                              "keywords": ["sea", "seas", "ocean", "oceans"]
+                            }
+                          }
+                        },
+                        "natural habitat": {
+                          "tags": ["geography", "physical geography", "natural habitat"],
+                          "text": "Естествена среда",
+                          "keywords": [
+                            "natural habitats",
+                            "natural habitat",
+                            "natural environment",
+                            "natural enviroments"
+                          ]
+                        }
+                      }
+                    },
+                    "political geography": {
+                      "text": "Политическа география",
+                      "tags": ["geography", "political geography"],
+                      "keywords": ["political geography"],
+                      "children": {
+                        "continent": {
+                          "text": "Континент",
+                          "tags": ["geography", "political geography", "continent"],
+                          "keywords": ["continents", "continent"]
+                        },
+                        "country": {
+                          "text": "Страна",
+                          "tags": ["geography", "political geography", "country"],
+                          "keywords": ["countries", "country"]
+                        },
+                        "region": {
+                          "text": "Регион",
+                          "tags": ["geography", "political geography", "region"],
+                          "keywords": ["regions", "region", "state", "states"]
+                        },
+                        "province": {
+                          "text": "Провинция",
+                          "tags": ["geography", "political geography", "province"],
+                          "keywords": ["provinces", "province"]
+                        },
+                        "spain region": {
+                          "text": "Регион на Испания",
+                          "tags": ["geography", "political geography", "spain region"],
+                          "keywords": [
+                            "Spain regions",
+                            "Spain region",
+                            "autonomous community",
+                            "autonomous communities"
+                          ]
+                        },
+                        "spain province": {
+                          "text": "Провинция на Испания",
+                          "tags": ["geography", "political geography", "spain province"],
+                          "keywords": ["Spain provinces", "Spain province"]
+                        },
+                        "city": {
+                          "text": "Град",
+                          "tags": ["geography", "political geography", "city"],
+                          "keywords": ["cities", "city"]
+                        },
+                        "flag": {
+                          "tags": ["geography", "political geography", "flag"],
+                          "text": "Флаг",
+                          "keywords": ["flags", "flag"]
+                        }
+                      }
+                    }
+                  }
+                },
+                "meteorology": {
+                  "text": "Метеорология",
+                  "tags": ["meteorology"],
+                  "keywords": ["meteorology", "weather", "climate", "climates", "climatology"],
+                  "children": {
+                    "atmospheric phenomena": {
+                      "text": "Атмосферни явления",
+                      "tags": ["meteorology", "atmospheric phenomena"],
+                      "keywords": ["atmospheric phenomena", "atmospheric phenomenon"]
+                    },
+                    "natural disaster": {
+                      "tags": ["meteorology", "natural disaster"],
+                      "text": "Природно бедствие",
+                      "keywords": [
+                        "natural disasters",
+                        "natural disaster",
+                        "catastrophes",
+                        "catastrophe",
+                        "meteorological catastrophe",
+                        "meteorological catastrophes"
+                      ]
+                    }
+                  }
+                },
+                "oceanography": {
+                  "text": "Океанография",
+                  "tags": ["oceanography"],
+                  "keywords": ["oceanography", "sea science", "sea sciences"]
+                },
+                "paleontology": {
+                  "text": "Палеонтология",
+                  "tags": ["paleontology"],
+                  "keywords": ["paleontology", "palaeontology"]
+                },
+                "physics": {
+                  "tags": ["physics"],
+                  "text": "Физика",
+                  "keywords": ["physics"]
+                },
+                "chemistry": {
+                  "tags": ["chemistry"],
+                  "text": "Химия",
+                  "keywords": ["chemistry"]
+                },
+                "geology": {
+                  "tags": ["geology"],
+                  "text": "Геология",
+                  "keywords": ["geology"]
+                }
+              }
+            },
+            "social science": {
+              "text": "Социология",
+              "tags": [],
+              "keywords": ["social sciences"],
+              "children": {
+                "law": {
+                  "text": "Закон",
+                  "tags": ["law"],
+                  "keywords": ["law"],
+                  "children": {
+                    "crime": {
+                      "text": "Престъпление",
+                      "tags": ["law", "crime"],
+                      "keywords": ["crimes", "crime", "felony", "offense"],
+                      "children": {
+                        "sexual crime": {
+                          "text": "Сексуални престъпления",
+                          "tags": ["law", "crime", "sexual crime"],
+                          "keywords": ["sexual crimes", "sexual crime", "sexual assault", "sexual assaults"]
+                        },
+                        "gender violence": {
+                          "tags": ["law", "crime", "gender violence"],
+                          "text": "Домашно насилие",
+                          "keywords": ["gender violence"]
+                        },
+                        "bullying": {
+                          "tags": ["law", "crime", "bullying"],
+                          "text": "Тормоз",
+                          "keywords": ["bullying"]
+                        }
+                      }
+                    },
+                    "legislation": {
+                      "text": "Законодателство",
+                      "tags": ["law", "legislation"],
+                      "keywords": ["legislation"]
+                    }
+                  }
+                },
+                "economy": {
+                  "text": "Икономика",
+                  "tags": ["economy"],
+                  "keywords": ["economy"],
+                  "children": {
+                    "money": {
+                      "text": "Пари",
+                      "tags": ["economy", "money"],
+                      "keywords": ["money", "monetary system", "coinage", "cash"],
+                      "children": {
+                        "bill": {
+                          "text": "сметка",
+                          "tags": ["economy", "money", "bill"],
+                          "keywords": ["bills", "bill", "note", "notes"]
+                        },
+                        "foreign currency": {
+                          "text": "Чужда валута",
+                          "tags": ["economy", "money", "foreign currency"],
+                          "keywords": ["foreign currencies", "currency exchange", "foreign currency"]
+                        },
+                        "coin": {
+                          "text": "Монета",
+                          "tags": ["economy", "money", "coin"],
+                          "keywords": ["coins", "coin"]
+                        }
+                      }
+                    },
+                    "tax": {
+                      "text": "Данък",
+                      "tags": ["economy", "tax"],
+                      "keywords": ["taxes", "tax", "rate", "rates", "contribution", "contributions"]
+                    },
+                    "insurance": {
+                      "text": "Застраховка",
+                      "tags": ["economy", "insurance"],
+                      "keywords": ["insurances", "insurance"]
+                    }
+                  }
+                },
+                "history": {
+                  "text": "История",
+                  "tags": ["history"],
+                  "keywords": ["history"],
+                  "children": {
+                    "archaeology": {
+                      "text": "Археология",
+                      "tags": ["history", "archaeology"],
+                      "keywords": ["archaeology"]
+                    },
+                    "heraldry": {
+                      "text": "Хералдика",
+                      "tags": ["history", "heraldry"],
+                      "keywords": ["heraldry"]
+                    },
+                    "periods": {
+                      "tags": [],
+                      "text": "Периоди",
+                      "keywords": [],
+                      "children": {
+                        "prehistory": {
+                          "tags": ["history", "prehistory"],
+                          "text": "Праистория",
+                          "keywords": ["prehistory"]
+                        },
+                        "ancient history": {
+                          "tags": ["history", "ancient history"],
+                          "text": "Древна история",
+                          "keywords": ["ancient history"]
+                        },
+                        "middle ages": {
+                          "tags": ["history", "middle ages"],
+                          "text": "Средновековие",
+                          "keywords": ["middle ages"]
+                        },
+                        "early modern period": {
+                          "tags": ["history", "early modern period"],
+                          "text": "Ранномодерен период",
+                          "keywords": ["modern age"]
+                        },
+                        "late modern period": {
+                          "tags": ["history", "late modern period"],
+                          "text": "Съвременност",
+                          "keywords": ["contemporary age"]
+                        }
+                      }
+                    },
+                    "civilization": {
+                      "tags": ["history", "civilization"],
+                      "text": "Цивилизация",
+                      "keywords": ["civilizations", "civilization", "civilisation", "civilisations"],
+                      "children": {
+                        "rome": {
+                          "tags": ["history", "civilization", "Rome"],
+                          "text": "Рим",
+                          "keywords": ["Roman Empire", "Rome", "Ancient Rome"]
+                        },
+                        "egypt": {
+                          "tags": ["history", "civilization", "Egypt"],
+                          "text": "Египет",
+                          "keywords": ["Ancient Egypt", "Egypt"]
+                        },
+                        "greece": {
+                          "tags": ["history", "civilization", "Greece"],
+                          "text": "Гърция",
+                          "keywords": ["Classical Greece", "Greece"]
+                        },
+                        "iberians": {
+                          "tags": ["history", "civilization", "Iberians"],
+                          "text": "Иберийци",
+                          "keywords": ["Iberians"]
+                        }
+                      }
+                    }
+                  }
+                },
+                "psychology": {
+                  "text": "Психология",
+                  "tags": ["psychology"],
+                  "keywords": ["psychology"],
+                  "children": {
+                    "human relations": {
+                      "text": "Човешки отношения",
+                      "tags": [],
+                      "keywords": ["human relations"],
+                      "children": {
+                        "human response": {
+                          "text": "Човешки отговор",
+                          "tags": ["psychology", "human response"],
+                          "keywords": [
+                            "human responses",
+                            "human response",
+                            "social conduct",
+                            "proper conduct",
+                            "proper conducts"
+                          ]
+                        },
+                        "feeling": {
+                          "text": "Чувство",
+                          "tags": ["psychology", "feeling", "emotion"],
+                          "keywords": ["feelings", "feeling"]
+                        },
+                        "human value": {
+                          "text": "Човешка ценност",
+                          "tags": ["psychology", "human value"],
+                          "keywords": ["human values", "human value"]
+                        },
+                        "disruptive behavior": {
+                          "tags": ["psychology", "disruptive behavior"],
+                          "text": "Разрушително поведение",
+                          "keywords": [
+                            "distuptive behaviors",
+                            "disruptive behavior",
+                            "improper conduct",
+                            "improper conducts",
+                            "disruptive behaviour",
+                            "disruptive behaviours",
+                            "misconduct",
+                            "misconducts"
+                          ]
+                        }
+                      }
+                    },
+                    "therapy": {
+                      "tags": ["psychology", "therapy"],
+                      "text": "Терапия",
+                      "keywords": ["therapies", "therapy"]
+                    }
+                  }
+                },
+                "sociology": {
+                  "text": "Социология",
+                  "tags": ["sociology"],
+                  "keywords": ["sociology"],
+                  "children": {
+                    "social movement": {
+                      "tags": ["sociology", "social movement"],
+                      "text": "Социално движение",
+                      "keywords": ["social movements", "social movement"]
+                    }
+                  }
+                },
+                "speech therapy": {
+                  "tags": ["speech therapy"],
+                  "text": "Логопедия",
+                  "keywords": ["speech therapy"]
+                }
+              }
+            },
+            "applied science": {
+              "tags": [],
+              "text": "Приложна наука",
+              "keywords": [],
+              "children": {
+                "engineering": {
+                  "tags": ["engineering"],
+                  "text": "Инженерство",
+                  "keywords": ["engineering"]
+                },
+                "architecture": {
+                  "tags": ["architecture", "building"],
+                  "text": "Архитектура",
+                  "keywords": ["architecture"],
+                  "children": {
+                    "architectural element": {
+                      "tags": ["architecture", "building", "architectural element"],
+                      "text": "Архитектурен елемент",
+                      "keywords": ["architectural elements", "architectural element"]
+                    }
+                  }
+                },
+                "agronomy": {
+                  "tags": ["agriculture", "agronomy"],
+                  "text": "Агрономия",
+                  "keywords": ["agronomy", "crop management", "crop advisory"]
+                },
+                "computing": {
+                  "tags": ["computing"],
+                  "text": "Изчислителна техника",
+                  "keywords": ["computer science", "computing"],
+                  "children": {
+                    "hardware": {
+                      "tags": ["computing", "hardware"],
+                      "text": "Хардуер",
+                      "keywords": ["hardware", "computer component", "computer components"]
+                    }
+                  }
+                },
+                "veterinary medicine": {
+                  "tags": ["veterinary medicine"],
+                  "text": "Ветеринарна медицина",
+                  "keywords": ["veterinary medicine", "veterinary science"]
+                }
+              }
+            },
+            "formal science": {
+              "tags": [],
+              "text": "Формална наука",
+              "keywords": ["formal science"],
+              "children": {
+                "mathematics": {
+                  "tags": ["mathematics"],
+                  "text": "Математика",
+                  "keywords": ["mathematics"],
+                  "children": {
+                    "geometry": {
+                      "tags": ["mathematics", "geometry"],
+                      "text": "Геометрия",
+                      "keywords": ["geometry", "geometric shapes", "geometric shape"]
+                    },
+                    "basic concepts": {
+                      "tags": ["mathematics", "basic concepts"],
+                      "text": "Основни понятия",
+                      "keywords": ["basic concepts of maths", "maths basic concepts"]
+                    },
+                    "measurement unit": {
+                      "tags": ["mathematics", "measurement unit"],
+                      "text": "Мерна единица",
+                      "keywords": ["measurement units", "measurement unit"]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "humanities": {
+          "text": "Хуманитарни науки",
+          "tags": [],
+          "keywords": ["humanities"],
+          "children": {
+            "literature": {
+              "text": "Литература",
+              "tags": ["literature"],
+              "keywords": ["literature"],
+              "children": {
+                "literacy genre": {
+                  "text": "Литературен жанр",
+                  "tags": ["literature", "literacy genre"],
+                  "keywords": ["literacy genres", "literacy genre"]
+                }
+              }
+            },
+            "library science": {
+              "tags": ["library science"],
+              "text": "Библиотекознание",
+              "keywords": ["library science", "library studies", "bibliothecography", "library economy", "library"],
+              "children": {
+                "universal decimal classification": {
+                  "tags": ["library science", "decimal classification"],
+                  "text": "Универсална десетична класификация",
+                  "keywords": ["Universal Decimal Classification", "UDC"]
+                }
+              }
+            }
+          }
+        },
+        "core vocabulary-knowledge": {
+          "tags": ["core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary related to knowledge", "core vocabulary"]
+        }
+      }
+    },
+    "religion": {
+      "text": "Религия",
+      "tags": ["religion"],
+      "keywords": ["вяра", "вероизповедание", "вярване", "религия", "религии"],
+      "children": {
+        "christianity": {
+          "tags": ["religion", "christianity"],
+          "text": "Християнството",
+          "keywords": ["Christianity", "Christian religion"]
+        },
+        "islamism": {
+          "tags": ["religion", "islamism"],
+          "text": "Ислямизъм",
+          "keywords": ["islam", "Islamism"]
+        },
+        "judaism": {
+          "tags": ["religion", "judaism"],
+          "text": "Юдаизъм",
+          "keywords": ["judaism"]
+        },
+        "buddhism": {
+          "tags": ["religion", "buddhism"],
+          "text": "Будизъм",
+          "keywords": ["buddhism"]
+        },
+        "hinduism": {
+          "tags": ["religion", "hinduism"],
+          "text": "Индуизъм",
+          "keywords": ["Hinduism"]
+        },
+        "religious object": {
+          "tags": ["religion", "object"],
+          "text": "Религиозен обект",
+          "keywords": ["religious object", "religious objects", "liturgical object", "liturgical objects"]
+        },
+        "religious place": {
+          "tags": ["religion", "place"],
+          "text": "Религиозно място",
+          "keywords": ["religious places", "religious place"]
+        },
+        "religious person": {
+          "tags": ["religion", "person"],
+          "text": "Религиозен човек",
+          "keywords": ["religious people", "religious person"]
+        },
+        "religious character": {
+          "tags": ["religion", "character"],
+          "text": "Религиозен символ ",
+          "keywords": ["religious characters", "religious character"]
+        },
+        "religious act": {
+          "tags": ["religion", "event"],
+          "text": "Религиозно събитие",
+          "keywords": ["religious acts", "religious act"]
+        },
+        "core vocabulary-religion": {
+          "tags": ["religion", "core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary related to religion", "core vocabulary"]
+        }
+      }
+    },
+    "living being": {
+      "text": "Живо същество",
+      "tags": [],
+      "keywords": [
+        "твар",
+        "създание",
+        "жив организъм",
+        "човек ",
+        "животно ",
+        "животни ",
+        "растение ",
+        "растения ",
+        "природа ",
+        "хора ",
+        "организъм ",
+        "цветя ",
+        "дървета ",
+        "същество "
+      ],
+      "children": {
+        "person": {
+          "text": "Човек ",
+          "tags": [],
+          "keywords": [],
+          "children": {
+            "group": {
+              "text": "Група",
+              "tags": ["person", "group"],
+              "keywords": ["group of people", "collective", "group", "groups", "group of persons"]
+            },
+            "human body": {
+              "text": "Човешко тяло",
+              "tags": ["human body"],
+              "keywords": ["human body"],
+              "children": {
+                "human anatomy": {
+                  "text": "Човешка анатомия",
+                  "tags": ["human body", "anatomy", "human anatomy"],
+                  "keywords": ["human anatomy", "anatomy"]
+                },
+                "physiology": {
+                  "text": "Физиология",
+                  "tags": ["human body", "physiology", "human physiology"],
+                  "keywords": ["physiology", "human physiology", "systems"],
+                  "children": {
+                    "cardiovascular system": {
+                      "text": "Сърдечносъдова система",
+                      "tags": ["human body", "physiology", "human physiology", "cardiovascular system"],
+                      "keywords": ["cardiovascular system"]
+                    },
+                    "digestive system": {
+                      "text": "Храносмилателна система",
+                      "tags": ["human body", "human physiology", "physiology", "digestive system"],
+                      "keywords": ["digestive system"]
+                    },
+                    "excretory system": {
+                      "text": "Отделителна система",
+                      "tags": ["human body", "physiology", "human physiology", "excretory system"],
+                      "keywords": ["excretory system"]
+                    },
+                    "locomotor system": {
+                      "text": "Локомоторна система",
+                      "tags": ["human body", "physiology", "human physiology", "locomotor system"],
+                      "keywords": ["locomotor system", "locomotor apparatus"]
+                    },
+                    "reproductive system": {
+                      "text": "Репродуктивна система",
+                      "tags": ["human body", "physiology", "human physiology", "reproductive system"],
+                      "keywords": ["reproductive system"]
+                    },
+                    "respiratory system": {
+                      "text": "Дихателна система",
+                      "tags": ["human body", "physiology", "human physiology", "respiratory system"],
+                      "keywords": ["respiratory system"]
+                    },
+                    "joint system": {
+                      "text": "Ставна система",
+                      "tags": ["human body", "physiology", "human physiology", "joint system"],
+                      "keywords": ["joint system"]
+                    },
+                    "circulatory system": {
+                      "text": "Кръвоносна система",
+                      "tags": ["human body", "physiology", "human physiology", "circulatory system"],
+                      "keywords": ["circulatory system"]
+                    },
+                    "endocrine system": {
+                      "text": "Ендокринна система",
+                      "tags": ["human body", "physiology", "human physiology", "endocrine system"],
+                      "keywords": ["endocrine system"]
+                    },
+                    "immune system": {
+                      "text": "Имунна система",
+                      "tags": ["human body", "physiology", "human physiology", "immune system"],
+                      "keywords": ["immune system"]
+                    },
+                    "lymphatic system": {
+                      "text": "Лимфна система",
+                      "tags": ["human body", "physiology", "human physiology", "lymphatic system"],
+                      "keywords": ["lymphatic system"]
+                    },
+                    "muscular system": {
+                      "text": "Мускулна система",
+                      "tags": ["human body", "physiology", "human physiology", "muscular system"],
+                      "keywords": ["muscular system"]
+                    },
+                    "nervous system": {
+                      "text": "Нервна система",
+                      "tags": ["human body", "physiology", "human physiology", "nervous system"],
+                      "keywords": ["nervous system"]
+                    },
+                    "osseous system": {
+                      "text": "Костна система",
+                      "tags": ["human body", "physiology", "human physiology", "osseous system"],
+                      "keywords": ["osseous system", "skeletal system"]
+                    },
+                    "integumentary system": {
+                      "text": "Покривна система",
+                      "tags": ["human body", "human physiology", "physiology", "integumentary system"],
+                      "keywords": ["integumentary system", "tegumentary system"]
+                    },
+                    "senses": {
+                      "text": "Сетива",
+                      "tags": ["human body", "physiology", "human physiology", "senses"],
+                      "keywords": ["senses"]
+                    },
+                    "visual system": {
+                      "tags": ["human body", "physiology", "human physiology", "visual system"],
+                      "text": "Визуална система",
+                      "keywords": ["visual system"]
+                    },
+                    "auditory system": {
+                      "tags": ["human body", "physiology", "human physiology", "auditory system"],
+                      "text": "Слухова система",
+                      "keywords": ["auditory system"]
+                    }
+                  }
+                },
+                "sexuality": {
+                  "text": "Сексуалност",
+                  "tags": ["sexuality"],
+                  "keywords": ["sexuality", "sexual"],
+                  "children": {
+                    "gender identity": {
+                      "text": "Полова идентичност",
+                      "tags": ["sexuality", "gender identity"],
+                      "keywords": ["gender identity"]
+                    },
+                    "sexual orientation": {
+                      "text": "Сексуална ориентация",
+                      "tags": ["sexuality", "sexual orientation"],
+                      "keywords": ["sexual orientation"]
+                    },
+                    "sexual practice": {
+                      "text": "Сексуална практика",
+                      "tags": ["sexuality", "sexual practice"],
+                      "keywords": ["sexual practices", "sexual practice"]
+                    },
+                    "contraceptive method": {
+                      "text": "Контрацептивен метод",
+                      "tags": ["sexuality", "contraceptive method"],
+                      "keywords": ["contraceptive methods", "contraceptive method", "contraceptive", "contraceptives"]
+                    }
+                  }
+                },
+                "corporal hygiene": {
+                  "tags": ["human body", "hygiene", "corporal hygiene"],
+                  "text": "Телесна хигиена",
+                  "keywords": ["corporal hygiene", "body hygiene", "personal hygiene"]
+                },
+                "human reproduction": {
+                  "tags": ["human body", "human reproduction"],
+                  "text": "Размножаване на човека",
+                  "keywords": ["human reproduction", "pregnancy", "gestation", "pregnancies", "gestations"]
+                },
+                "intimate hygiene": {
+                  "tags": ["human body", "intimate hygiene"],
+                  "text": "Интимна хигиена",
+                  "keywords": ["intimate hygiene"]
+                },
+                "physical features": {
+                  "tags": ["human body", "physical features"],
+                  "text": "Физически характеристики",
+                  "keywords": ["physical features", "physical characteristics", "physical traits"]
+                },
+                "body sensation": {
+                  "tags": ["human body", "body sensation"],
+                  "text": "Телесно усещане",
+                  "keywords": ["body sensations", "bodily sensations"]
+                },
+                "body position": {
+                  "tags": ["human body", "position"],
+                  "text": "Позиция на тялото",
+                  "keywords": ["body positions", "body position"]
+                }
+              }
+            },
+            "character": {
+              "text": "Герой",
+              "tags": ["character"],
+              "keywords": ["characters", "character"],
+              "children": {
+                "movie character": {
+                  "text": "Филмов герой",
+                  "tags": ["character", "movie character", "cinema"],
+                  "keywords": ["movie characters", "movie character"]
+                },
+                "mythological character": {
+                  "text": "Митологичен герой",
+                  "tags": ["character", "mythological character", "mythology"],
+                  "keywords": ["mythological characters", "mythological character"]
+                },
+                "comic character": {
+                  "tags": ["character", "comic character", "comic"],
+                  "text": "Комичен герой",
+                  "keywords": ["comic characters", "comic character"]
+                },
+                "historical character": {
+                  "tags": ["character", "historical character", "history"],
+                  "text": "Историческа личност",
+                  "keywords": ["historical characters", "historical character"]
+                },
+                "book character": {
+                  "tags": ["character", "book character", "literature"],
+                  "text": "Книжен герой",
+                  "keywords": ["book characters", "book character", "literary character", "literary characters"],
+                  "children": {
+                    "tale character": {
+                      "tags": ["character", "book character", "tale character", "literature"],
+                      "text": "Приказен герой",
+                      "keywords": ["tale characters", "tale character"]
+                    }
+                  }
+                }
+              }
+            },
+            "leader": {
+              "text": "Лидер",
+              "tags": ["person", "leader"],
+              "keywords": ["government people", "leader", "leaders", "governor", "governors"]
+            },
+            "person according to their age": {
+              "text": "Хората според възрастта им",
+              "tags": ["person"],
+              "keywords": ["people", "person", "persons"],
+              "children": {
+                "teenager": {
+                  "text": "Тийнейджър",
+                  "tags": ["person", "teenager"],
+                  "keywords": ["teenagers", "teenager"]
+                },
+                "adult": {
+                  "text": "Възрастен",
+                  "tags": ["person", "adult"],
+                  "keywords": ["adults", "adult"]
+                },
+                "baby": {
+                  "text": "Бебе ",
+                  "tags": ["person", "baby"],
+                  "keywords": ["babies", "baby", "toddler", "toddlers", "newborn", "newborn baby"]
+                },
+                "child": {
+                  "text": "Дете ",
+                  "tags": ["person", "child"],
+                  "keywords": ["kids", "kid", "child", "children", "childhood", "girl", "girls", "boy", "boys"]
+                },
+                "elderly": {
+                  "text": "Стар човек ",
+                  "tags": ["person", "elderly"],
+                  "keywords": ["elderlies", "elderly", "senior citizen", "pensioner", "old", "old age"]
+                }
+              }
+            },
+            "marital status": {
+              "tags": ["person", "marital status"],
+              "text": "Семейно положение",
+              "keywords": ["marital status", "civil status"]
+            },
+            "family": {
+              "tags": ["person", "family"],
+              "text": "Семейство ",
+              "keywords": ["family", "family member", "family members"]
+            },
+            "basic needs": {
+              "tags": ["person", "basic needs"],
+              "text": "Основни нужди",
+              "keywords": ["basic needs", "basic wants", "basic need", "basic want", "basic needs and wants"]
+            },
+            "routine": {
+              "tags": ["person", "routine"],
+              "text": "Ежедневие ",
+              "keywords": ["routines", "routine"]
+            },
+            "indigenouos people": {
+              "tags": ["person"],
+              "text": "Indigenouos people",
+              "keywords": []
+            }
+          }
+        },
+        "animal": {
+          "text": "Животно ",
+          "tags": ["animal"],
+          "keywords": ["animals", "animal"],
+          "children": {
+            "animal anatomy": {
+              "text": "Анатомия на животните",
+              "tags": ["animal", "anatomy", "animal anatomy"],
+              "keywords": ["animal anatomy"]
+            },
+            "animal nutrition": {
+              "text": "Хранене на животните",
+              "tags": ["animal", "animal nutrition"],
+              "keywords": ["animal nutrition"],
+              "children": {
+                "carnivorous": {
+                  "text": "Месоядни",
+                  "tags": ["animal", "carnivorous"],
+                  "keywords": ["carnivorous animals", "carnivorous", "carnivore"]
+                },
+                "herbivorous": {
+                  "text": "Тревопасни",
+                  "tags": ["animal", "herbivorous"],
+                  "keywords": ["herbivorous animals", "herbivorous", "herbivore"]
+                },
+                "omnivorous": {
+                  "text": "Всеядни",
+                  "tags": ["animal", "omnivorous"],
+                  "keywords": ["omnivorous animals", "omnivorous"]
+                }
+              }
+            },
+            "animal skeleton": {
+              "text": " животински скелет",
+              "tags": ["animal skeleton", "animal"],
+              "keywords": ["animal skeleton"],
+              "children": {
+                "invertebrate animal": {
+                  "text": "Безгръбначно животно",
+                  "tags": ["animal", "invertebrate"],
+                  "keywords": ["invertebrate animals", "invertebrate", "invertebrates"],
+                  "children": {
+                    "annelid": {
+                      "text": "червей",
+                      "tags": ["animal", "invertebrate", "annelid"],
+                      "keywords": ["annelid", "annelids"]
+                    },
+                    "arthropod": {
+                      "text": "Членестоноги",
+                      "tags": ["animal", "invertebrate", "arthropod"],
+                      "keywords": ["arthropods", "arthropod"],
+                      "children": {
+                        "arachnid": {
+                          "text": "паякообразни",
+                          "tags": ["animal", "invertebrate", "arthropod", "arachnid"],
+                          "keywords": ["arachnids", "arachnid"]
+                        },
+                        "crustacean": {
+                          "text": "Ракообразни",
+                          "tags": ["animal", "invertebrate", "arthropod", "crustacean"],
+                          "keywords": ["crustaceans", "crustacean"]
+                        },
+                        "insect": {
+                          "text": "Насекомо",
+                          "tags": ["animal", "invertebrate", "arthropod", "insect"],
+                          "keywords": ["insects", "insect"]
+                        }
+                      }
+                    },
+                    "coelenterata": {
+                      "text": "коелентерат",
+                      "tags": ["animal", "invertebrate", "coelenterata"],
+                      "keywords": ["coelenterata", "coelenterates"]
+                    },
+                    "echinoderm": {
+                      "text": "Ехинодерма",
+                      "tags": ["animal", "invertebrate", "echinoderm"],
+                      "keywords": ["echinoderms", "echinoderm"]
+                    },
+                    "sponge": {
+                      "text": "Гъба",
+                      "tags": ["animal", "invertebrate", "sponge"],
+                      "keywords": ["sponges", "sponge"]
+                    },
+                    "mollusc": {
+                      "text": "мекотело",
+                      "tags": ["animal", "invertebrate", "mollusc"],
+                      "keywords": ["molluscs", "mollusc"]
+                    }
+                  }
+                },
+                "vertebrate": {
+                  "text": "Гръбначни",
+                  "tags": ["animal", "vertebrate"],
+                  "keywords": ["vertebrate animals", "vertebrates", "vertebrate", "vertebrate animal"],
+                  "children": {
+                    "amphibian": {
+                      "text": "Земноводни",
+                      "tags": ["animal", "vertebrate", "amphibian"],
+                      "keywords": ["amphibians", "amphibian"]
+                    },
+                    "bird": {
+                      "text": "Птица",
+                      "tags": ["animal", "vertebrate", "bird"],
+                      "keywords": ["birds", "bird"]
+                    },
+                    "mammal": {
+                      "text": "Бозайник",
+                      "tags": ["animal", "vertebrate", "mammal"],
+                      "keywords": ["mammals", "mammal"]
+                    },
+                    "fish-animal": {
+                      "text": "Риби",
+                      "tags": ["animal", "vertebrate", "fish"],
+                      "keywords": ["fishes", "fish"]
+                    },
+                    "reptile": {
+                      "text": "Влечуго",
+                      "tags": ["animal", "vertebrate", "reptile"],
+                      "keywords": ["reptiles", "reptile"]
+                    }
+                  }
+                }
+              }
+            },
+            "animal reproduction": {
+              "text": "Размножаване на животни",
+              "tags": ["animal", "animal reproduction"],
+              "keywords": ["animals reproduction", "animals according to their reproduction", "animal reproduction"],
+              "children": {
+                "oviparous": {
+                  "text": "Яйценосен",
+                  "tags": ["animal", "oviparous"],
+                  "keywords": ["oviparous animals", "oviparous"]
+                },
+                "ovoviviparous": {
+                  "text": "Ововивиращи",
+                  "tags": ["animal", "ovoviviparous"],
+                  "keywords": ["ovoviviparous animals", "ovoviviparous"]
+                },
+                "viviparous": {
+                  "text": "Живороден",
+                  "tags": ["animal", "viviparous"],
+                  "keywords": ["viviparous animals", "viviparous"]
+                }
+              }
+            },
+            "animal physiology": {
+              "text": "Физиология на животните",
+              "tags": ["animal", "animal physiology"],
+              "keywords": ["animal physiology"]
+            },
+            "animal according to their environment": {
+              "text": "Животното според тяхната среда",
+              "tags": [],
+              "keywords": [],
+              "children": {
+                "aquatic animal": {
+                  "text": "Водно животно",
+                  "tags": ["animal", "aquatic animal"],
+                  "keywords": ["aquatic animals", "water animals", "aquatic animal", "water animal"],
+                  "children": {
+                    "river animal": {
+                      "text": "Речно животно",
+                      "tags": ["animal", "aquatic animal", "freshwater animal", "river"],
+                      "keywords": ["river animals", "river animal"]
+                    },
+                    "marine animal": {
+                      "text": "Морско животно",
+                      "tags": ["animal", "aquatic animal", "marine animal", "sea"],
+                      "keywords": ["marine animals", "sea animals", "marine animal", "sea animal"]
+                    }
+                  }
+                },
+                "terrestrial animal": {
+                  "text": "Наземно животно",
+                  "tags": ["animal", "terrestrial animal"],
+                  "keywords": ["terrestrial animals", "land animals", "terrestrial animal", "land animal"]
+                },
+                "flying animal": {
+                  "text": "Летящо животно",
+                  "tags": ["animal", "flying animal"],
+                  "keywords": ["flying animals", "flying animal", "aerial animal", "aerial animals"]
+                }
+              }
+            },
+            "animal group": {
+              "tags": ["animal", "group"],
+              "text": "Група животни",
+              "keywords": ["animal group"]
+            },
+            "animal housing": {
+              "tags": ["animal", "animal housing"],
+              "text": "Животинска среда ",
+              "keywords": ["animal housing"]
+            },
+            "animal-assisted therapy": {
+              "tags": ["animal", "animal-assisted therapy"],
+              "text": "Терапия с помощта на животни",
+              "keywords": ["animal-assisted therapies", "animal-assisted therapy"],
+              "children": {
+                "dog-assisted therapy": {
+                  "tags": ["animal", "animal-assisted therapy", "dog-assisted therapy"],
+                  "text": "Кучешка асистирана терапия",
+                  "keywords": ["dog-assisted therapy"]
+                },
+                "equine-assisted therapy": {
+                  "tags": ["animal", "animal-assisted therapy", "equine-assisted therapy"],
+                  "text": "Терапия с помощта на коне",
+                  "keywords": [
+                    "equine-assisted therapies",
+                    "equine-assisted therapy",
+                    "horse-assisted therapy",
+                    "horse-assisted therapies"
+                  ]
+                }
+              }
+            },
+            "pet": {
+              "tags": ["animal", "pet"],
+              "text": "Домашен любимец",
+              "keywords": ["pets", "pet"]
+            },
+            "animal behaviour": {
+              "tags": ["animal", "animal behavior"],
+              "text": "Поведение на животните",
+              "keywords": ["animal behaviours", "animal behaviour", "animal behavior", "animal behaviors"]
+            },
+            "domestic animal": {
+              "tags": ["animal", "domestic"],
+              "text": "Домашно животно",
+              "keywords": ["domestic animals", "domestic animal"]
+            },
+            "wild animal": {
+              "tags": ["animal", "wild"],
+              "text": "Диво животно",
+              "keywords": ["wild animals"]
+            }
+          }
+        },
+        "plant": {
+          "text": "Растение",
+          "tags": ["plant"],
+          "keywords": ["plants", "plant"],
+          "children": {
+            "plant anatomy": {
+              "text": "Анатомия на растенията",
+              "tags": ["plant", "plant anatomy", "anatomy"],
+              "keywords": ["plant anatomy", "phytotomy"]
+            },
+            "plant physiology": {
+              "text": "Физиология на растенията",
+              "tags": ["plant", "plant physiology"],
+              "keywords": ["plant physiology"]
+            },
+            "plant classification": {
+              "text": "Класификация на растенията",
+              "tags": [],
+              "keywords": [],
+              "children": {
+                "tree": {
+                  "text": "Дърво",
+                  "tags": ["plant", "tree"],
+                  "keywords": ["trees", "tree"]
+                },
+                "bush": {
+                  "text": "храст",
+                  "tags": ["plant", "bush"],
+                  "keywords": ["bushes", "bush"]
+                },
+                "cactus": {
+                  "text": "Кактус",
+                  "tags": ["plant", "cactus"],
+                  "keywords": ["cactus"]
+                },
+                "fungus": {
+                  "text": "Fungus",
+                  "tags": ["plant", "fungus"],
+                  "keywords": ["fungus"]
+                },
+                "flower": {
+                  "tags": ["plant", "flower"],
+                  "text": "Цвете",
+                  "keywords": ["flowers", "flower"]
+                },
+                "aromatic plant": {
+                  "tags": ["plant", "aromatic plant"],
+                  "text": "Ароматно растение",
+                  "keywords": ["aromatic plants", "aromatic plant"]
+                },
+                "herbaceous plant": {
+                  "tags": ["plant", "hervaceouos plant"],
+                  "text": "Тревисто растение",
+                  "keywords": ["herbaceous plants", "herbaceous plant", "herbaceous"]
+                }
+              }
+            }
+          }
+        },
+        "extinct being": {
+          "text": "Изчезнали видове",
+          "tags": ["extinct being", "paleontology"],
+          "keywords": ["extinct beings", "extinct animals", "extinct being", "extinct animal"],
+          "children": {
+            "dinosaur": {
+              "text": "Динозавър",
+              "tags": ["animal", "extinct being", "dinosaur", "paleontology"],
+              "keywords": ["dinosaurs", "dinosaur"],
+              "children": {
+                "dinosaur anatomy": {
+                  "tags": ["animal", "extinct being", "dinosaur", "anatomy", "dinosaur anatomy"],
+                  "text": "Анатомия на динозаврите",
+                  "keywords": ["dinosaur anatomy"]
+                }
+              }
+            },
+            "fossil": {
+              "text": "Фосил",
+              "tags": ["extinct being", "fossil", "paleontology"],
+              "keywords": ["fossils", "fossil"]
+            }
+          }
+        },
+        "core vocabulary-living being": {
+          "tags": ["core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary related to living  being", "core vocabulary"]
+        }
+      }
+    },
+    "time": {
+      "text": "Време",
+      "tags": [],
+      "keywords": [
+        "час",
+        "период",
+        "сезон",
+        "календар ",
+        "дата ",
+        "ден ",
+        "нощ ",
+        "часовник ",
+        "график ",
+        "разписание ",
+        "таймер ",
+        "момент ",
+        "кога ",
+        "време ",
+        "сезони ",
+        "година ",
+        "месец ",
+        "месеци ",
+        "дни от седмицата ",
+        "понеделник ",
+        "вторник ",
+        "сряда ",
+        "четвъртък ",
+        "петък ",
+        "събота ",
+        "неделя ",
+        "почивни дни ",
+        "уикенд ",
+        "минута ",
+        "минути ",
+        "секунда ",
+        "секунди ",
+        "делнични дни ",
+        "ден от седмицата",
+        "делничен ден",
+        "почивен ден"
+      ],
+      "children": {
+        "chronological time": {
+          "text": "Хронологично време",
+          "tags": [],
+          "keywords": [],
+          "children": {
+            "event": {
+              "text": "Събитие",
+              "tags": ["event"],
+              "keywords": ["events", "event", "celebration", "celebrations", "occurrence", "occurrences"],
+              "children": {
+                "popular event": {
+                  "text": "Популярно събитие",
+                  "tags": ["event", "popular event"],
+                  "keywords": [
+                    "popular events",
+                    "traditional events",
+                    "popular event",
+                    "traditional event",
+                    "popular party",
+                    "popular parties",
+                    "traditional party",
+                    "traditional parties"
+                  ],
+                  "children": {
+                    "halloween": {
+                      "tags": ["event", "popular event", "halloween"],
+                      "text": "Хелоуин",
+                      "keywords": ["Halloween"]
+                    },
+                    "carnival": {
+                      "tags": ["event", "popular event", "carnival"],
+                      "text": "Карнавал",
+                      "keywords": ["празник", "увеселение", "маска", "маски", "парад", "шествие", "костюм", "костюми"]
+                    },
+                    "new year": {
+                      "tags": ["event", "popular event", "new year"],
+                      "text": "Нова година",
+                      "keywords": ["new year"]
+                    },
+                    "fiestas del pilar": {
+                      "tags": ["event", "popular event", "fiestas del pilar"],
+                      "text": "Фиеста де Пилар",
+                      "keywords": ["fiestas del Pilar"]
+                    },
+                    "popular festival": {
+                      "tags": ["event", "popular event", "popular festival"],
+                      "text": "Популярен фестивал",
+                      "keywords": ["popular festivals", "popular festival", "festival", "festivals"]
+                    },
+                    "christmas": {
+                      "tags": ["event", "popular event", "christmas"],
+                      "text": "Коледа",
+                      "keywords": ["christmas"]
+                    },
+                    "easter week": {
+                      "tags": ["event", "popular event", "easter week"],
+                      "text": "Великден",
+                      "keywords": ["easter week", "holy week"]
+                    }
+                  }
+                },
+                "religious event": {
+                  "text": "Религиозно събитие",
+                  "tags": ["event", "religious event"],
+                  "keywords": ["religious events", "religious event", "religious celebration", "religious celebrations"]
+                },
+                "social event": {
+                  "tags": ["event", "social event"],
+                  "text": "Социално събитие",
+                  "keywords": ["social events", "social event"],
+                  "children": {
+                    "birthday": {
+                      "tags": ["event", "social event", "birthday"],
+                      "text": "Рожден ден",
+                      "keywords": ["birthday"]
+                    },
+                    "wedding": {
+                      "tags": ["event", "social event", "wedding"],
+                      "text": "Сватба",
+                      "keywords": ["weddings", "wedding"]
+                    },
+                    "death": {
+                      "tags": ["event", "social event", "death"],
+                      "text": "Смърт",
+                      "keywords": ["decease", "death", "demise"]
+                    }
+                  }
+                },
+                "war": {
+                  "tags": ["event", "war"],
+                  "text": "Война",
+                  "keywords": ["war", "war event", "war events"]
+                }
+              }
+            },
+            "calendar": {
+              "text": "Календар",
+              "tags": ["time", "calendar"],
+              "keywords": ["calendars", "calendar"],
+              "children": {
+                "day": {
+                  "text": "Ден",
+                  "tags": ["time", "calendar", "day"],
+                  "keywords": ["days", "day", "weekday", "weekdays", "weekend"]
+                },
+                "month": {
+                  "text": "Месец",
+                  "tags": ["time", "calendar", "month"],
+                  "keywords": ["months", "month"]
+                },
+                "season": {
+                  "text": "Сезон",
+                  "tags": ["time", "calendar", "season"],
+                  "keywords": ["seasons", "season"]
+                },
+                "day time": {
+                  "tags": ["time", "calendar"],
+                  "text": "Ежедневие ",
+                  "keywords": ["day time"]
+                }
+              }
+            },
+            "unit of time": {
+              "text": "Единица за време",
+              "tags": ["time", "unit of time"],
+              "keywords": ["units of time", "time units", "time unit", "unit of time"],
+              "children": {
+                "day hours": {
+                  "tags": ["time", "unit of time", "day hours"],
+                  "text": "Дневни часове",
+                  "keywords": ["day hours", "telling time"]
+                }
+              }
+            },
+            "chronological instrument": {
+              "tags": ["chronological device", "time"],
+              "text": "Хронологичен инструмент",
+              "keywords": ["chronological instruments", "chronological instrument"]
+            }
+          }
+        },
+        "core vocabulary-time": {
+          "tags": ["core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary related to time", "core vocabulary"]
+        }
+      }
+    },
+    "object": {
+      "text": "Предмет",
+      "tags": ["object"],
+      "keywords": [
+        "предмет ",
+        "предмети ",
+        "вещ ",
+        "вещи ",
+        "пособие ",
+        "уред ",
+        "инструмент ",
+        "нещо ",
+        "неща ",
+        "обект ",
+        "обекти ",
+        "инструменти ",
+        "играчка ",
+        "играчки ",
+        "прибор ",
+        "прибори "
+      ],
+      "children": {
+        "object property": {
+          "text": "Свойство на предмета",
+          "tags": [],
+          "keywords": [],
+          "children": {
+            "color": {
+              "text": "Цвят",
+              "tags": ["color"],
+              "keywords": ["colors", "colours", "colour", "color"]
+            },
+            "shape": {
+              "text": "Форма",
+              "tags": ["shape"],
+              "keywords": ["shapes", "shape"]
+            },
+            "material": {
+              "text": "Material",
+              "tags": ["material"],
+              "keywords": ["materials", "material"],
+              "children": {
+                "derived material": {
+                  "text": "Производен материал",
+                  "tags": ["material", "derived material"],
+                  "keywords": ["derived materials", "derived material"]
+                },
+                "raw material": {
+                  "text": "Суров материал",
+                  "tags": ["material", "raw material"],
+                  "keywords": ["raw materials", "raw material"],
+                  "children": {
+                    "animal material": {
+                      "text": "животински материал",
+                      "tags": ["material", "raw material", "animal material"],
+                      "keywords": [
+                        "animal origin materials",
+                        "animal origin material",
+                        "animal material",
+                        "animal materials",
+                        "animal-derived material",
+                        "animal-derived materials"
+                      ]
+                    },
+                    "mineral origin material": {
+                      "text": "Материал с минерален произход",
+                      "tags": ["material", "raw material", "mineral origin material"],
+                      "keywords": [
+                        "mineral origin materials",
+                        "mineral origin material",
+                        "mineral material",
+                        "mineral materials",
+                        "mineral-derived material",
+                        "mineral-derived materials"
+                      ]
+                    },
+                    "vegetal origin material": {
+                      "text": "Материал от растителен произход",
+                      "tags": ["material", "raw material", "vegetal origin material"],
+                      "keywords": [
+                        "vegetal origin materials",
+                        "vegetal origin material",
+                        "vegetal-derived material",
+                        "vegetal-derived materials"
+                      ]
+                    },
+                    "fossil origin material": {
+                      "tags": ["material", "raw material", "fossil origin material"],
+                      "text": "Материал от фосилен произход",
+                      "keywords": ["fossil origin materials", "fossil origin material"]
+                    }
+                  }
+                }
+              }
+            },
+            "size": {
+              "text": "Размер",
+              "tags": ["size"],
+              "keywords": ["sizes", "size"]
+            },
+            "texture": {
+              "tags": ["texture"],
+              "text": "Текстура",
+              "keywords": ["textures", "texture"]
+            },
+            "pattern": {
+              "tags": ["pattern"],
+              "text": "модел",
+              "keywords": ["patterns", "pattern"]
+            }
+          }
+        },
+        "furniture": {
+          "tags": ["object", "furniture"],
+          "text": "Мебели",
+          "keywords": ["furniture", "piece of furniture", "pieces of furniture"]
+        },
+        "appliance": {
+          "tags": ["object", "appliance"],
+          "text": "Уред",
+          "keywords": ["appliances", "appliance", "machine", "machines", "device", "devices"],
+          "children": {
+            "mass media device": {
+              "tags": ["object", "appliance", "mass media device", "mass media"],
+              "text": "Устройство за масмедия",
+              "keywords": [
+                "mass media devices",
+                "mass media device",
+                "communication device",
+                "communication devices",
+                "communication apparatus"
+              ]
+            },
+            "chronological device": {
+              "tags": ["object", "appliance", "time", "chronological device"],
+              "text": "Хронологично устройство",
+              "keywords": ["chronological devices", "chronological device"]
+            },
+            "atmospheric device": {
+              "tags": ["object", "appliance", "atmospheric device"],
+              "text": "Атмосферно устройство",
+              "keywords": [
+                "atmospheric devices",
+                "atmospheric device",
+                "atmospheric instrument",
+                "atmospheric instruments"
+              ]
+            },
+            "electrical appliance": {
+              "tags": ["object", "appliance", "electrical appliance", "home"],
+              "text": "Електроуред",
+              "keywords": ["electrical appliances", "electrical appliance"]
+            },
+            "light fixture": {
+              "tags": ["object", "appliance", "light fixture", "home"],
+              "text": "Осветително тяло",
+              "keywords": ["light fixtures", "light fixture"]
+            },
+            "music device": {
+              "tags": ["object", "appliance", "music device"],
+              "text": "Музикално устройство",
+              "keywords": [
+                "music devices",
+                "music device",
+                "audio equipment",
+                "audio equipments",
+                "music player",
+                "music players"
+              ]
+            }
+          }
+        },
+        "cleaning product": {
+          "tags": ["object", "cleaning product"],
+          "text": "Почистващ продукт",
+          "keywords": ["cleaning products", "cleaning product"]
+        },
+        "hygiene product": {
+          "tags": ["object", "hygiene product", "hygiene", "corporal hygiene"],
+          "text": "Хигиенни продукти",
+          "keywords": ["hygiene products", "hygiene product"]
+        },
+        "household": {
+          "tags": ["object", "household", "home"],
+          "text": "Домакинство",
+          "keywords": ["household", "household items", "household item"],
+          "children": {
+            "trousseau": {
+              "tags": ["object", "household", "trousseau", "home"],
+              "text": "зестра",
+              "keywords": ["trousseau"]
+            },
+            "cutlery": {
+              "tags": ["object", "household", "cutlery", "home"],
+              "text": "Прибори за хранене",
+              "keywords": ["cutlery"]
+            },
+            "utensil": {
+              "tags": ["object", "household", "utensil", "home"],
+              "text": "Прибори",
+              "keywords": ["utensils", "utensil"]
+            },
+            "crockery": {
+              "tags": ["object", "household", "crockery", "home"],
+              "text": "Съдове",
+              "keywords": ["crockery"]
+            }
+          }
+        },
+        "fashion": {
+          "tags": ["object", "fashion"],
+          "text": "Мода",
+          "keywords": ["fashion"],
+          "children": {
+            "accessories": {
+              "tags": ["object", "fashion", "accessories"],
+              "text": "Аксесоари",
+              "keywords": ["accessories", "accessory"]
+            },
+            "jewelry": {
+              "tags": ["object", "fashion", "jewelry"],
+              "text": "Бижута",
+              "keywords": ["jewelry", "jewels", "jewellery"]
+            },
+            "footwear": {
+              "tags": ["object", "fashion", "footwear"],
+              "text": "Обувки",
+              "keywords": ["footwear"]
+            },
+            "clothes": {
+              "tags": ["object", "fashion", "clothes"],
+              "text": "Облекло",
+              "keywords": ["clothing", "clothes", "garment", "garments", "attire"],
+              "children": {
+                "costume": {
+                  "tags": ["object", "fashion", "clothes", "costume"],
+                  "text": "Дрехи",
+                  "keywords": ["costumes", "costume"]
+                },
+                "regional costume": {
+                  "tags": ["object", "fashion", "clothes", "regional costume"],
+                  "text": "Регионална носия",
+                  "keywords": ["regional costumes", "regional costume", "regional dress", "regional dresses"]
+                }
+              }
+            },
+            "cosmetic": {
+              "tags": ["object", "fashion", "cosmetic"],
+              "text": "Козметика",
+              "keywords": ["cosmetics", "cosmetic", "make up"]
+            }
+          }
+        },
+        "sensory stimulation material": {
+          "tags": ["object", "sensory stimulation"],
+          "text": "Материал за сензорна стимулация",
+          "keywords": ["sensory stimulation material"]
+        },
+        "publication": {
+          "tags": ["object", "publication"],
+          "text": "Публикация",
+          "keywords": ["publications", "publication"]
+        },
+        "orthopedic product": {
+          "tags": ["object", "orthopedic product"],
+          "text": "Ортопедичен продукт",
+          "keywords": ["orthopedic products", "orthopedic product", "orthopaedic product", "orthopaedic products"]
+        },
+        "psychomotor equipment": {
+          "tags": ["object", "psychomotor equipment"],
+          "text": "Психомоторно оборудване",
+          "keywords": ["psychomotor equipment", "psychomotor material"]
+        },
+        "weapon": {
+          "tags": ["object", "weapon"],
+          "text": "Оръжие",
+          "keywords": ["weapons", "weapon"]
+        },
+        "decorative item": {
+          "tags": ["object", "decorative item"],
+          "text": "Декоративен артикул",
+          "keywords": ["decorative items", "decorative item"]
+        },
+        "container": {
+          "tags": ["object", "container"],
+          "text": "Контейнер",
+          "keywords": ["containers", "receptacle", "vessel"]
+        },
+        "core vocabulary-object": {
+          "tags": ["object", "core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary related to objects", "core vocabulary"]
+        }
+      }
+    },
+    "document": {
+      "text": "Документ",
+      "tags": ["document"],
+      "keywords": ["свидетелство", "удостоверение", "грамота", "ръководство", "документ", "документи"],
+      "children": {
+        "medical documentation": {
+          "tags": ["document", "medicine"],
+          "text": "Медицинска документация",
+          "keywords": ["medical documentation"]
+        },
+        "supporting document": {
+          "tags": ["document", "supporting document"],
+          "text": "Придружаващ документ",
+          "keywords": ["supporting documents", "supporting document"]
+        },
+        "official document": {
+          "tags": ["document", "public administration"],
+          "text": "Официален документ",
+          "keywords": ["official documents", "official document"]
+        },
+        "educational document": {
+          "tags": ["document", "education"],
+          "text": "Образователен документ",
+          "keywords": ["educational documents", "educational document"]
+        },
+        "information document": {
+          "tags": ["document", "information document"],
+          "text": "Информационен документ",
+          "keywords": [
+            "communication documents",
+            "communication document",
+            "informative document",
+            "informative documents",
+            "information document",
+            "information documents"
+          ]
+        },
+        "court document": {
+          "tags": ["document", "justice"],
+          "text": "Съдебен документ",
+          "keywords": ["court documents", "judicial document", "judicial documents", "court document"]
+        },
+        "trade document": {
+          "tags": ["document", "trade"],
+          "text": "Търговски документ",
+          "keywords": ["trade documents", "trade document", "invoice", "invoices", "ticket", "tickets"]
+        },
+        "core vocabulary-document": {
+          "tags": ["document", "core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary related to documents", "core vocabulary"]
+        }
+      }
+    },
+    "place": {
+      "text": "Място",
+      "tags": ["place"],
+      "keywords": [
+        "място",
+        "места",
+        "местоположение",
+        "местност",
+        "локация",
+        "зона",
+        "район",
+        "местонахождение",
+        "територия",
+        "разположение"
+      ],
+      "children": {
+        "monument": {
+          "tags": ["place", "monument"],
+          "text": "Паметник",
+          "keywords": ["monuments", "monument"]
+        },
+        "building": {
+          "tags": ["place", "building"],
+          "text": "Сграда",
+          "keywords": ["buildings", "building", "property", "properties"],
+          "children": {
+            "residential building": {
+              "tags": ["place", "building", "home"],
+              "text": "Жилищна сграда",
+              "keywords": ["residential buildings", "residential building", "residence", "residences", "home", "homes"],
+              "children": {
+                "room": {
+                  "tags": ["place", "building", "home", "room"],
+                  "text": "Стая",
+                  "keywords": ["rooms", "room"]
+                }
+              }
+            },
+            "commercial building": {
+              "tags": ["place", "building", "trade"],
+              "text": "Търговска сграда",
+              "keywords": [
+                "commercial buildings",
+                "commercial building",
+                "shop",
+                "shops",
+                "commercial space",
+                "commercial spaces",
+                "commercial area",
+                "commercial areas"
+              ]
+            },
+            "cultural building": {
+              "tags": ["place", "building", "culture"],
+              "text": "Културна сграда",
+              "keywords": ["cultural buildings", "cultural building", "cultural center", "cultural centers"]
+            },
+            "catering establishment": {
+              "tags": ["place", "building", "catering establishment", "hospitality industry"],
+              "text": "Кетъринг заведение",
+              "keywords": ["catering establishments", "catering establishment"]
+            },
+            "religious building": {
+              "tags": ["place", "building", "religion"],
+              "text": "Религиозна сграда",
+              "keywords": ["religious buildings", "religious building"]
+            },
+            "building facility": {
+              "tags": ["place", "building", "building facility"],
+              "text": "сградно съоръжение",
+              "keywords": ["building facilities", "building facility"]
+            },
+            "industrial building": {
+              "tags": ["place", "building", "industry"],
+              "text": "Индустриална сграда",
+              "keywords": [
+                "industrial buildings",
+                "industrial building",
+                "factory",
+                "factories",
+                "workshop",
+                "workshops"
+              ]
+            },
+            "educational_building": {
+              "tags": ["place", "building", "education"],
+              "text": "образователна сграда",
+              "keywords": ["educational buildings", "educational building"]
+            },
+            "medical centre": {
+              "tags": ["place", "building", "medicine", "medical center"],
+              "text": "Медицински център",
+              "keywords": ["medical centers", "medical centres", "medical center", "medical centre"]
+            },
+            "building room": {
+              "tags": ["place", "building", "room"],
+              "text": "строителна стая",
+              "keywords": ["building room", "building area", "building space"]
+            },
+            "public building": {
+              "tags": ["place", "building", "public administration"],
+              "text": "Обществена сграда",
+              "keywords": ["public building", "public buildings", "government building", "government buildings"]
+            },
+            "service building": {
+              "tags": ["place", "building", "service building"],
+              "text": "Сграда за обслужване",
+              "keywords": ["service building", "service buildings"]
+            }
+          }
+        },
+        "facility": {
+          "tags": ["place", "facility"],
+          "text": "Съоръжение",
+          "keywords": ["facilities", "facility"],
+          "children": {
+            "recreational facility": {
+              "tags": ["place", "facility", "recreational facility", "leisure"],
+              "text": "Съоръжение за отдих",
+              "keywords": [
+                "recreational facilities",
+                "recreational facility",
+                "recreational space",
+                "recreational spaces"
+              ],
+              "children": {
+                "playground": {
+                  "tags": ["place", "facility", "recreational facility", "leisure", "playground"],
+                  "text": "Игрище",
+                  "keywords": ["playgrounds", "playpark", "play area", "playground", "playparks", "play areas"]
+                }
+              }
+            },
+            "recycling center": {
+              "tags": ["place", "facility", "recycling center", "recycling"],
+              "text": "Център за рециклиране",
+              "keywords": ["recycling centers", "recycling center", "recycling centres", "recycling centre"]
+            }
+          }
+        },
+        "urban area": {
+          "tags": ["place", "urban area"],
+          "text": "Градска зона",
+          "keywords": ["urban areas", "urban area", "urban space", "urban spaces"],
+          "children": {
+            "street furniture": {
+              "tags": ["urban area", "street furniture"],
+              "text": "Улични мебели",
+              "keywords": ["street furniture"]
+            }
+          }
+        },
+        "infrastructure": {
+          "tags": ["place", "infrastructure"],
+          "text": "инфраструктура",
+          "keywords": ["Infrastructures", "Infrastructure", "public infrastructure", "public infrastructures"]
+        },
+        "workplace": {
+          "tags": ["place", "workplace"],
+          "text": "работно място",
+          "keywords": ["workplaces", "workplace"]
+        },
+        "rural area": {
+          "tags": ["place", "rural area"],
+          "text": "Селски район",
+          "keywords": ["rural area"]
+        },
+        "core vocabulary-place": {
+          "tags": ["place", "core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary related to places", "core vocabulary"]
+        }
+      }
+    },
+    "miscellaneous": {
+      "tags": [],
+      "text": "Разни",
+      "keywords": ["разни", "други"],
+      "children": {
+        "covid-19": {
+          "tags": ["covid-19"],
+          "text": "COVID-19",
+          "keywords": [
+            "COVID-19",
+            "SARS-CoV-2",
+            "Coronavirus disease",
+            "Coronavirus",
+            "coronavirus disease 2019",
+            "COVID19"
+          ]
+        },
+        "categorization": {
+          "tags": ["categorization"],
+          "text": "Категоризация",
+          "keywords": ["categorization", "categorisation"]
+        },
+        "international organziation": {
+          "tags": ["international organization"],
+          "text": "Международна организация",
+          "keywords": [
+            "international organizations",
+            "international organization",
+            "international body",
+            "international agency",
+            "international agencies"
+          ]
+        },
+        "seasons": {
+          "tags": [],
+          "text": "Сезони",
+          "keywords": [],
+          "children": {
+            "winter": {
+              "tags": ["winter"],
+              "text": "Зима",
+              "keywords": ["winter"]
+            },
+            "summer": {
+              "tags": ["summer"],
+              "text": "Лято",
+              "keywords": ["summer"]
+            },
+            "autumn": {
+              "tags": ["autumn"],
+              "text": "Есен",
+              "keywords": ["autumn", "fall"]
+            },
+            "spring": {
+              "tags": ["spring"],
+              "text": "Пролет",
+              "keywords": ["spring"]
+            }
+          }
+        },
+        "aragon": {
+          "tags": ["Aragon"],
+          "text": "Арагон",
+          "keywords": ["Aragon"],
+          "children": {
+            "huesca": {
+              "tags": ["Aragon", "Huesca"],
+              "text": "Уеска",
+              "keywords": ["Huesca"]
+            },
+            "teruel": {
+              "tags": ["Aragon", "Teruel"],
+              "text": "Теруел",
+              "keywords": ["Teruel"]
+            },
+            "saragossa": {
+              "tags": ["Aragon", "Saragossa"],
+              "text": "Сарагоса",
+              "keywords": ["Saragossa"]
+            }
+          }
+        },
+        "orofacial praxis": {
+          "tags": ["orofacial praxis"],
+          "text": "Орофациален праксис",
+          "keywords": ["orofacial praxis"]
+        },
+        "core vocabulary-miscellaneous": {
+          "tags": ["core vocabulary"],
+          "text": "Core vocabulary",
+          "keywords": ["core vocabulary"]
+        }
+      }
+    }
+  },
+  "locale": "bg",
+  "lastUpdated": "2026-10-30T03:35:19.388Z",
+  "__v": 0
+}

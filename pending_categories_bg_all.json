@@ -1,0 +1,5814 @@
+[
+  {
+    "path": "communication/augmentative communication",
+    "key": "augmentative communication",
+    "pending": ["keywords_mixed"],
+    "text": {
+      "bg_current": "Увеличаваща комуникация",
+      "es": "Comunicación aumentativa",
+      "en": "Augmentative communication"
+    },
+    "keywords": {
+      "bg_current": ["aac", "увеличаваща комуникация", "алтернативна комуникация"],
+      "es": ["comunicación aumentativa", "caa", "comunicación alternativa"],
+      "en": ["augmentative communication", "alternative communication", "aac"]
+    }
+  },
+  {
+    "path": "communication/augmentative communication/aac implementation",
+    "key": "aac implementation",
+    "pending": ["text_untranslated", "keywords_empty"],
+    "text": {
+      "bg_current": "AAC implementation",
+      "es": "Implementación SAAC",
+      "en": "AAC implementation"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["habilitación SAAC", "enseñanza SAAC", "implementación SAAC"],
+      "en": []
+    }
+  },
+  {
+    "path": "communication/language/lexicon/adjective/demonym",
+    "key": "demonym",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Demonym",
+      "es": "Gentilicio",
+      "en": "Demonym"
+    },
+    "keywords": {
+      "bg_current": ["demonyms", "demonym"],
+      "es": ["gentilicios", "gentilicio"],
+      "en": ["demonyms", "demonym"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/article",
+    "key": "article",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Article",
+      "es": "Artículo",
+      "en": "Article"
+    },
+    "keywords": {
+      "bg_current": ["articles", "article"],
+      "es": ["artículos", "artículo"],
+      "en": ["articles", "article"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/adversative conjunction",
+    "key": "adversative conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Adversative conjunction",
+      "es": "Conjunción adversativa",
+      "en": "Adversative conjunction"
+    },
+    "keywords": {
+      "bg_current": ["adversative conjunctions", "adversative conjunction"],
+      "es": ["conjunciones adversativas", "conjunción adversativa"],
+      "en": ["adversative conjunctions", "adversative conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/causal conjunction",
+    "key": "causal conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Causal conjunction",
+      "es": "Conjunción causal",
+      "en": "Causal conjunction"
+    },
+    "keywords": {
+      "bg_current": ["causal conjunctions", "causal conjunction"],
+      "es": ["conjunciones causales", "conjunción causal"],
+      "en": ["causal conjunctions", "causal conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/comparative conjunction",
+    "key": "comparative conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Comparative conjunction",
+      "es": "Conjunción comparativa",
+      "en": "Comparative conjunction"
+    },
+    "keywords": {
+      "bg_current": ["comparative conjunctions", "comparative conjunction"],
+      "es": ["conjunciones comparativas", "conjunción comparativa"],
+      "en": ["comparative conjunctions", "comparative conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/concessive conjunction",
+    "key": "concessive conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Concessive conjunction",
+      "es": "Conjunción concesiva",
+      "en": "Concessive conjunction"
+    },
+    "keywords": {
+      "bg_current": ["concessive conjunctions", "concessive conjunction"],
+      "es": ["conjunciones concesivas", "conjunción concesiva"],
+      "en": ["concessive conjunctions", "concessive conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/conditional conjunction",
+    "key": "conditional conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Conditional conjunction",
+      "es": "Conjunción condicional",
+      "en": "Conditional conjunction"
+    },
+    "keywords": {
+      "bg_current": ["conditional conjunctions", "conditional conjunction"],
+      "es": ["conjunciones condicionales", "conjunción condicional"],
+      "en": ["conditional conjunctions", "conditional conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/consecutive conjunction",
+    "key": "consecutive conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Consecutive conjunction",
+      "es": "Conjunción consecutiva",
+      "en": "Consecutive conjunction"
+    },
+    "keywords": {
+      "bg_current": ["consecutive conjunctions", "consecutive conjunction"],
+      "es": ["conjunciones consecutivas", "conjunción consecutiva"],
+      "en": ["consecutive conjunctions", "consecutive conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/copulative conjunction",
+    "key": "copulative conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Copulative conjunction",
+      "es": "Conjunción copulativa",
+      "en": "Copulative conjunction"
+    },
+    "keywords": {
+      "bg_current": ["copulative conjunctions", "copulative conjunction"],
+      "es": ["conjunciones copulativas", "conjunción copulativa"],
+      "en": ["copulative conjunctions", "copulative conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/disjunctive conjunction",
+    "key": "disjunctive conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Disjunctive conjunction",
+      "es": "Conjunción disyuntiva",
+      "en": "Disjunctive conjunction"
+    },
+    "keywords": {
+      "bg_current": ["disjunctive conjunctions", "disjunctive conjunction"],
+      "es": ["conjunciones disyuntivas", "conjunción disyuntiva"],
+      "en": ["disjunctive conjunctions", "disjunctive conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/final conjunction",
+    "key": "final conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Final conjunction",
+      "es": "Conjunción final",
+      "en": "Final conjunction"
+    },
+    "keywords": {
+      "bg_current": ["final conjunctions", "final conjunction", "illative conjunction", "illative conjunctions"],
+      "es": ["conjunciones finales", "conjunción final"],
+      "en": ["final conjunctions", "final conjunction", "illative conjunction", "illative conjunctions"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/temporal conjunction",
+    "key": "temporal conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Temporal conjunction",
+      "es": "Conjunción temporal",
+      "en": "Temporal conjunction"
+    },
+    "keywords": {
+      "bg_current": ["temporal conjunctions", "temporal conjunction"],
+      "es": ["conjunciones temporales", "conjunción temporal"],
+      "en": ["temporal conjunctions", "temporal conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/expression",
+    "key": "expression",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Expression",
+      "es": "Expresión",
+      "en": "Expression"
+    },
+    "keywords": {
+      "bg_current": ["expressions", "expression"],
+      "es": ["expresiones", "expresión"],
+      "en": ["expressions", "expression"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/expression/polite set expression",
+    "key": "polite set expression",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Polite set expression",
+      "es": "Fórmula de cortesía",
+      "en": "Polite set expression"
+    },
+    "keywords": {
+      "bg_current": [
+        "polite set expressions",
+        "courtesy forms",
+        "polite formulas",
+        "greeting",
+        "greetings",
+        "courtesy form",
+        "polite formula",
+        "polite set expression",
+        "courtesy expression",
+        "courtesy expressions",
+        "politeness expression",
+        "politeness expressions"
+      ],
+      "es": ["fórmulas de cortesía", "fórmula de cortesía", "saludo", "saludos"],
+      "en": [
+        "polite set expressions",
+        "courtesy forms",
+        "polite formulas",
+        "greeting",
+        "greetings",
+        "courtesy form",
+        "polite formula",
+        "polite set expression",
+        "courtesy expression",
+        "courtesy expressions",
+        "politeness expression",
+        "politeness expressions"
+      ]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/expression/set phrase",
+    "key": "set phrase",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Set phrase",
+      "es": "Frase hecha",
+      "en": "Set phrase"
+    },
+    "keywords": {
+      "bg_current": ["set phrases", "fixed expression", "fixed expressions", "set phrase", "idiom", "idioms"],
+      "es": ["frases hechas", "frase hecha"],
+      "en": ["set phrases", "fixed expression", "fixed expressions", "set phrase", "idiom", "idioms"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/interjection",
+    "key": "interjection",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Interjection",
+      "es": "Interjección",
+      "en": "Interjection"
+    },
+    "keywords": {
+      "bg_current": ["interjections", "interjection", "exclamation", "exclamations"],
+      "es": ["interjecciones", "interjección", "exclamación", "exclamaciones"],
+      "en": ["interjections", "interjection", "exclamation", "exclamations"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/interjection/onomatopoeia",
+    "key": "onomatopoeia",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Onomatopoeia",
+      "es": "Onomatopeya",
+      "en": "Onomatopoeia"
+    },
+    "keywords": {
+      "bg_current": ["onomatopoeias", "onomatopoeia", "sound", "sounds"],
+      "es": ["onomatopeyas", "onomatopeya", "sonidos", "sonido"],
+      "en": ["onomatopoeias", "onomatopoeia", "sound", "sounds"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun",
+    "key": "pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Pronoun",
+      "es": "Pronombre",
+      "en": "Pronoun"
+    },
+    "keywords": {
+      "bg_current": ["pronouns", "pronoun"],
+      "es": ["pronombres", "pronombre"],
+      "en": ["pronouns", "pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/demonstrative pronoun",
+    "key": "demonstrative pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Demonstrative pronoun",
+      "es": "Pronombre demostrativo",
+      "en": "Demonstrative pronoun"
+    },
+    "keywords": {
+      "bg_current": ["demonstrative pronouns", "demonstrative pronoun"],
+      "es": ["pronombres demostrativos", "pronombre demostrativo"],
+      "en": ["demonstrative pronouns", "demonstrative pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/exclamatory pronoun",
+    "key": "exclamatory pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Exclamatory  pronoun",
+      "es": "Pronombre exclamativo",
+      "en": "Exclamatory  pronoun"
+    },
+    "keywords": {
+      "bg_current": ["exclamatory  pronouns", "exclamatory  pronoun"],
+      "es": ["pronombres exclamativos", "pronombre exclamativo"],
+      "en": ["exclamatory  pronouns", "exclamatory  pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/indefinite pronoun",
+    "key": "indefinite pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Indefinite pronoun",
+      "es": "Pronombre indefinido",
+      "en": "Indefinite pronoun"
+    },
+    "keywords": {
+      "bg_current": ["indefinite pronouns", "indefinite pronoun"],
+      "es": ["pronombres indefinidos", "pronombre indefinido"],
+      "en": ["indefinite pronouns", "indefinite pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/interrogative pronoun",
+    "key": "interrogative pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Interrogative pronoun",
+      "es": "Pronombre interrogativo",
+      "en": "Interrogative pronoun"
+    },
+    "keywords": {
+      "bg_current": ["interrogative pronouns", "interrogative pronoun"],
+      "es": ["pronombres interrogativos", "pronombre interrogativo"],
+      "en": ["interrogative pronouns", "interrogative pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/personal pronoun",
+    "key": "personal pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Personal pronoun",
+      "es": "Pronombre personal",
+      "en": "Personal pronoun"
+    },
+    "keywords": {
+      "bg_current": ["personal pronouns", "personal pronoun"],
+      "es": ["pronombres personales", "pronombre personal"],
+      "en": ["personal pronouns", "personal pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/possessive pronoun",
+    "key": "possessive pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Possessive pronoun",
+      "es": "Pronombre posesivo",
+      "en": "Possessive pronoun"
+    },
+    "keywords": {
+      "bg_current": ["possessive pronouns", "possessive pronoun"],
+      "es": ["pronombres posesivos", "pronombre posesivo"],
+      "en": ["possessive pronouns", "possessive pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/verb",
+    "key": "verb",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Verb",
+      "es": "Verbo",
+      "en": "Verb"
+    },
+    "keywords": {
+      "bg_current": ["verbs", "actions", "verb", "action"],
+      "es": ["verbos", "acciones", "verbo", "acción"],
+      "en": ["verbs", "actions", "verb", "action"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/verb/usual verbs",
+    "key": "usual verbs",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Usual verbs",
+      "es": "Verbos usuales",
+      "en": "Usual verbs"
+    },
+    "keywords": {
+      "bg_current": ["usual verbs", "common verbs"],
+      "es": ["verbos frecuentes", "verbos usuales"],
+      "en": ["usual verbs", "common verbs"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/preposition",
+    "key": "preposition",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Preposition",
+      "es": "Preposición",
+      "en": "Preposition"
+    },
+    "keywords": {
+      "bg_current": ["prepositions", "preposition"],
+      "es": ["preposiciones", "preposición"],
+      "en": ["prepositions", "preposition"]
+    }
+  },
+  {
+    "path": "communication/mass media",
+    "key": "mass media",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Средства за масова информация",
+      "es": "Medio de comunicación",
+      "en": "Mass media"
+    },
+    "keywords": {
+      "bg_current": ["mass media"],
+      "es": ["medios de comunicación", "medio de comunicación"],
+      "en": ["mass media"]
+    }
+  },
+  {
+    "path": "communication/mass media/tv show",
+    "key": "tv show",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "ТВ предаване",
+      "es": "Programa de TV",
+      "en": "TV Show"
+    },
+    "keywords": {
+      "bg_current": ["tv show", "tv shows", "TV shows", "TV Show", "tv programme", "tv programmes"],
+      "es": ["programas de televisión", "programa de TV", "programas de TV", "programa de televisión"],
+      "en": ["tv show", "tv shows", "TV shows", "TV Show", "tv programme", "tv programmes"]
+    }
+  },
+  {
+    "path": "communication/signaling system",
+    "key": "signaling system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сигнална система",
+      "es": "Señalética",
+      "en": "Signaling system"
+    },
+    "keywords": {
+      "bg_current": [
+        "signalling systems",
+        "graphic signs",
+        "graphic sign",
+        "signaling system",
+        "signaling systems",
+        "sign",
+        "signs",
+        "icon",
+        "icons",
+        "symbol",
+        "symbols",
+        "signalling system"
+      ],
+      "es": ["signos gráficos", "icono", "símbolo", "señal", "iconos", "símbolos", "señales", "señalética"],
+      "en": [
+        "signalling systems",
+        "graphic signs",
+        "graphic sign",
+        "signaling system",
+        "signaling systems",
+        "sign",
+        "signs",
+        "icon",
+        "icons",
+        "symbol",
+        "symbols",
+        "signalling system"
+      ]
+    }
+  },
+  {
+    "path": "communication/multimedia buttons",
+    "key": "multimedia buttons",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Multimedia buttons",
+      "es": "Botones multimedia",
+      "en": "Multimedia buttons"
+    },
+    "keywords": {
+      "bg_current": ["icons", "icon", "multimedia buttons"],
+      "es": ["botones multimedia", "botón multimedia", "icono", "iconos", "botones de navegación"],
+      "en": ["icons", "icon", "multimedia buttons"]
+    }
+  },
+  {
+    "path": "work/economic sector/tertiary sector/professional services",
+    "key": "professional services",
+    "pending": ["keywords_mixed"],
+    "text": {
+      "bg_current": "Професионални услуги",
+      "es": "Servicios profesionales",
+      "en": "Professional services"
+    },
+    "keywords": {
+      "bg_current": [
+        "management",
+        "професионални услуги",
+        "фирмено обслужване",
+        "счетоводство",
+        "юридически сервиз",
+        "правни услуги",
+        "управление",
+        "мениджмънт",
+        "ръководство"
+      ],
+      "es": ["servicios profesionales", "servicios a empresas"],
+      "en": ["professional services", "company services", "accounting", "legal services", "management"]
+    }
+  },
+  {
+    "path": "work/economic sector/tertiary sector/political representation/election",
+    "key": "election",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Избори",
+      "es": "Elecciones",
+      "en": "Election"
+    },
+    "keywords": {
+      "bg_current": ["elections", "election"],
+      "es": ["elecciones", "comicios"],
+      "en": ["elections", "election"]
+    }
+  },
+  {
+    "path": "work/workwear",
+    "key": "workwear",
+    "pending": ["keywords_empty"],
+    "text": {
+      "bg_current": "Работно облекло",
+      "es": "Ropa de trabajo",
+      "en": "Workwear"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["ropa de trabajo", "ropas de trabajo"],
+      "en": []
+    }
+  },
+  {
+    "path": "leisure/sport/athlete",
+    "key": "athlete",
+    "pending": ["keywords_mixed"],
+    "text": {
+      "bg_current": "Спортист",
+      "es": "Deportista",
+      "en": "Athlete"
+    },
+    "keywords": {
+      "bg_current": ["athlete", "спортисти", "спортист", "спортистка", "спортистки", "играчи", "играч"],
+      "es": ["deportistas", "deportista", "atleta", "atletas", "jugador", "jugadora", "jugadores", "jugadoras"],
+      "en": ["athletes", "sportmen", "sportman", "sportwomen", "sportwoman", "player", "players", "athlete"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/karate",
+    "key": "karate",
+    "pending": ["keywords_empty"],
+    "text": {
+      "bg_current": "Карате",
+      "es": "Karate",
+      "en": "Karate"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["karate"],
+      "en": []
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/gymnastics",
+    "key": "gymnastics",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Gymnastics",
+      "es": "Gimnasia",
+      "en": "Gymnastics"
+    },
+    "keywords": {
+      "bg_current": ["gymnastics"],
+      "es": ["gimnasia"],
+      "en": ["gymnastics"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/gymnastics/rhythmic gymnastics",
+    "key": "rhythmic gymnastics",
+    "pending": ["text_untranslated", "keywords_empty"],
+    "text": {
+      "bg_current": "Rhythmic gymnastics",
+      "es": "Gimnasia rítmica",
+      "en": "Rhythmic gymnastics"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["gimnasia rítmica"],
+      "en": ["rhythmic gymnastics"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/gymnastics/acrobatic gymnastics",
+    "key": "acrobatic gymnastics",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Acrobatic gymnastics",
+      "es": "Gimnasia acrobática",
+      "en": "Acrobatic gymnastics"
+    },
+    "keywords": {
+      "bg_current": ["acrobatic gymnastics"],
+      "es": ["gimnasia acrobática", "acrosport"],
+      "en": ["acrobatic gymnastics", "acrosport"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/baseball",
+    "key": "baseball",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Baseball",
+      "es": "Béisbol",
+      "en": "Baseball"
+    },
+    "keywords": {
+      "bg_current": ["baseball"],
+      "es": ["béisbol"],
+      "en": ["baseball"]
+    }
+  },
+  {
+    "path": "knowledge/art/visual art/drawing",
+    "key": "drawing",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Рисуване",
+      "es": "Dibujo",
+      "en": "Drawing"
+    },
+    "keywords": {
+      "bg_current": ["drawing"],
+      "es": ["dibujo"],
+      "en": ["drawing"]
+    }
+  },
+  {
+    "path": "knowledge/art/visual art/photography",
+    "key": "photography",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Фотография",
+      "es": "Fotografía",
+      "en": "Photography"
+    },
+    "keywords": {
+      "bg_current": ["photography"],
+      "es": ["fotografía"],
+      "en": ["photography"]
+    }
+  },
+  {
+    "path": "knowledge/art/visual art/painting",
+    "key": "painting",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Живопис",
+      "es": "Pintura",
+      "en": "Painting"
+    },
+    "keywords": {
+      "bg_current": ["paintings", "painting"],
+      "es": ["pintura"],
+      "en": ["paintings", "painting"]
+    }
+  },
+  {
+    "path": "knowledge/art/visual art/sculpture",
+    "key": "sculpture",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Скулптура",
+      "es": "Escultura",
+      "en": "Sculpture"
+    },
+    "keywords": {
+      "bg_current": ["sculptures", "sculpture"],
+      "es": ["escultura", "esculturas"],
+      "en": ["sculptures", "sculpture"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science",
+    "key": "natural science",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "природни науки",
+      "es": "Ciencias naturales",
+      "en": "Natural science"
+    },
+    "keywords": {
+      "bg_current": ["natural sciences"],
+      "es": ["ciencias naturales", "ciencias de la naturaleza"],
+      "en": ["natural sciences"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/astronomy",
+    "key": "astronomy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Астрономия",
+      "es": "Astronomía",
+      "en": "Astronomy"
+    },
+    "keywords": {
+      "bg_current": ["astronomy"],
+      "es": ["astronomía"],
+      "en": ["astronomy"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/astronomy/planet",
+    "key": "planet",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Планета",
+      "es": "Planeta",
+      "en": "Planet"
+    },
+    "keywords": {
+      "bg_current": ["planets", "planet"],
+      "es": ["planetas", "planeta"],
+      "en": ["planets", "planet"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/biology",
+    "key": "biology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Биология",
+      "es": "Biología",
+      "en": "Biology"
+    },
+    "keywords": {
+      "bg_current": ["biology"],
+      "es": ["biología"],
+      "en": ["biology"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/biology/ecology",
+    "key": "ecology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Екология",
+      "es": "Ecología",
+      "en": "Ecology"
+    },
+    "keywords": {
+      "bg_current": ["ecology"],
+      "es": ["ecología"],
+      "en": ["ecology"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography",
+    "key": "geography",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Geography",
+      "es": "Geografía",
+      "en": "Geography"
+    },
+    "keywords": {
+      "bg_current": ["geography"],
+      "es": ["geografía"],
+      "en": ["geography"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/physical geography",
+    "key": "physical geography",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Физическа география",
+      "es": "Geografía física",
+      "en": "Physical geography"
+    },
+    "keywords": {
+      "bg_current": [
+        "physical geography",
+        "natural environment",
+        "natural environments",
+        "natural habitat",
+        "natural habitats",
+        "environment"
+      ],
+      "es": ["espacios naturales", "espacio natural", "entorno", "entornos", "geografía física"],
+      "en": [
+        "physical geography",
+        "natural environment",
+        "natural environments",
+        "natural habitat",
+        "natural habitats",
+        "environment"
+      ]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/physical geography/landform",
+    "key": "landform",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Релеф",
+      "es": "Accidente geográfico",
+      "en": "Landform"
+    },
+    "keywords": {
+      "bg_current": ["landforms", "landform"],
+      "es": ["accidentes geográficos", "accidente geográfico"],
+      "en": ["landforms", "landform"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/physical geography/landform/river",
+    "key": "river",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Река",
+      "es": "Río",
+      "en": "River"
+    },
+    "keywords": {
+      "bg_current": ["rivers", "river"],
+      "es": ["ríos", "río"],
+      "en": ["rivers", "river"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/physical geography/landform/sea and oceans",
+    "key": "sea and oceans",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Море и океани",
+      "es": "Mar",
+      "en": "Sea and oceans"
+    },
+    "keywords": {
+      "bg_current": ["sea", "seas", "ocean", "oceans"],
+      "es": ["mar", "océano", "océanos"],
+      "en": ["sea", "seas", "ocean", "oceans"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/physical geography/natural habitat",
+    "key": "natural habitat",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Естествена среда",
+      "es": "Hábitat",
+      "en": "Natural habitat"
+    },
+    "keywords": {
+      "bg_current": ["natural habitats", "natural habitat", "natural environment", "natural enviroments"],
+      "es": ["espacios naturales", "hábitat", "hábitats", "espacio natural", "entorno natural", "entornos naturales"],
+      "en": ["natural habitats", "natural habitat", "natural environment", "natural enviroments"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography",
+    "key": "political geography",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Политическа география",
+      "es": "Geografía política",
+      "en": "Political geography"
+    },
+    "keywords": {
+      "bg_current": ["political geography"],
+      "es": ["geografía política", "espacio político"],
+      "en": ["political geography"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/continent",
+    "key": "continent",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Континент",
+      "es": "Continente",
+      "en": "Continent"
+    },
+    "keywords": {
+      "bg_current": ["continents", "continent"],
+      "es": ["continentes", "continente"],
+      "en": ["continents", "continent"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/country",
+    "key": "country",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Страна",
+      "es": "País",
+      "en": "Country"
+    },
+    "keywords": {
+      "bg_current": ["countries", "country"],
+      "es": ["países", "país"],
+      "en": ["countries", "country"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/region",
+    "key": "region",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Регион",
+      "es": "Región",
+      "en": "Region"
+    },
+    "keywords": {
+      "bg_current": ["regions", "region", "state", "states"],
+      "es": ["regiones", "región", "comunidades autónomas"],
+      "en": ["regions", "region", "state", "states"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/province",
+    "key": "province",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Провинция",
+      "es": "Provincia",
+      "en": "Province"
+    },
+    "keywords": {
+      "bg_current": ["provinces", "province"],
+      "es": ["provincias", "provincia"],
+      "en": ["provinces", "province"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/spain region",
+    "key": "spain region",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Регион на Испания",
+      "es": "Región de España",
+      "en": "Spain region"
+    },
+    "keywords": {
+      "bg_current": ["Spain regions", "Spain region", "autonomous community", "autonomous communities"],
+      "es": ["comunidades autónomas", "comunidad autónoma"],
+      "en": ["Spain regions", "Spain region", "autonomous community", "autonomous communities"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/spain province",
+    "key": "spain province",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Провинция на Испания",
+      "es": "Provincia de España",
+      "en": "Spain province"
+    },
+    "keywords": {
+      "bg_current": ["Spain provinces", "Spain province"],
+      "es": ["provincias de España", "provincia de España"],
+      "en": ["Spain provinces", "Spain province"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/city",
+    "key": "city",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Град",
+      "es": "Ciudad",
+      "en": "City"
+    },
+    "keywords": {
+      "bg_current": ["cities", "city"],
+      "es": ["ciudades", "ciudad", "urbe", "urbes"],
+      "en": ["cities", "city"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography/political geography/flag",
+    "key": "flag",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Флаг",
+      "es": "Bandera",
+      "en": "Flag"
+    },
+    "keywords": {
+      "bg_current": ["flags", "flag"],
+      "es": ["banderas", "bandera"],
+      "en": ["flags", "flag"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/meteorology",
+    "key": "meteorology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Метеорология",
+      "es": "Meteorología",
+      "en": "Meteorology"
+    },
+    "keywords": {
+      "bg_current": ["meteorology", "weather", "climate", "climates", "climatology"],
+      "es": ["meteorología", "clima", "climatología", "climas", "tiempo atmosférico"],
+      "en": ["meteorology", "weather", "climate", "climates", "climatology"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/meteorology/atmospheric phenomena",
+    "key": "atmospheric phenomena",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Атмосферни явления",
+      "es": "Fenómeno atmosférico",
+      "en": "Atmospheric phenomena"
+    },
+    "keywords": {
+      "bg_current": ["atmospheric phenomena", "atmospheric phenomenon"],
+      "es": ["fenómenos atmosféricos", "fenómeno atmosférico"],
+      "en": ["atmospheric phenomena", "atmospheric phenomenon"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/meteorology/natural disaster",
+    "key": "natural disaster",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Природно бедствие",
+      "es": "Desastre natural",
+      "en": "Natural disaster"
+    },
+    "keywords": {
+      "bg_current": [
+        "natural disasters",
+        "natural disaster",
+        "catastrophes",
+        "catastrophe",
+        "meteorological catastrophe",
+        "meteorological catastrophes"
+      ],
+      "es": [
+        "catástrofes naturales",
+        "desastre natural",
+        "desastres naturales",
+        "catástrofe natural",
+        "catástrofe",
+        "catástrofes"
+      ],
+      "en": [
+        "natural disasters",
+        "natural disaster",
+        "catastrophes",
+        "catastrophe",
+        "meteorological catastrophe",
+        "meteorological catastrophes"
+      ]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/oceanography",
+    "key": "oceanography",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Океанография",
+      "es": "Oceanografía",
+      "en": "Oceanography"
+    },
+    "keywords": {
+      "bg_current": ["oceanography", "sea science", "sea sciences"],
+      "es": ["oceanografía", "ciencias del mar"],
+      "en": ["oceanography", "sea science", "sea sciences"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/paleontology",
+    "key": "paleontology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Палеонтология",
+      "es": "Paleontología",
+      "en": "Paleontology"
+    },
+    "keywords": {
+      "bg_current": ["paleontology", "palaeontology"],
+      "es": ["paleontología"],
+      "en": ["paleontology", "palaeontology"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/physics",
+    "key": "physics",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Физика",
+      "es": "Física",
+      "en": "Physics"
+    },
+    "keywords": {
+      "bg_current": ["physics"],
+      "es": ["física"],
+      "en": ["physics"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/chemistry",
+    "key": "chemistry",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Химия",
+      "es": "Química",
+      "en": "Chemistry"
+    },
+    "keywords": {
+      "bg_current": ["chemistry"],
+      "es": ["química"],
+      "en": ["chemistry"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geology",
+    "key": "geology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Геология",
+      "es": "Geología",
+      "en": "Geology"
+    },
+    "keywords": {
+      "bg_current": ["geology"],
+      "es": ["geología"],
+      "en": ["geology"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science",
+    "key": "social science",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Социология",
+      "es": "Ciencias sociales",
+      "en": "Social science"
+    },
+    "keywords": {
+      "bg_current": ["social sciences"],
+      "es": ["ciencias sociales"],
+      "en": ["social sciences"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/law",
+    "key": "law",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Закон",
+      "es": "Derecho",
+      "en": "Law"
+    },
+    "keywords": {
+      "bg_current": ["law"],
+      "es": ["derecho"],
+      "en": ["law"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/law/crime",
+    "key": "crime",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Престъпление",
+      "es": "Delito",
+      "en": "Crime"
+    },
+    "keywords": {
+      "bg_current": ["crimes", "crime", "felony", "offense"],
+      "es": ["delitos", "delito", "crimen", "crímenes"],
+      "en": ["crimes", "crime", "felony", "offense"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/law/crime/sexual crime",
+    "key": "sexual crime",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сексуални престъпления",
+      "es": "Delito sexual",
+      "en": "Sexual crime"
+    },
+    "keywords": {
+      "bg_current": ["sexual crimes", "sexual crime", "sexual assault", "sexual assaults"],
+      "es": ["delitos sexuales", "delito sexual", "agresión sexual", "agresiones sexuales"],
+      "en": ["sexual crimes", "sexual crime", "sexual assault", "sexual assaults"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/law/crime/gender violence",
+    "key": "gender violence",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Домашно насилие",
+      "es": "Violencia de género",
+      "en": "Gender violence"
+    },
+    "keywords": {
+      "bg_current": ["gender violence"],
+      "es": ["violencia de género"],
+      "en": ["gender violence"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/law/crime/bullying",
+    "key": "bullying",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Тормоз",
+      "es": "Acoso escolar",
+      "en": "Bullying"
+    },
+    "keywords": {
+      "bg_current": ["bullying"],
+      "es": ["acoso escolar", "bullying"],
+      "en": ["bullying"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/law/legislation",
+    "key": "legislation",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Законодателство",
+      "es": "Legislación",
+      "en": "Legislation"
+    },
+    "keywords": {
+      "bg_current": ["legislation"],
+      "es": ["legislación", "ley", "leyes"],
+      "en": ["legislation"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/economy",
+    "key": "economy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Икономика",
+      "es": "Economía",
+      "en": "Economy"
+    },
+    "keywords": {
+      "bg_current": ["economy"],
+      "es": ["economía"],
+      "en": ["economy"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/economy/money",
+    "key": "money",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Пари",
+      "es": "Dinero",
+      "en": "Money"
+    },
+    "keywords": {
+      "bg_current": ["money", "monetary system", "coinage", "cash"],
+      "es": ["dinero", "sistema monetario", "efectivo"],
+      "en": ["money", "monetary system", "coinage", "cash"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/economy/money/bill",
+    "key": "bill",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "сметка",
+      "es": "Billete",
+      "en": "Bill"
+    },
+    "keywords": {
+      "bg_current": ["bills", "bill", "note", "notes"],
+      "es": ["billetes", "billete"],
+      "en": ["bills", "bill", "note", "notes"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/economy/money/foreign currency",
+    "key": "foreign currency",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Чужда валута",
+      "es": "Divisa",
+      "en": "Foreign currency"
+    },
+    "keywords": {
+      "bg_current": ["foreign currencies", "currency exchange", "foreign currency"],
+      "es": ["divisas", "divisa"],
+      "en": ["foreign currencies", "currency exchange", "foreign currency"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/economy/money/coin",
+    "key": "coin",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Монета",
+      "es": "Moneda",
+      "en": "Coin"
+    },
+    "keywords": {
+      "bg_current": ["coins", "coin"],
+      "es": ["monedas", "moneda"],
+      "en": ["coins", "coin"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/economy/tax",
+    "key": "tax",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Данък",
+      "es": "Impuesto",
+      "en": "Tax"
+    },
+    "keywords": {
+      "bg_current": ["taxes", "tax", "rate", "rates", "contribution", "contributions"],
+      "es": ["impuestos", "impuesto", "tasas", "tasa", "tributo", "tributos", "contribución", "contribuciones"],
+      "en": ["taxes", "tax", "rate", "rates", "contribution", "contributions"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/economy/insurance",
+    "key": "insurance",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Застраховка",
+      "es": "Seguro",
+      "en": "Insurance"
+    },
+    "keywords": {
+      "bg_current": ["insurances", "insurance"],
+      "es": ["seguros", "seguro"],
+      "en": ["insurances", "insurance"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history",
+    "key": "history",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "История",
+      "es": "Historia",
+      "en": "History"
+    },
+    "keywords": {
+      "bg_current": ["history"],
+      "es": ["historia"],
+      "en": ["history"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/archaeology",
+    "key": "archaeology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Археология",
+      "es": "Arqueología",
+      "en": "Archaeology"
+    },
+    "keywords": {
+      "bg_current": ["archaeology"],
+      "es": ["arqueología"],
+      "en": ["archaeology"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/heraldry",
+    "key": "heraldry",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хералдика",
+      "es": "Heráldica",
+      "en": "Heraldry"
+    },
+    "keywords": {
+      "bg_current": ["heraldry"],
+      "es": ["heráldica"],
+      "en": ["heraldry"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/periods",
+    "key": "periods",
+    "pending": ["keywords_empty"],
+    "text": {
+      "bg_current": "Периоди",
+      "es": "Períodos",
+      "en": "Periods"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["períodos de la historia", "períodos", "periodo", "periodo de la historia"],
+      "en": []
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/periods/prehistory",
+    "key": "prehistory",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Праистория",
+      "es": "Prehistoria",
+      "en": "Prehistory"
+    },
+    "keywords": {
+      "bg_current": ["prehistory"],
+      "es": ["prehistoria"],
+      "en": ["prehistory"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/periods/ancient history",
+    "key": "ancient history",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Древна история",
+      "es": "Edad Antigua",
+      "en": "Ancient history"
+    },
+    "keywords": {
+      "bg_current": ["ancient history"],
+      "es": ["edad antigua"],
+      "en": ["ancient history"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/periods/middle ages",
+    "key": "middle ages",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Средновековие",
+      "es": "Edad Media",
+      "en": "Middle Ages"
+    },
+    "keywords": {
+      "bg_current": ["middle ages"],
+      "es": ["edad media"],
+      "en": ["middle ages"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/periods/early modern period",
+    "key": "early modern period",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ранномодерен период",
+      "es": "Edad Moderna",
+      "en": "Early modern period"
+    },
+    "keywords": {
+      "bg_current": ["modern age"],
+      "es": ["edad moderna"],
+      "en": ["modern age"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/periods/late modern period",
+    "key": "late modern period",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Съвременност",
+      "es": "Edad Contemporánea",
+      "en": "Late modern period"
+    },
+    "keywords": {
+      "bg_current": ["contemporary age"],
+      "es": ["edad contemporánea"],
+      "en": ["contemporary age"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/civilization",
+    "key": "civilization",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Цивилизация",
+      "es": "Civilización",
+      "en": "Civilization"
+    },
+    "keywords": {
+      "bg_current": ["civilizations", "civilization", "civilisation", "civilisations"],
+      "es": ["civilizaciones", "civilización"],
+      "en": ["civilizations", "civilization", "civilisation", "civilisations"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/civilization/rome",
+    "key": "rome",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Рим",
+      "es": "Roma",
+      "en": "Rome"
+    },
+    "keywords": {
+      "bg_current": ["Roman Empire", "Rome", "Ancient Rome"],
+      "es": ["Imperio Romano", "Roma", "antigua Roma"],
+      "en": ["Roman Empire", "Rome", "Ancient Rome"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/civilization/egypt",
+    "key": "egypt",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Египет",
+      "es": "Egipto",
+      "en": "Egypt"
+    },
+    "keywords": {
+      "bg_current": ["Ancient Egypt", "Egypt"],
+      "es": ["Antiguo Egipto", "Imperio Egipcio", "Egipto"],
+      "en": ["Ancient Egypt", "Egypt"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/civilization/greece",
+    "key": "greece",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Гърция",
+      "es": "Grecia",
+      "en": "Greece"
+    },
+    "keywords": {
+      "bg_current": ["Classical Greece", "Greece"],
+      "es": ["Antigua Grecia", "Grecia"],
+      "en": ["Classical Greece", "Greece"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/history/civilization/iberians",
+    "key": "iberians",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Иберийци",
+      "es": "Íberos",
+      "en": "Iberians"
+    },
+    "keywords": {
+      "bg_current": ["Iberians"],
+      "es": ["Íberos", "Iberos", "íberos", "iberos"],
+      "en": ["Iberians"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/psychology",
+    "key": "psychology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Психология",
+      "es": "Psicología",
+      "en": "Psychology"
+    },
+    "keywords": {
+      "bg_current": ["psychology"],
+      "es": ["psicología"],
+      "en": ["psychology"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/psychology/human relations",
+    "key": "human relations",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Човешки отношения",
+      "es": "Relación humana",
+      "en": "Human relations"
+    },
+    "keywords": {
+      "bg_current": ["human relations"],
+      "es": [],
+      "en": ["human relations"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/psychology/human relations/human response",
+    "key": "human response",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Човешки отговор",
+      "es": "Respuesta humana",
+      "en": "Human response"
+    },
+    "keywords": {
+      "bg_current": ["human responses", "human response", "social conduct", "proper conduct", "proper conducts"],
+      "es": [
+        "conductas sociales",
+        "respuestas humanas",
+        "respuesta humana",
+        "conducta social",
+        "conducta adecuada",
+        "conductas adecuadas"
+      ],
+      "en": ["human responses", "human response", "social conduct", "proper conduct", "proper conducts"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/psychology/human relations/feeling",
+    "key": "feeling",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Чувство",
+      "es": "Sentimiento",
+      "en": "Feeling"
+    },
+    "keywords": {
+      "bg_current": ["feelings", "feeling"],
+      "es": ["sentimientos", "sentimiento", "estado", "estados", "emoción", "emociones"],
+      "en": ["feelings", "feeling"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/psychology/human relations/human value",
+    "key": "human value",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Човешка ценност",
+      "es": "Valor humano",
+      "en": "Human value"
+    },
+    "keywords": {
+      "bg_current": ["human values", "human value"],
+      "es": ["valores humanos", "valor humano"],
+      "en": ["human values", "human value"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/psychology/human relations/disruptive behavior",
+    "key": "disruptive behavior",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Разрушително поведение",
+      "es": "Conducta disruptiva",
+      "en": "Disruptive behavior"
+    },
+    "keywords": {
+      "bg_current": [
+        "distuptive behaviors",
+        "disruptive behavior",
+        "improper conduct",
+        "improper conducts",
+        "disruptive behaviour",
+        "disruptive behaviours",
+        "misconduct",
+        "misconducts"
+      ],
+      "es": [
+        "conductas disruptivas",
+        "conducta disruptiva",
+        "conducta inadecuada",
+        "conductas inadecuadas",
+        "comportamiento inadecuado",
+        "comportamientos inadecuados"
+      ],
+      "en": [
+        "distuptive behaviors",
+        "disruptive behavior",
+        "improper conduct",
+        "improper conducts",
+        "disruptive behaviour",
+        "disruptive behaviours",
+        "misconduct",
+        "misconducts"
+      ]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/psychology/therapy",
+    "key": "therapy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Терапия",
+      "es": "Terapia",
+      "en": "Therapy"
+    },
+    "keywords": {
+      "bg_current": ["therapies", "therapy"],
+      "es": ["terapias", "terapia"],
+      "en": ["therapies", "therapy"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/sociology",
+    "key": "sociology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Социология",
+      "es": "Sociología",
+      "en": "Sociology"
+    },
+    "keywords": {
+      "bg_current": ["sociology"],
+      "es": ["sociología"],
+      "en": ["sociology"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/sociology/social movement",
+    "key": "social movement",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Социално движение",
+      "es": "Movimiento social",
+      "en": "Social movement"
+    },
+    "keywords": {
+      "bg_current": ["social movements", "social movement"],
+      "es": ["movimientos sociales", "movimiento social"],
+      "en": ["social movements", "social movement"]
+    }
+  },
+  {
+    "path": "knowledge/science/social science/speech therapy",
+    "key": "speech therapy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Логопедия",
+      "es": "Logopedia",
+      "en": "Speech Therapy"
+    },
+    "keywords": {
+      "bg_current": ["speech therapy"],
+      "es": ["logopedia"],
+      "en": ["speech therapy"]
+    }
+  },
+  {
+    "path": "knowledge/science/applied science",
+    "key": "applied science",
+    "pending": ["keywords_empty"],
+    "text": {
+      "bg_current": "Приложна наука",
+      "es": "Ciencias aplicadas",
+      "en": "Applied science"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["ciencias aplicadas"],
+      "en": []
+    }
+  },
+  {
+    "path": "knowledge/science/applied science/engineering",
+    "key": "engineering",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Инженерство",
+      "es": "Ingeniería",
+      "en": "Engineering"
+    },
+    "keywords": {
+      "bg_current": ["engineering"],
+      "es": ["ingeniería"],
+      "en": ["engineering"]
+    }
+  },
+  {
+    "path": "knowledge/science/applied science/architecture",
+    "key": "architecture",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Архитектура",
+      "es": "Arquitectura",
+      "en": "Architecture"
+    },
+    "keywords": {
+      "bg_current": ["architecture"],
+      "es": ["arquitectura"],
+      "en": ["architecture"]
+    }
+  },
+  {
+    "path": "knowledge/science/applied science/architecture/architectural element",
+    "key": "architectural element",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Архитектурен елемент",
+      "es": "Elemento arquitectónico",
+      "en": "Architectural element"
+    },
+    "keywords": {
+      "bg_current": ["architectural elements", "architectural element"],
+      "es": ["elementos arquitectónicos", "elemento arquitectónico"],
+      "en": ["architectural elements", "architectural element"]
+    }
+  },
+  {
+    "path": "knowledge/science/applied science/agronomy",
+    "key": "agronomy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Агрономия",
+      "es": "Agronomía",
+      "en": "Agronomy"
+    },
+    "keywords": {
+      "bg_current": ["agronomy", "crop management", "crop advisory"],
+      "es": ["agronomía"],
+      "en": ["agronomy", "crop management", "crop advisory"]
+    }
+  },
+  {
+    "path": "knowledge/science/applied science/computing",
+    "key": "computing",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Изчислителна техника",
+      "es": "Informática",
+      "en": "Computing"
+    },
+    "keywords": {
+      "bg_current": ["computer science", "computing"],
+      "es": ["informática"],
+      "en": ["computer science", "computing"]
+    }
+  },
+  {
+    "path": "knowledge/science/applied science/computing/hardware",
+    "key": "hardware",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хардуер",
+      "es": "Hardware",
+      "en": "Hardware"
+    },
+    "keywords": {
+      "bg_current": ["hardware", "computer component", "computer components"],
+      "es": ["hardware", "componente informático", "componentes informáticos"],
+      "en": ["hardware", "computer component", "computer components"]
+    }
+  },
+  {
+    "path": "knowledge/science/applied science/veterinary medicine",
+    "key": "veterinary medicine",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ветеринарна медицина",
+      "es": "Veterinaria",
+      "en": "Veterinary medicine"
+    },
+    "keywords": {
+      "bg_current": ["veterinary medicine", "veterinary science"],
+      "es": ["veterinaria"],
+      "en": ["veterinary medicine", "veterinary science"]
+    }
+  },
+  {
+    "path": "knowledge/science/formal science",
+    "key": "formal science",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Формална наука",
+      "es": "Ciencias formales",
+      "en": "Formal science"
+    },
+    "keywords": {
+      "bg_current": ["formal science"],
+      "es": ["ciencias formales"],
+      "en": ["formal science"]
+    }
+  },
+  {
+    "path": "knowledge/science/formal science/mathematics",
+    "key": "mathematics",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Математика",
+      "es": "Matemáticas",
+      "en": "Mathematics"
+    },
+    "keywords": {
+      "bg_current": ["mathematics"],
+      "es": ["matemáticas"],
+      "en": ["mathematics"]
+    }
+  },
+  {
+    "path": "knowledge/science/formal science/mathematics/geometry",
+    "key": "geometry",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Геометрия",
+      "es": "Geometría",
+      "en": "Geometry"
+    },
+    "keywords": {
+      "bg_current": ["geometry", "geometric shapes", "geometric shape"],
+      "es": ["geometría", "cuerpo geométrico", "cuerpos geométricos"],
+      "en": ["geometry", "geometric shapes", "geometric shape"]
+    }
+  },
+  {
+    "path": "knowledge/science/formal science/mathematics/basic concepts",
+    "key": "basic concepts",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Основни понятия",
+      "es": "Conceptos básicos",
+      "en": "Basic concepts"
+    },
+    "keywords": {
+      "bg_current": ["basic concepts of maths", "maths basic concepts"],
+      "es": ["conceptos básicos de matemáticas", "matemáticas conceptos básicos"],
+      "en": ["basic concepts of maths", "maths basic concepts"]
+    }
+  },
+  {
+    "path": "knowledge/science/formal science/mathematics/measurement unit",
+    "key": "measurement unit",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Мерна единица",
+      "es": "Unidad de medida",
+      "en": "Measurement unit"
+    },
+    "keywords": {
+      "bg_current": ["measurement units", "measurement unit"],
+      "es": ["unidades de medida", "unidad de medida"],
+      "en": ["measurement units", "measurement unit"]
+    }
+  },
+  {
+    "path": "knowledge/humanities",
+    "key": "humanities",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хуманитарни науки",
+      "es": "Humanidades",
+      "en": "Humanities"
+    },
+    "keywords": {
+      "bg_current": ["humanities"],
+      "es": ["humanidades"],
+      "en": ["humanities"]
+    }
+  },
+  {
+    "path": "knowledge/humanities/literature",
+    "key": "literature",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Литература",
+      "es": "Literatura",
+      "en": "Literature"
+    },
+    "keywords": {
+      "bg_current": ["literature"],
+      "es": ["literatura"],
+      "en": ["literature"]
+    }
+  },
+  {
+    "path": "knowledge/humanities/literature/literacy genre",
+    "key": "literacy genre",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Литературен жанр",
+      "es": "Género literario",
+      "en": "Literacy genre"
+    },
+    "keywords": {
+      "bg_current": ["literacy genres", "literacy genre"],
+      "es": ["géneros literarios", "género literario"],
+      "en": ["literacy genres", "literacy genre"]
+    }
+  },
+  {
+    "path": "knowledge/humanities/library science",
+    "key": "library science",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Библиотекознание",
+      "es": "Biblioteconomía",
+      "en": "Library science"
+    },
+    "keywords": {
+      "bg_current": ["library science", "library studies", "bibliothecography", "library economy", "library"],
+      "es": ["biblioteconomía", "biblioteca"],
+      "en": ["library science", "library studies", "bibliothecography", "library economy", "library"]
+    }
+  },
+  {
+    "path": "knowledge/humanities/library science/universal decimal classification",
+    "key": "universal decimal classification",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Универсална десетична класификация",
+      "es": "Clasificación Decimal Universal",
+      "en": "Universal Decimal Classification"
+    },
+    "keywords": {
+      "bg_current": ["Universal Decimal Classification", "UDC"],
+      "es": ["CDU", "Clasificación Decimal Universal"],
+      "en": ["Universal Decimal Classification", "UDC"]
+    }
+  },
+  {
+    "path": "knowledge/core vocabulary-knowledge",
+    "key": "core vocabulary-knowledge",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to knowledge", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre conocimiento", "vocabulario nuclear"],
+      "en": ["core vocabulary related to knowledge", "core vocabulary"]
+    }
+  },
+  {
+    "path": "religion/christianity",
+    "key": "christianity",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Християнството",
+      "es": "Cristianismo",
+      "en": "Christianity"
+    },
+    "keywords": {
+      "bg_current": ["Christianity", "Christian religion"],
+      "es": ["cristiandad", "religión cristiana", "cristianismo"],
+      "en": ["Christianity", "Christian religion"]
+    }
+  },
+  {
+    "path": "religion/islamism",
+    "key": "islamism",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ислямизъм",
+      "es": "Islamismo",
+      "en": "Islamism"
+    },
+    "keywords": {
+      "bg_current": ["islam", "Islamism"],
+      "es": ["islam"],
+      "en": ["islam", "Islamism"]
+    }
+  },
+  {
+    "path": "religion/judaism",
+    "key": "judaism",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Юдаизъм",
+      "es": "Judaísmo",
+      "en": "Judaism"
+    },
+    "keywords": {
+      "bg_current": ["judaism"],
+      "es": ["judaísmo"],
+      "en": ["judaism"]
+    }
+  },
+  {
+    "path": "religion/buddhism",
+    "key": "buddhism",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Будизъм",
+      "es": "Budismo",
+      "en": "Buddhism"
+    },
+    "keywords": {
+      "bg_current": ["buddhism"],
+      "es": ["budismo"],
+      "en": ["buddhism"]
+    }
+  },
+  {
+    "path": "religion/hinduism",
+    "key": "hinduism",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Индуизъм",
+      "es": "Hinduismo",
+      "en": "Hinduism"
+    },
+    "keywords": {
+      "bg_current": ["Hinduism"],
+      "es": ["hinduismo"],
+      "en": ["Hinduism"]
+    }
+  },
+  {
+    "path": "religion/religious object",
+    "key": "religious object",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Религиозен обект",
+      "es": "Objeto religioso",
+      "en": "Religious object"
+    },
+    "keywords": {
+      "bg_current": ["religious object", "religious objects", "liturgical object", "liturgical objects"],
+      "es": ["objetos litúrgicos", "objeto religioso", "objetos religiosos", "objeto litúrgico"],
+      "en": ["religious object", "religious objects", "liturgical object", "liturgical objects"]
+    }
+  },
+  {
+    "path": "religion/religious place",
+    "key": "religious place",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Религиозно място",
+      "es": "Lugar religioso",
+      "en": "Religious place"
+    },
+    "keywords": {
+      "bg_current": ["religious places", "religious place"],
+      "es": ["lugares religiosos", "lugar religioso"],
+      "en": ["religious places", "religious place"]
+    }
+  },
+  {
+    "path": "religion/religious person",
+    "key": "religious person",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Религиозен човек",
+      "es": "Persona religiosa",
+      "en": "Religious person"
+    },
+    "keywords": {
+      "bg_current": ["religious people", "religious person"],
+      "es": ["personas religiosas", "persona religiosa"],
+      "en": ["religious people", "religious person"]
+    }
+  },
+  {
+    "path": "religion/religious character",
+    "key": "religious character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Религиозен символ",
+      "es": "Personaje religioso",
+      "en": "Religious character"
+    },
+    "keywords": {
+      "bg_current": ["religious characters", "religious character"],
+      "es": ["personajes religiosos", "personaje religioso"],
+      "en": ["religious characters", "religious character"]
+    }
+  },
+  {
+    "path": "religion/religious act",
+    "key": "religious act",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Религиозно събитие",
+      "es": "Acto religioso",
+      "en": "Religious act"
+    },
+    "keywords": {
+      "bg_current": ["religious acts", "religious act"],
+      "es": ["actos religiosos", "acto religioso"],
+      "en": ["religious acts", "religious act"]
+    }
+  },
+  {
+    "path": "religion/core vocabulary-religion",
+    "key": "core vocabulary-religion",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to religion", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre religión", "vocabulario nuclear"],
+      "en": ["core vocabulary related to religion", "core vocabulary"]
+    }
+  },
+  {
+    "path": "living being/person/group",
+    "key": "group",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Група",
+      "es": "Colectivo",
+      "en": "Group"
+    },
+    "keywords": {
+      "bg_current": ["group of people", "collective", "group", "groups", "group of persons"],
+      "es": [
+        "grupos de personas",
+        "colectivos",
+        "grupos",
+        "colectivo",
+        "grupo de personas",
+        "grupo colectivo",
+        "grupos colectivos",
+        "grupo"
+      ],
+      "en": ["group of people", "collective", "group", "groups", "group of persons"]
+    }
+  },
+  {
+    "path": "living being/person/human body",
+    "key": "human body",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Човешко тяло",
+      "es": "Cuerpo humano",
+      "en": "Human body"
+    },
+    "keywords": {
+      "bg_current": ["human body"],
+      "es": ["cuerpo humano"],
+      "en": ["human body"]
+    }
+  },
+  {
+    "path": "living being/person/human body/human anatomy",
+    "key": "human anatomy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Човешка анатомия",
+      "es": "Anatomía humana",
+      "en": "Human anatomy"
+    },
+    "keywords": {
+      "bg_current": ["human anatomy", "anatomy"],
+      "es": ["anatomía humana", "anatomía"],
+      "en": ["human anatomy", "anatomy"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology",
+    "key": "physiology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Физиология",
+      "es": "Fisiología",
+      "en": "Physiology"
+    },
+    "keywords": {
+      "bg_current": ["physiology", "human physiology", "systems"],
+      "es": ["fisiología humana", "aparatos", "fisiología"],
+      "en": ["physiology", "human physiology", "systems"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/cardiovascular system",
+    "key": "cardiovascular system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сърдечносъдова система",
+      "es": "Aparato cardiovascular",
+      "en": "Cardiovascular system"
+    },
+    "keywords": {
+      "bg_current": ["cardiovascular system"],
+      "es": ["aparato cardiovascular", "sistema cardiovascular"],
+      "en": ["cardiovascular system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/digestive system",
+    "key": "digestive system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Храносмилателна система",
+      "es": "Aparato digestivo",
+      "en": "Digestive system"
+    },
+    "keywords": {
+      "bg_current": ["digestive system"],
+      "es": ["aparato digestivo", "sistema digestivo"],
+      "en": ["digestive system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/excretory system",
+    "key": "excretory system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Отделителна система",
+      "es": "Aparato excretor",
+      "en": "Excretory system"
+    },
+    "keywords": {
+      "bg_current": ["excretory system"],
+      "es": ["aparato excretor", "sistema excretor"],
+      "en": ["excretory system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/locomotor system",
+    "key": "locomotor system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Локомоторна система",
+      "es": "Aparato locomotor",
+      "en": "Locomotor system"
+    },
+    "keywords": {
+      "bg_current": ["locomotor system", "locomotor apparatus"],
+      "es": ["aparato locomotor", "sistema locomotor"],
+      "en": ["locomotor system", "locomotor apparatus"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/reproductive system",
+    "key": "reproductive system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Репродуктивна система",
+      "es": "Aparato reproductor",
+      "en": "Reproductive system"
+    },
+    "keywords": {
+      "bg_current": ["reproductive system"],
+      "es": ["aparato reproductor", "sistema reproductor"],
+      "en": ["reproductive system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/respiratory system",
+    "key": "respiratory system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Дихателна система",
+      "es": "Aparato respiratorio",
+      "en": "Respiratory system"
+    },
+    "keywords": {
+      "bg_current": ["respiratory system"],
+      "es": ["aparato respiratorio", "sistema respiratorio"],
+      "en": ["respiratory system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/joint system",
+    "key": "joint system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ставна система",
+      "es": "Sistema articular",
+      "en": "Joint system"
+    },
+    "keywords": {
+      "bg_current": ["joint system"],
+      "es": ["sistema articular", "sistema articulatorio", "aparato articular", "aparato articulatorio"],
+      "en": ["joint system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/circulatory system",
+    "key": "circulatory system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Кръвоносна система",
+      "es": "Sistema circulatorio",
+      "en": "Circulatory system"
+    },
+    "keywords": {
+      "bg_current": ["circulatory system"],
+      "es": ["sistema circulatorio", "aparato circulatorio"],
+      "en": ["circulatory system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/endocrine system",
+    "key": "endocrine system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ендокринна система",
+      "es": "Sistema endocrino",
+      "en": "Endocrine system"
+    },
+    "keywords": {
+      "bg_current": ["endocrine system"],
+      "es": ["sistema endocrino", "aparato endocrino"],
+      "en": ["endocrine system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/immune system",
+    "key": "immune system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Имунна система",
+      "es": "Sistema inmunitario",
+      "en": "Immune system"
+    },
+    "keywords": {
+      "bg_current": ["immune system"],
+      "es": ["sistema inmunitario", "aparato inmunitario", "sistema inmunológico", "aparato inmunológico"],
+      "en": ["immune system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/lymphatic system",
+    "key": "lymphatic system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Лимфна система",
+      "es": "Sistema linfático",
+      "en": "Lymphatic system"
+    },
+    "keywords": {
+      "bg_current": ["lymphatic system"],
+      "es": ["sistema linfático", "aparato linfático"],
+      "en": ["lymphatic system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/muscular system",
+    "key": "muscular system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Мускулна система",
+      "es": "Sistema muscular",
+      "en": "Muscular system"
+    },
+    "keywords": {
+      "bg_current": ["muscular system"],
+      "es": ["sistema muscular", "aparato muscular"],
+      "en": ["muscular system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/nervous system",
+    "key": "nervous system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Нервна система",
+      "es": "Sistema nervioso",
+      "en": "Nervous system"
+    },
+    "keywords": {
+      "bg_current": ["nervous system"],
+      "es": ["sistema nervioso", "aparato nervioso"],
+      "en": ["nervous system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/osseous system",
+    "key": "osseous system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Костна система",
+      "es": "Sistema óseo",
+      "en": "Osseous system"
+    },
+    "keywords": {
+      "bg_current": ["osseous system", "skeletal system"],
+      "es": ["sistema óseo", "aparato óseo", "esqueleto"],
+      "en": ["osseous system", "skeletal system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/integumentary system",
+    "key": "integumentary system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Покривна система",
+      "es": "Sistema tegumentario",
+      "en": "Integumentary system"
+    },
+    "keywords": {
+      "bg_current": ["integumentary system", "tegumentary system"],
+      "es": ["sistema tegumentario", "aparato tegumentario", "sistema integumentario", "integumento"],
+      "en": ["integumentary system", "tegumentary system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/senses",
+    "key": "senses",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сетива",
+      "es": "Sentidos",
+      "en": "Senses"
+    },
+    "keywords": {
+      "bg_current": ["senses"],
+      "es": ["sentidos"],
+      "en": ["senses"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/visual system",
+    "key": "visual system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Визуална система",
+      "es": "Sistema visual",
+      "en": "Visual system"
+    },
+    "keywords": {
+      "bg_current": ["visual system"],
+      "es": ["sistema visual"],
+      "en": ["visual system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physiology/auditory system",
+    "key": "auditory system",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Слухова система",
+      "es": "Sistema auditivo",
+      "en": "Auditory system"
+    },
+    "keywords": {
+      "bg_current": ["auditory system"],
+      "es": ["sistema auditivo"],
+      "en": ["auditory system"]
+    }
+  },
+  {
+    "path": "living being/person/human body/sexuality",
+    "key": "sexuality",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сексуалност",
+      "es": "Sexualidad",
+      "en": "Sexuality"
+    },
+    "keywords": {
+      "bg_current": ["sexuality", "sexual"],
+      "es": ["sexualidad", "sexual"],
+      "en": ["sexuality", "sexual"]
+    }
+  },
+  {
+    "path": "living being/person/human body/sexuality/gender identity",
+    "key": "gender identity",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Полова идентичност",
+      "es": "Identidad de género",
+      "en": "Gender identity"
+    },
+    "keywords": {
+      "bg_current": ["gender identity"],
+      "es": ["identidad de género"],
+      "en": ["gender identity"]
+    }
+  },
+  {
+    "path": "living being/person/human body/sexuality/sexual orientation",
+    "key": "sexual orientation",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сексуална ориентация",
+      "es": "Orientación sexual",
+      "en": "Sexual orientation"
+    },
+    "keywords": {
+      "bg_current": ["sexual orientation"],
+      "es": ["orientación sexual"],
+      "en": ["sexual orientation"]
+    }
+  },
+  {
+    "path": "living being/person/human body/sexuality/sexual practice",
+    "key": "sexual practice",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сексуална практика",
+      "es": "Práctica sexual",
+      "en": "Sexual practice"
+    },
+    "keywords": {
+      "bg_current": ["sexual practices", "sexual practice"],
+      "es": ["prácticas sexuales"],
+      "en": ["sexual practices", "sexual practice"]
+    }
+  },
+  {
+    "path": "living being/person/human body/sexuality/contraceptive method",
+    "key": "contraceptive method",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Контрацептивен метод",
+      "es": "Método anticonceptivo",
+      "en": "Contraceptive method"
+    },
+    "keywords": {
+      "bg_current": ["contraceptive methods", "contraceptive method", "contraceptive", "contraceptives"],
+      "es": ["anticonceptivos", "métodos anticonceptivos", "método anticonceptivo", "anticonceptivo"],
+      "en": ["contraceptive methods", "contraceptive method", "contraceptive", "contraceptives"]
+    }
+  },
+  {
+    "path": "living being/person/human body/corporal hygiene",
+    "key": "corporal hygiene",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Телесна хигиена",
+      "es": "Higiene corporal",
+      "en": "Corporal hygiene"
+    },
+    "keywords": {
+      "bg_current": ["corporal hygiene", "body hygiene", "personal hygiene"],
+      "es": ["higiene corporal", "aseo corporal"],
+      "en": ["corporal hygiene", "body hygiene", "personal hygiene"]
+    }
+  },
+  {
+    "path": "living being/person/human body/human reproduction",
+    "key": "human reproduction",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Размножаване на човека",
+      "es": "Reproducción humana",
+      "en": "Human reproduction"
+    },
+    "keywords": {
+      "bg_current": ["human reproduction", "pregnancy", "gestation", "pregnancies", "gestations"],
+      "es": ["reproducción humana", "embarazo", "gestación", "embarazos", "gestaciones"],
+      "en": ["human reproduction", "pregnancy", "gestation", "pregnancies", "gestations"]
+    }
+  },
+  {
+    "path": "living being/person/human body/intimate hygiene",
+    "key": "intimate hygiene",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Интимна хигиена",
+      "es": "Higiene íntima",
+      "en": "Intimate hygiene"
+    },
+    "keywords": {
+      "bg_current": ["intimate hygiene"],
+      "es": ["higiene íntima"],
+      "en": ["intimate hygiene"]
+    }
+  },
+  {
+    "path": "living being/person/human body/physical features",
+    "key": "physical features",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Физически характеристики",
+      "es": "Rasgos físicos",
+      "en": "Physical features"
+    },
+    "keywords": {
+      "bg_current": ["physical features", "physical characteristics", "physical traits"],
+      "es": ["rasgos físicos"],
+      "en": ["physical features", "physical characteristics", "physical traits"]
+    }
+  },
+  {
+    "path": "living being/person/human body/body sensation",
+    "key": "body sensation",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Телесно усещане",
+      "es": "Sensación corporal",
+      "en": "Body sensation"
+    },
+    "keywords": {
+      "bg_current": ["body sensations", "bodily sensations"],
+      "es": ["sensaciones corporales", "sensación corporal", "sensaciones del cuerpo", "sensación del cuerpo"],
+      "en": ["body sensations", "bodily sensations"]
+    }
+  },
+  {
+    "path": "living being/person/human body/body position",
+    "key": "body position",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Позиция на тялото",
+      "es": "Posición corporal",
+      "en": "Body position"
+    },
+    "keywords": {
+      "bg_current": ["body positions", "body position"],
+      "es": ["posiciones corporales", "posición corporales"],
+      "en": ["body positions", "body position"]
+    }
+  },
+  {
+    "path": "living being/person/character",
+    "key": "character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Герой",
+      "es": "Personaje",
+      "en": "Character"
+    },
+    "keywords": {
+      "bg_current": ["characters", "character"],
+      "es": ["personajes", "personaje"],
+      "en": ["characters", "character"]
+    }
+  },
+  {
+    "path": "living being/person/character/movie character",
+    "key": "movie character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Филмов герой",
+      "es": "Personaje de cine",
+      "en": "Movie character"
+    },
+    "keywords": {
+      "bg_current": ["movie characters", "movie character"],
+      "es": ["personajes de cine", "personaje de cine"],
+      "en": ["movie characters", "movie character"]
+    }
+  },
+  {
+    "path": "living being/person/character/mythological character",
+    "key": "mythological character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Митологичен герой",
+      "es": "Personaje mitológico",
+      "en": "Mythological character"
+    },
+    "keywords": {
+      "bg_current": ["mythological characters", "mythological character"],
+      "es": ["personajes mitológicos", "personaje mitológico"],
+      "en": ["mythological characters", "mythological character"]
+    }
+  },
+  {
+    "path": "living being/person/character/comic character",
+    "key": "comic character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Комичен герой",
+      "es": "Personaje de cómic",
+      "en": "Comic character"
+    },
+    "keywords": {
+      "bg_current": ["comic characters", "comic character"],
+      "es": ["personajes de cómic", "personaje de cómic"],
+      "en": ["comic characters", "comic character"]
+    }
+  },
+  {
+    "path": "living being/person/character/historical character",
+    "key": "historical character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Историческа личност",
+      "es": "Personaje histórico",
+      "en": "Historical character"
+    },
+    "keywords": {
+      "bg_current": ["historical characters", "historical character"],
+      "es": ["personajes históricos", "personaje histórico"],
+      "en": ["historical characters", "historical character"]
+    }
+  },
+  {
+    "path": "living being/person/character/book character",
+    "key": "book character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Книжен герой",
+      "es": "Personaje literario",
+      "en": "Book character"
+    },
+    "keywords": {
+      "bg_current": ["book characters", "book character", "literary character", "literary characters"],
+      "es": ["personajes literarios", "personajes de libros", "personaje de libro", "personaje literario"],
+      "en": ["book characters", "book character", "literary character", "literary characters"]
+    }
+  },
+  {
+    "path": "living being/person/character/book character/tale character",
+    "key": "tale character",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Приказен герой",
+      "es": "Personaje de cuento",
+      "en": "Tale character"
+    },
+    "keywords": {
+      "bg_current": ["tale characters", "tale character"],
+      "es": ["personajes de cuento", "personaje de cuento"],
+      "en": ["tale characters", "tale character"]
+    }
+  },
+  {
+    "path": "living being/person/leader",
+    "key": "leader",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Лидер",
+      "es": "Persona de estado",
+      "en": "Leader"
+    },
+    "keywords": {
+      "bg_current": ["government people", "leader", "leaders", "governor", "governors"],
+      "es": ["personas de estado", "gobernantes", "gobernante", "dirigente", "dirigentes", "persona de estado"],
+      "en": ["government people", "leader", "leaders", "governor", "governors"]
+    }
+  },
+  {
+    "path": "living being/person/person according to their age",
+    "key": "person according to their age",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хората според възрастта им",
+      "es": "Personas según su edad",
+      "en": "People according to their age"
+    },
+    "keywords": {
+      "bg_current": ["people", "person", "persons"],
+      "es": ["personas", "persona", "gente"],
+      "en": ["people", "person", "persons"]
+    }
+  },
+  {
+    "path": "living being/person/person according to their age/teenager",
+    "key": "teenager",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Тийнейджър",
+      "es": "Adolescente",
+      "en": "Teenager"
+    },
+    "keywords": {
+      "bg_current": ["teenagers", "teenager"],
+      "es": ["adolescentes", "adolescente"],
+      "en": ["teenagers", "teenager"]
+    }
+  },
+  {
+    "path": "living being/person/person according to their age/adult",
+    "key": "adult",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Възрастен",
+      "es": "Adulto",
+      "en": "Adult"
+    },
+    "keywords": {
+      "bg_current": ["adults", "adult"],
+      "es": ["adultos", "adulto"],
+      "en": ["adults", "adult"]
+    }
+  },
+  {
+    "path": "living being/person/person according to their age/baby",
+    "key": "baby",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Бебе",
+      "es": "Bebé",
+      "en": "Baby"
+    },
+    "keywords": {
+      "bg_current": ["babies", "baby", "toddler", "toddlers", "newborn", "newborn baby"],
+      "es": ["bebes", "bebé", "recién nacido"],
+      "en": ["babies", "baby", "toddler", "toddlers", "newborn", "newborn baby"]
+    }
+  },
+  {
+    "path": "living being/person/person according to their age/child",
+    "key": "child",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Дете",
+      "es": "Niño",
+      "en": "Child"
+    },
+    "keywords": {
+      "bg_current": ["kids", "kid", "child", "children", "childhood", "girl", "girls", "boy", "boys"],
+      "es": ["niños", "niño", "niña", "niñas", "infancia", "chicos", "chico", "chica", "chicas"],
+      "en": ["kids", "kid", "child", "children", "childhood", "girl", "girls", "boy", "boys"]
+    }
+  },
+  {
+    "path": "living being/person/person according to their age/elderly",
+    "key": "elderly",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Стар човек",
+      "es": "Anciano",
+      "en": "Elderly"
+    },
+    "keywords": {
+      "bg_current": ["elderlies", "elderly", "senior citizen", "pensioner", "old", "old age"],
+      "es": ["ancianos", "anciana", "ancianas", "viejos", "viejo", "vieja", "viejas", "anciano"],
+      "en": ["elderlies", "elderly", "senior citizen", "pensioner", "old", "old age"]
+    }
+  },
+  {
+    "path": "living being/person/marital status",
+    "key": "marital status",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Семейно положение",
+      "es": "Estado civil",
+      "en": "Marital status"
+    },
+    "keywords": {
+      "bg_current": ["marital status", "civil status"],
+      "es": ["estado civil"],
+      "en": ["marital status", "civil status"]
+    }
+  },
+  {
+    "path": "living being/person/family",
+    "key": "family",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Семейство",
+      "es": "Familia",
+      "en": "Family"
+    },
+    "keywords": {
+      "bg_current": ["family", "family member", "family members"],
+      "es": ["familia", "miembros de la familia"],
+      "en": ["family", "family member", "family members"]
+    }
+  },
+  {
+    "path": "living being/person/basic needs",
+    "key": "basic needs",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Основни нужди",
+      "es": "Necesidades básicas",
+      "en": "Basic needs"
+    },
+    "keywords": {
+      "bg_current": ["basic needs", "basic wants", "basic need", "basic want", "basic needs and wants"],
+      "es": ["necesidades básicas", "necesidad básica"],
+      "en": ["basic needs", "basic wants", "basic need", "basic want", "basic needs and wants"]
+    }
+  },
+  {
+    "path": "living being/person/routine",
+    "key": "routine",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ежедневие",
+      "es": "Rutina",
+      "en": "Routine"
+    },
+    "keywords": {
+      "bg_current": ["routines", "routine"],
+      "es": ["rutinas", "rutina"],
+      "en": ["routines", "routine"]
+    }
+  },
+  {
+    "path": "living being/person/indigenouos people",
+    "key": "indigenouos people",
+    "pending": ["text_untranslated", "keywords_empty"],
+    "text": {
+      "bg_current": "Indigenouos people",
+      "es": "Pueblos indígenas",
+      "en": "Indigenous people"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": [
+        "pueblos indígenas",
+        "pueblo indígena",
+        "pueblo originario",
+        "pueblos originarios",
+        "pueblos aborígenes",
+        "pueblos nativos",
+        "grupo étnico",
+        "grupos étnicos",
+        "pueblo nativo",
+        "pueblo aborigen"
+      ],
+      "en": []
+    }
+  },
+  {
+    "path": "living being/animal",
+    "key": "animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Животно",
+      "es": "Animal",
+      "en": "Animal"
+    },
+    "keywords": {
+      "bg_current": ["animals", "animal"],
+      "es": ["animales", "animal"],
+      "en": ["animals", "animal"]
+    }
+  },
+  {
+    "path": "living being/animal/animal anatomy",
+    "key": "animal anatomy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Анатомия на животните",
+      "es": "Anatomía animal",
+      "en": "Animal anatomy"
+    },
+    "keywords": {
+      "bg_current": ["animal anatomy"],
+      "es": ["anatomía animal", "anatomía de los animales"],
+      "en": ["animal anatomy"]
+    }
+  },
+  {
+    "path": "living being/animal/animal nutrition",
+    "key": "animal nutrition",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хранене на животните",
+      "es": "Nutrición animal",
+      "en": "Animal nutrition"
+    },
+    "keywords": {
+      "bg_current": ["animal nutrition"],
+      "es": ["nutrición animal"],
+      "en": ["animal nutrition"]
+    }
+  },
+  {
+    "path": "living being/animal/animal nutrition/carnivorous",
+    "key": "carnivorous",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Месоядни",
+      "es": "Carnívoro",
+      "en": "Carnivorous"
+    },
+    "keywords": {
+      "bg_current": ["carnivorous animals", "carnivorous", "carnivore"],
+      "es": ["animales carnívoros", "carnívoros", "carnívoro"],
+      "en": ["carnivorous animals", "carnivorous", "carnivore"]
+    }
+  },
+  {
+    "path": "living being/animal/animal nutrition/herbivorous",
+    "key": "herbivorous",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Тревопасни",
+      "es": "Herbívoro",
+      "en": "Herbivorous"
+    },
+    "keywords": {
+      "bg_current": ["herbivorous animals", "herbivorous", "herbivore"],
+      "es": ["animales herbívoros", "herbívoros", "herbívoro"],
+      "en": ["herbivorous animals", "herbivorous", "herbivore"]
+    }
+  },
+  {
+    "path": "living being/animal/animal nutrition/omnivorous",
+    "key": "omnivorous",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Всеядни",
+      "es": "Omnívoro",
+      "en": "Omnivorous"
+    },
+    "keywords": {
+      "bg_current": ["omnivorous animals", "omnivorous"],
+      "es": ["animales omnívoros", "omnívoros", "omnívoro"],
+      "en": ["omnivorous animals", "omnivorous"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton",
+    "key": "animal skeleton",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "животински скелет",
+      "es": "Esqueleto animal",
+      "en": "Animal skeleton"
+    },
+    "keywords": {
+      "bg_current": ["animal skeleton"],
+      "es": ["esqueleto animal"],
+      "en": ["animal skeleton"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal",
+    "key": "invertebrate animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Безгръбначно животно",
+      "es": "Invertebrado",
+      "en": "Invertebrate animal"
+    },
+    "keywords": {
+      "bg_current": ["invertebrate animals", "invertebrate", "invertebrates"],
+      "es": ["animales invertebrados", "animal invertebrado", "invertebrado", "invertebrados"],
+      "en": ["invertebrate animals", "invertebrate", "invertebrates"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/annelid",
+    "key": "annelid",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "червей",
+      "es": "Anélido",
+      "en": "Annelid"
+    },
+    "keywords": {
+      "bg_current": ["annelid", "annelids"],
+      "es": ["anélidos", "anélido"],
+      "en": ["annelid", "annelids"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/arthropod",
+    "key": "arthropod",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Членестоноги",
+      "es": "Artrópodo",
+      "en": "Arthropod"
+    },
+    "keywords": {
+      "bg_current": ["arthropods", "arthropod"],
+      "es": ["artrópodos"],
+      "en": ["arthropods", "arthropod"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/arthropod/arachnid",
+    "key": "arachnid",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "паякообразни",
+      "es": "Arácnido",
+      "en": "Arachnid"
+    },
+    "keywords": {
+      "bg_current": ["arachnids", "arachnid"],
+      "es": ["arácnidos"],
+      "en": ["arachnids", "arachnid"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/arthropod/crustacean",
+    "key": "crustacean",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ракообразни",
+      "es": "Crustáceo",
+      "en": "Crustacean"
+    },
+    "keywords": {
+      "bg_current": ["crustaceans", "crustacean"],
+      "es": ["crustáceos"],
+      "en": ["crustaceans", "crustacean"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/arthropod/insect",
+    "key": "insect",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Насекомо",
+      "es": "Insecto",
+      "en": "Insect"
+    },
+    "keywords": {
+      "bg_current": ["insects", "insect"],
+      "es": ["insectos"],
+      "en": ["insects", "insect"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/coelenterata",
+    "key": "coelenterata",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "коелентерат",
+      "es": "Celentéreo",
+      "en": "Coelenterata"
+    },
+    "keywords": {
+      "bg_current": ["coelenterata", "coelenterates"],
+      "es": ["animales celentéreos", "celentéreo", "celenterados", "animales celenterados"],
+      "en": ["coelenterata", "coelenterates"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/echinoderm",
+    "key": "echinoderm",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ехинодерма",
+      "es": "Equinodermo",
+      "en": "Echinoderm"
+    },
+    "keywords": {
+      "bg_current": ["echinoderms", "echinoderm"],
+      "es": ["equinodermos"],
+      "en": ["echinoderms", "echinoderm"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/sponge",
+    "key": "sponge",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Гъба",
+      "es": "Esponja",
+      "en": "Sponge"
+    },
+    "keywords": {
+      "bg_current": ["sponges", "sponge"],
+      "es": ["esponjas"],
+      "en": ["sponges", "sponge"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/invertebrate animal/mollusc",
+    "key": "mollusc",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "мекотело",
+      "es": "Molusco",
+      "en": "Mollusc"
+    },
+    "keywords": {
+      "bg_current": ["molluscs", "mollusc"],
+      "es": ["moluscos"],
+      "en": ["molluscs", "mollusc"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/vertebrate",
+    "key": "vertebrate",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Гръбначни",
+      "es": "Vertebrado",
+      "en": "Vertebrate"
+    },
+    "keywords": {
+      "bg_current": ["vertebrate animals", "vertebrates", "vertebrate", "vertebrate animal"],
+      "es": ["animales vertebrados", "vertebrado", "vertebrados"],
+      "en": ["vertebrate animals", "vertebrates", "vertebrate", "vertebrate animal"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/vertebrate/amphibian",
+    "key": "amphibian",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Земноводни",
+      "es": "Anfibio",
+      "en": "Amphibian"
+    },
+    "keywords": {
+      "bg_current": ["amphibians", "amphibian"],
+      "es": ["animales anfibios", "anfibios", "anfibio"],
+      "en": ["amphibians", "amphibian"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/vertebrate/bird",
+    "key": "bird",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Птица",
+      "es": "Ave",
+      "en": "Bird"
+    },
+    "keywords": {
+      "bg_current": ["birds", "bird"],
+      "es": ["aves", "ave", "pájaro", "pájaros"],
+      "en": ["birds", "bird"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/vertebrate/mammal",
+    "key": "mammal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Бозайник",
+      "es": "Mamífero",
+      "en": "Mammal"
+    },
+    "keywords": {
+      "bg_current": ["mammals", "mammal"],
+      "es": ["animales mamíferos", "mamíferos", "mamífero", "animal mamífero"],
+      "en": ["mammals", "mammal"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/vertebrate/fish-animal",
+    "key": "fish-animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Риби",
+      "es": "Pez",
+      "en": "Fishes"
+    },
+    "keywords": {
+      "bg_current": ["fishes", "fish"],
+      "es": ["peces"],
+      "en": ["fishes", "fish"]
+    }
+  },
+  {
+    "path": "living being/animal/animal skeleton/vertebrate/reptile",
+    "key": "reptile",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Влечуго",
+      "es": "Reptil",
+      "en": "Reptile"
+    },
+    "keywords": {
+      "bg_current": ["reptiles", "reptile"],
+      "es": ["reptiles", "reptil"],
+      "en": ["reptiles", "reptile"]
+    }
+  },
+  {
+    "path": "living being/animal/animal reproduction",
+    "key": "animal reproduction",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Размножаване на животни",
+      "es": "Reproducción animal",
+      "en": "Animal reproduction"
+    },
+    "keywords": {
+      "bg_current": ["animals reproduction", "animals according to their reproduction", "animal reproduction"],
+      "es": ["animales según su reproducción", "reproducción animal"],
+      "en": ["animals reproduction", "animals according to their reproduction", "animal reproduction"]
+    }
+  },
+  {
+    "path": "living being/animal/animal reproduction/oviparous",
+    "key": "oviparous",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Яйценосен",
+      "es": "Ovíparo",
+      "en": "Oviparous"
+    },
+    "keywords": {
+      "bg_current": ["oviparous animals", "oviparous"],
+      "es": ["animales ovíparos", "ovíparos", "ovíparo", "animal ovíparo"],
+      "en": ["oviparous animals", "oviparous"]
+    }
+  },
+  {
+    "path": "living being/animal/animal reproduction/ovoviviparous",
+    "key": "ovoviviparous",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ововивиращи",
+      "es": "Ovovivíparo",
+      "en": "Ovoviviparous"
+    },
+    "keywords": {
+      "bg_current": ["ovoviviparous animals", "ovoviviparous"],
+      "es": ["animales ovovivíparos", "ovovivíparos", "animal ovovíparo", "ovovíparo"],
+      "en": ["ovoviviparous animals", "ovoviviparous"]
+    }
+  },
+  {
+    "path": "living being/animal/animal reproduction/viviparous",
+    "key": "viviparous",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Живороден",
+      "es": "Vivíparo",
+      "en": "Viviparous"
+    },
+    "keywords": {
+      "bg_current": ["viviparous animals", "viviparous"],
+      "es": ["animales vivíparos", "vivíparos", "animal vivíparo", "vivíparo"],
+      "en": ["viviparous animals", "viviparous"]
+    }
+  },
+  {
+    "path": "living being/animal/animal physiology",
+    "key": "animal physiology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Физиология на животните",
+      "es": "Fisiología animal",
+      "en": "Animal physiology"
+    },
+    "keywords": {
+      "bg_current": ["animal physiology"],
+      "es": ["fisiología animal"],
+      "en": ["animal physiology"]
+    }
+  },
+  {
+    "path": "living being/animal/animal according to their environment/aquatic animal",
+    "key": "aquatic animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Водно животно",
+      "es": "Animal acuático",
+      "en": "Aquatic animal"
+    },
+    "keywords": {
+      "bg_current": ["aquatic animals", "water animals", "aquatic animal", "water animal"],
+      "es": ["animales acuáticos", "animal acuático"],
+      "en": ["aquatic animals", "water animals", "aquatic animal", "water animal"]
+    }
+  },
+  {
+    "path": "living being/animal/animal according to their environment/aquatic animal/river animal",
+    "key": "river animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Речно животно",
+      "es": "Animal de río",
+      "en": "River animal"
+    },
+    "keywords": {
+      "bg_current": ["river animals", "river animal"],
+      "es": ["animales de río"],
+      "en": ["river animals", "river animal"]
+    }
+  },
+  {
+    "path": "living being/animal/animal according to their environment/aquatic animal/marine animal",
+    "key": "marine animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Морско животно",
+      "es": "Animal marino",
+      "en": "Marine animal"
+    },
+    "keywords": {
+      "bg_current": ["marine animals", "sea animals", "marine animal", "sea animal"],
+      "es": ["animales de mar", "animal marino", "animales marinos", "animal de mar"],
+      "en": ["marine animals", "sea animals", "marine animal", "sea animal"]
+    }
+  },
+  {
+    "path": "living being/animal/animal according to their environment/terrestrial animal",
+    "key": "terrestrial animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Наземно животно",
+      "es": "Animal terrestre",
+      "en": "Terrestrial animal"
+    },
+    "keywords": {
+      "bg_current": ["terrestrial animals", "land animals", "terrestrial animal", "land animal"],
+      "es": ["animales terrestres", "animal terrestre"],
+      "en": ["terrestrial animals", "land animals", "terrestrial animal", "land animal"]
+    }
+  },
+  {
+    "path": "living being/animal/animal according to their environment/flying animal",
+    "key": "flying animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Летящо животно",
+      "es": "Animal aéreo",
+      "en": "Flying animal"
+    },
+    "keywords": {
+      "bg_current": ["flying animals", "flying animal", "aerial animal", "aerial animals"],
+      "es": ["animales aéreos", "animal aéreo", "animal volador", "animales voladores"],
+      "en": ["flying animals", "flying animal", "aerial animal", "aerial animals"]
+    }
+  },
+  {
+    "path": "living being/animal/animal group",
+    "key": "animal group",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Група животни",
+      "es": "Grupo de animales",
+      "en": "Animal group"
+    },
+    "keywords": {
+      "bg_current": ["animal group"],
+      "es": ["grupos de animales", "grupo de animales"],
+      "en": ["animal group"]
+    }
+  },
+  {
+    "path": "living being/animal/animal housing",
+    "key": "animal housing",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Животинска среда",
+      "es": "Vivienda animal",
+      "en": "Animal housing"
+    },
+    "keywords": {
+      "bg_current": ["animal housing"],
+      "es": ["viviendas de animales", "vivienda animal", "alojamiento animal", "alojamientos animales"],
+      "en": ["animal housing"]
+    }
+  },
+  {
+    "path": "living being/animal/animal-assisted therapy",
+    "key": "animal-assisted therapy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Терапия с помощта на животни",
+      "es": "Terapia asistida con animales",
+      "en": "Animal-assisted therapy"
+    },
+    "keywords": {
+      "bg_current": ["animal-assisted therapies", "animal-assisted therapy"],
+      "es": ["terapia asistida con animales", "terapias asistida con animales", "zooterapia", "TAA"],
+      "en": ["animal-assisted therapies", "animal-assisted therapy"]
+    }
+  },
+  {
+    "path": "living being/animal/animal-assisted therapy/dog-assisted therapy",
+    "key": "dog-assisted therapy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Кучешка асистирана терапия",
+      "es": "Canoterapia",
+      "en": "Dog-assisted therapy"
+    },
+    "keywords": {
+      "bg_current": ["dog-assisted therapy"],
+      "es": ["canoterapia", "terapia con perros"],
+      "en": ["dog-assisted therapy"]
+    }
+  },
+  {
+    "path": "living being/animal/animal-assisted therapy/equine-assisted therapy",
+    "key": "equine-assisted therapy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Терапия с помощта на коне",
+      "es": "Equinoterapia",
+      "en": "Equine-assisted therapy"
+    },
+    "keywords": {
+      "bg_current": [
+        "equine-assisted therapies",
+        "equine-assisted therapy",
+        "horse-assisted therapy",
+        "horse-assisted therapies"
+      ],
+      "es": ["equinoterapia", "terapia con caballos", "terapias con caballos"],
+      "en": [
+        "equine-assisted therapies",
+        "equine-assisted therapy",
+        "horse-assisted therapy",
+        "horse-assisted therapies"
+      ]
+    }
+  },
+  {
+    "path": "living being/animal/pet",
+    "key": "pet",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Домашен любимец",
+      "es": "Mascota",
+      "en": "Pet"
+    },
+    "keywords": {
+      "bg_current": ["pets", "pet"],
+      "es": ["mascotas", "mascota", "animales de compañía", "animal de compañía"],
+      "en": ["pets", "pet"]
+    }
+  },
+  {
+    "path": "living being/animal/animal behaviour",
+    "key": "animal behaviour",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Поведение на животните",
+      "es": "Conducta animal",
+      "en": "Animal behaviour"
+    },
+    "keywords": {
+      "bg_current": ["animal behaviours", "animal behaviour", "animal behavior", "animal behaviors"],
+      "es": ["conductas animales", "conducta animal", "respuesta animal", "instinto animal"],
+      "en": ["animal behaviours", "animal behaviour", "animal behavior", "animal behaviors"]
+    }
+  },
+  {
+    "path": "living being/animal/domestic animal",
+    "key": "domestic animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Домашно животно",
+      "es": "Animal doméstico",
+      "en": "Domestic animal"
+    },
+    "keywords": {
+      "bg_current": ["domestic animals", "domestic animal"],
+      "es": ["animales domésticos", "animal doméstico"],
+      "en": ["domestic animals", "domestic animal"]
+    }
+  },
+  {
+    "path": "living being/animal/wild animal",
+    "key": "wild animal",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Диво животно",
+      "es": "Animal salvaje",
+      "en": "Wild animal"
+    },
+    "keywords": {
+      "bg_current": ["wild animals"],
+      "es": ["animales salvajes", "animal salvaje"],
+      "en": ["wild animals"]
+    }
+  },
+  {
+    "path": "living being/plant",
+    "key": "plant",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Растение",
+      "es": "Planta",
+      "en": "Plant"
+    },
+    "keywords": {
+      "bg_current": ["plants", "plant"],
+      "es": ["plantas", "planta"],
+      "en": ["plants", "plant"]
+    }
+  },
+  {
+    "path": "living being/plant/plant anatomy",
+    "key": "plant anatomy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Анатомия на растенията",
+      "es": "Anatomía vegetal",
+      "en": "Plant anatomy"
+    },
+    "keywords": {
+      "bg_current": ["plant anatomy", "phytotomy"],
+      "es": ["anatomía vegetal", "anatomía de las plantas"],
+      "en": ["plant anatomy", "phytotomy"]
+    }
+  },
+  {
+    "path": "living being/plant/plant physiology",
+    "key": "plant physiology",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Физиология на растенията",
+      "es": "Fisiología vegetal",
+      "en": "Plant physiology"
+    },
+    "keywords": {
+      "bg_current": ["plant physiology"],
+      "es": ["fisiología vegetal", "fisiología de las plantas"],
+      "en": ["plant physiology"]
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/tree",
+    "key": "tree",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Дърво",
+      "es": "Árbol",
+      "en": "Tree"
+    },
+    "keywords": {
+      "bg_current": ["trees", "tree"],
+      "es": ["árboles", "árbol"],
+      "en": ["trees", "tree"]
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/bush",
+    "key": "bush",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "храст",
+      "es": "Arbusto",
+      "en": "Bush"
+    },
+    "keywords": {
+      "bg_current": ["bushes", "bush"],
+      "es": ["arbustos", "arbusto"],
+      "en": ["bushes", "bush"]
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/cactus",
+    "key": "cactus",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Кактус",
+      "es": "Cactus",
+      "en": "Cactus"
+    },
+    "keywords": {
+      "bg_current": ["cactus"],
+      "es": ["cactus", "cacto", "cactos"],
+      "en": ["cactus"]
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/fungus",
+    "key": "fungus",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Fungus",
+      "es": "Hongo",
+      "en": "Fungus"
+    },
+    "keywords": {
+      "bg_current": ["fungus"],
+      "es": ["hongos", "hongo"],
+      "en": ["fungus"]
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/flower",
+    "key": "flower",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Цвете",
+      "es": "Flor",
+      "en": "Flower"
+    },
+    "keywords": {
+      "bg_current": ["flowers", "flower"],
+      "es": ["flores", "flor"],
+      "en": ["flowers", "flower"]
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/aromatic plant",
+    "key": "aromatic plant",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ароматно растение",
+      "es": "Planta aromática",
+      "en": "Aromatic plant"
+    },
+    "keywords": {
+      "bg_current": ["aromatic plants", "aromatic plant"],
+      "es": ["plantas aromáticas", "planta aromática"],
+      "en": ["aromatic plants", "aromatic plant"]
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/herbaceous plant",
+    "key": "herbaceous plant",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Тревисто растение",
+      "es": "Herbácea",
+      "en": "Herbaceous plant"
+    },
+    "keywords": {
+      "bg_current": ["herbaceous plants", "herbaceous plant", "herbaceous"],
+      "es": ["plantas herbáceas", "herbácea", "herbáceas", "planta herbácea"],
+      "en": ["herbaceous plants", "herbaceous plant", "herbaceous"]
+    }
+  },
+  {
+    "path": "living being/extinct being",
+    "key": "extinct being",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Изчезнали видове",
+      "es": "Ser extinto",
+      "en": "Extinct being"
+    },
+    "keywords": {
+      "bg_current": ["extinct beings", "extinct animals", "extinct being", "extinct animal"],
+      "es": ["animales extinguidos", "seres extinguidos"],
+      "en": ["extinct beings", "extinct animals", "extinct being", "extinct animal"]
+    }
+  },
+  {
+    "path": "living being/extinct being/dinosaur",
+    "key": "dinosaur",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Динозавър",
+      "es": "Dinosaurio",
+      "en": "Dinosaur"
+    },
+    "keywords": {
+      "bg_current": ["dinosaurs", "dinosaur"],
+      "es": ["dinosaurios", "dinosaurio"],
+      "en": ["dinosaurs", "dinosaur"]
+    }
+  },
+  {
+    "path": "living being/extinct being/dinosaur/dinosaur anatomy",
+    "key": "dinosaur anatomy",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Анатомия на динозаврите",
+      "es": "Anatomía del dinosaurio",
+      "en": "Dinosaur anatomy"
+    },
+    "keywords": {
+      "bg_current": ["dinosaur anatomy"],
+      "es": ["anatomía del dinosaurio"],
+      "en": ["dinosaur anatomy"]
+    }
+  },
+  {
+    "path": "living being/extinct being/fossil",
+    "key": "fossil",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Фосил",
+      "es": "Fósil",
+      "en": "Fossil"
+    },
+    "keywords": {
+      "bg_current": ["fossils", "fossil"],
+      "es": ["fósiles", "fósil"],
+      "en": ["fossils", "fossil"]
+    }
+  },
+  {
+    "path": "living being/core vocabulary-living being",
+    "key": "core vocabulary-living being",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to living  being", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre seres vivos", "vocabulario nuclear"],
+      "en": ["core vocabulary related to living  being", "core vocabulary"]
+    }
+  },
+  {
+    "path": "time/chronological time/event",
+    "key": "event",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Събитие",
+      "es": "Evento",
+      "en": "Event"
+    },
+    "keywords": {
+      "bg_current": ["events", "event", "celebration", "celebrations", "occurrence", "occurrences"],
+      "es": ["eventos", "acontecimientos", "acontecimiento", "evento", "celebración", "celebraciones"],
+      "en": ["events", "event", "celebration", "celebrations", "occurrence", "occurrences"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/popular event",
+    "key": "popular event",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Популярно събитие",
+      "es": "Evento popular",
+      "en": "Popular event"
+    },
+    "keywords": {
+      "bg_current": [
+        "popular events",
+        "traditional events",
+        "popular event",
+        "traditional event",
+        "popular party",
+        "popular parties",
+        "traditional party",
+        "traditional parties"
+      ],
+      "es": [
+        "eventos populares",
+        "evento popular",
+        "evento tradicional",
+        "fiesta popular",
+        "fiesta tradicional",
+        "celebración popular",
+        "celebraciones populares"
+      ],
+      "en": [
+        "popular events",
+        "traditional events",
+        "popular event",
+        "traditional event",
+        "popular party",
+        "popular parties",
+        "traditional party",
+        "traditional parties"
+      ]
+    }
+  },
+  {
+    "path": "time/chronological time/event/popular event/halloween",
+    "key": "halloween",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хелоуин",
+      "es": "Halloween",
+      "en": "Halloween"
+    },
+    "keywords": {
+      "bg_current": ["Halloween"],
+      "es": ["halloween"],
+      "en": ["Halloween"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/popular event/new year",
+    "key": "new year",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Нова година",
+      "es": "Año nuevo",
+      "en": "New Year"
+    },
+    "keywords": {
+      "bg_current": ["new year"],
+      "es": ["año nuevo"],
+      "en": ["new year"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/popular event/fiestas del pilar",
+    "key": "fiestas del pilar",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Фиеста де Пилар",
+      "es": "Fiestas del Pilar",
+      "en": "Fiestas del Pilar"
+    },
+    "keywords": {
+      "bg_current": ["fiestas del Pilar"],
+      "es": ["fiestas del pilar", "fiestas de zaragoza"],
+      "en": ["fiestas del Pilar"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/popular event/popular festival",
+    "key": "popular festival",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Популярен фестивал",
+      "es": "Fiesta popular",
+      "en": "Popular festival"
+    },
+    "keywords": {
+      "bg_current": ["popular festivals", "popular festival", "festival", "festivals"],
+      "es": ["fiestas populares", "fiesta popular", "fiestas"],
+      "en": ["popular festivals", "popular festival", "festival", "festivals"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/popular event/christmas",
+    "key": "christmas",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Коледа",
+      "es": "Navidad",
+      "en": "Christmas"
+    },
+    "keywords": {
+      "bg_current": ["christmas"],
+      "es": ["navidad"],
+      "en": ["christmas"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/popular event/easter week",
+    "key": "easter week",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Великден",
+      "es": "Semana Santa",
+      "en": "Easter week"
+    },
+    "keywords": {
+      "bg_current": ["easter week", "holy week"],
+      "es": ["semana santa"],
+      "en": ["easter week", "holy week"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/religious event",
+    "key": "religious event",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Религиозно събитие",
+      "es": "Evento religioso",
+      "en": "Religious event"
+    },
+    "keywords": {
+      "bg_current": ["religious events", "religious event", "religious celebration", "religious celebrations"],
+      "es": ["celebraciones religiosas", "celebración religiosa", "evento religioso", "eventos religiosos"],
+      "en": ["religious events", "religious event", "religious celebration", "religious celebrations"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/social event",
+    "key": "social event",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Социално събитие",
+      "es": "Evento social",
+      "en": "Social event"
+    },
+    "keywords": {
+      "bg_current": ["social events", "social event"],
+      "es": ["eventos sociales", "evento social"],
+      "en": ["social events", "social event"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/social event/birthday",
+    "key": "birthday",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Рожден ден",
+      "es": "Cumpleaños",
+      "en": "Birthday"
+    },
+    "keywords": {
+      "bg_current": ["birthday"],
+      "es": ["cumpleaños"],
+      "en": ["birthday"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/social event/wedding",
+    "key": "wedding",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сватба",
+      "es": "Boda",
+      "en": "Wedding"
+    },
+    "keywords": {
+      "bg_current": ["weddings", "wedding"],
+      "es": ["bodas", "boda"],
+      "en": ["weddings", "wedding"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/social event/death",
+    "key": "death",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Смърт",
+      "es": "Defunción",
+      "en": "Death"
+    },
+    "keywords": {
+      "bg_current": ["decease", "death", "demise"],
+      "es": ["defunción", "deceso", "muerte"],
+      "en": ["decease", "death", "demise"]
+    }
+  },
+  {
+    "path": "time/chronological time/event/war",
+    "key": "war",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Война",
+      "es": "Guerra",
+      "en": "War"
+    },
+    "keywords": {
+      "bg_current": ["war", "war event", "war events"],
+      "es": ["eventos bélicos", "guerra", "guerras", "evento bélico"],
+      "en": ["war", "war event", "war events"]
+    }
+  },
+  {
+    "path": "time/chronological time/calendar",
+    "key": "calendar",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Календар",
+      "es": "Calendario",
+      "en": "Calendar"
+    },
+    "keywords": {
+      "bg_current": ["calendars", "calendar"],
+      "es": ["calendario"],
+      "en": ["calendars", "calendar"]
+    }
+  },
+  {
+    "path": "time/chronological time/calendar/day",
+    "key": "day",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ден",
+      "es": "Día de la semana",
+      "en": "Day"
+    },
+    "keywords": {
+      "bg_current": ["days", "day", "weekday", "weekdays", "weekend"],
+      "es": ["días de la semana", "días", "día de la semana", "fin de semana", "día"],
+      "en": ["days", "day", "weekday", "weekdays", "weekend"]
+    }
+  },
+  {
+    "path": "time/chronological time/calendar/month",
+    "key": "month",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Месец",
+      "es": "Mes",
+      "en": "Month"
+    },
+    "keywords": {
+      "bg_current": ["months", "month"],
+      "es": ["meses", "mes"],
+      "en": ["months", "month"]
+    }
+  },
+  {
+    "path": "time/chronological time/calendar/season",
+    "key": "season",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сезон",
+      "es": "Estación",
+      "en": "Season"
+    },
+    "keywords": {
+      "bg_current": ["seasons", "season"],
+      "es": ["estaciones del año", "estaciones", "estación", "estación del año"],
+      "en": ["seasons", "season"]
+    }
+  },
+  {
+    "path": "time/chronological time/calendar/day time",
+    "key": "day time",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ежедневие",
+      "es": "Momento del día",
+      "en": "Day time"
+    },
+    "keywords": {
+      "bg_current": ["day time"],
+      "es": ["momentos del día", "momento del día"],
+      "en": ["day time"]
+    }
+  },
+  {
+    "path": "time/chronological time/unit of time",
+    "key": "unit of time",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Единица за време",
+      "es": "Unidad de tiempo",
+      "en": "Unit of time"
+    },
+    "keywords": {
+      "bg_current": ["units of time", "time units", "time unit", "unit of time"],
+      "es": ["unidades de tiempo", "unidad de tiempo"],
+      "en": ["units of time", "time units", "time unit", "unit of time"]
+    }
+  },
+  {
+    "path": "time/chronological time/unit of time/day hours",
+    "key": "day hours",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Дневни часове",
+      "es": "Horas del día",
+      "en": "Day hours"
+    },
+    "keywords": {
+      "bg_current": ["day hours", "telling time"],
+      "es": ["horas del día", "decir la hora"],
+      "en": ["day hours", "telling time"]
+    }
+  },
+  {
+    "path": "time/chronological time/chronological instrument",
+    "key": "chronological instrument",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хронологичен инструмент",
+      "es": "Instrumento cronológico",
+      "en": "Chronological instrument"
+    },
+    "keywords": {
+      "bg_current": ["chronological instruments", "chronological instrument"],
+      "es": ["instrumentos cronológicos", "instrumento cronológico"],
+      "en": ["chronological instruments", "chronological instrument"]
+    }
+  },
+  {
+    "path": "time/core vocabulary-time",
+    "key": "core vocabulary-time",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to time", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre tiempo", "vocabulario nuclear"],
+      "en": ["core vocabulary related to time", "core vocabulary"]
+    }
+  },
+  {
+    "path": "object/object property/color",
+    "key": "color",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Цвят",
+      "es": "Color",
+      "en": "Colour"
+    },
+    "keywords": {
+      "bg_current": ["colors", "colours", "colour", "color"],
+      "es": ["colores", "color"],
+      "en": ["colors", "colours", "colour", "color"]
+    }
+  },
+  {
+    "path": "object/object property/shape",
+    "key": "shape",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Форма",
+      "es": "Forma",
+      "en": "Shape"
+    },
+    "keywords": {
+      "bg_current": ["shapes", "shape"],
+      "es": ["formas geométricas", "formas", "forma", "forma geométrica"],
+      "en": ["shapes", "shape"]
+    }
+  },
+  {
+    "path": "object/object property/material",
+    "key": "material",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Material",
+      "es": "Materia",
+      "en": "Material"
+    },
+    "keywords": {
+      "bg_current": ["materials", "material"],
+      "es": ["materias", "materia"],
+      "en": ["materials", "material"]
+    }
+  },
+  {
+    "path": "object/object property/material/derived material",
+    "key": "derived material",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Производен материал",
+      "es": "Materia derivada",
+      "en": "Derived material"
+    },
+    "keywords": {
+      "bg_current": ["derived materials", "derived material"],
+      "es": ["materias derivadas", "materia derivada"],
+      "en": ["derived materials", "derived material"]
+    }
+  },
+  {
+    "path": "object/object property/material/raw material",
+    "key": "raw material",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Суров материал",
+      "es": "Materia prima",
+      "en": "Raw material"
+    },
+    "keywords": {
+      "bg_current": ["raw materials", "raw material"],
+      "es": ["materias primas", "materia prima"],
+      "en": ["raw materials", "raw material"]
+    }
+  },
+  {
+    "path": "object/object property/material/raw material/animal material",
+    "key": "animal material",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "животински материал",
+      "es": "Materia de origen animal",
+      "en": "Animal material"
+    },
+    "keywords": {
+      "bg_current": [
+        "animal origin materials",
+        "animal origin material",
+        "animal material",
+        "animal materials",
+        "animal-derived material",
+        "animal-derived materials"
+      ],
+      "es": ["materias de origen animal", "materia de origen animal"],
+      "en": [
+        "animal origin materials",
+        "animal origin material",
+        "animal material",
+        "animal materials",
+        "animal-derived material",
+        "animal-derived materials"
+      ]
+    }
+  },
+  {
+    "path": "object/object property/material/raw material/mineral origin material",
+    "key": "mineral origin material",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Материал с минерален произход",
+      "es": "Materia de origen mineral",
+      "en": "Mineral origin material"
+    },
+    "keywords": {
+      "bg_current": [
+        "mineral origin materials",
+        "mineral origin material",
+        "mineral material",
+        "mineral materials",
+        "mineral-derived material",
+        "mineral-derived materials"
+      ],
+      "es": ["materias de origen mineral", "materia de origen mineral"],
+      "en": [
+        "mineral origin materials",
+        "mineral origin material",
+        "mineral material",
+        "mineral materials",
+        "mineral-derived material",
+        "mineral-derived materials"
+      ]
+    }
+  },
+  {
+    "path": "object/object property/material/raw material/vegetal origin material",
+    "key": "vegetal origin material",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Материал от растителен произход",
+      "es": "Materia de origen vegetal",
+      "en": "Vegetal origin material"
+    },
+    "keywords": {
+      "bg_current": [
+        "vegetal origin materials",
+        "vegetal origin material",
+        "vegetal-derived material",
+        "vegetal-derived materials"
+      ],
+      "es": ["materias de origen vegetal", "materia de origen vegetal"],
+      "en": [
+        "vegetal origin materials",
+        "vegetal origin material",
+        "vegetal-derived material",
+        "vegetal-derived materials"
+      ]
+    }
+  },
+  {
+    "path": "object/object property/material/raw material/fossil origin material",
+    "key": "fossil origin material",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Материал от фосилен произход",
+      "es": "Materia de origen fósil",
+      "en": "Fossil origin material"
+    },
+    "keywords": {
+      "bg_current": ["fossil origin materials", "fossil origin material"],
+      "es": ["materias de origen fósil", "materia de origen fósil", "fósiles"],
+      "en": ["fossil origin materials", "fossil origin material"]
+    }
+  },
+  {
+    "path": "object/object property/size",
+    "key": "size",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Размер",
+      "es": "Tamaño",
+      "en": "Size"
+    },
+    "keywords": {
+      "bg_current": ["sizes", "size"],
+      "es": ["tamaños", "tamaño"],
+      "en": ["sizes", "size"]
+    }
+  },
+  {
+    "path": "object/object property/texture",
+    "key": "texture",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Текстура",
+      "es": "Textura",
+      "en": "Texture"
+    },
+    "keywords": {
+      "bg_current": ["textures", "texture"],
+      "es": ["texturas", "textura"],
+      "en": ["textures", "texture"]
+    }
+  },
+  {
+    "path": "object/object property/pattern",
+    "key": "pattern",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "модел",
+      "es": "Patrón",
+      "en": "Pattern"
+    },
+    "keywords": {
+      "bg_current": ["patterns", "pattern"],
+      "es": ["patrones de diseño", "patrón", "patrones", "patrón de diseño"],
+      "en": ["patterns", "pattern"]
+    }
+  },
+  {
+    "path": "object/furniture",
+    "key": "furniture",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Мебели",
+      "es": "Mobiliario",
+      "en": "Furniture"
+    },
+    "keywords": {
+      "bg_current": ["furniture", "piece of furniture", "pieces of furniture"],
+      "es": ["muebles", "mobiliario", "mobiliarios", "mueble"],
+      "en": ["furniture", "piece of furniture", "pieces of furniture"]
+    }
+  },
+  {
+    "path": "object/appliance",
+    "key": "appliance",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Уред",
+      "es": "Aparato",
+      "en": "Appliance"
+    },
+    "keywords": {
+      "bg_current": ["appliances", "appliance", "machine", "machines", "device", "devices"],
+      "es": ["aparatos", "aparato", "artefacto", "artefactos", "dispositivo", "dispositivos"],
+      "en": ["appliances", "appliance", "machine", "machines", "device", "devices"]
+    }
+  },
+  {
+    "path": "object/appliance/mass media device",
+    "key": "mass media device",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Устройство за масмедия",
+      "es": "Aparato de comunicación",
+      "en": "Mass media device"
+    },
+    "keywords": {
+      "bg_current": [
+        "mass media devices",
+        "mass media device",
+        "communication device",
+        "communication devices",
+        "communication apparatus"
+      ],
+      "es": [
+        "dispositivos de comunicación",
+        "dispositivo de comunicación",
+        "aparato de comunicación",
+        "aparatos de comunicación"
+      ],
+      "en": [
+        "mass media devices",
+        "mass media device",
+        "communication device",
+        "communication devices",
+        "communication apparatus"
+      ]
+    }
+  },
+  {
+    "path": "object/appliance/chronological device",
+    "key": "chronological device",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хронологично устройство",
+      "es": "Dispositivo cronológico",
+      "en": "Chronological device"
+    },
+    "keywords": {
+      "bg_current": ["chronological devices", "chronological device"],
+      "es": ["dispositivos cronológico", "dispositivo cronológico"],
+      "en": ["chronological devices", "chronological device"]
+    }
+  },
+  {
+    "path": "object/appliance/atmospheric device",
+    "key": "atmospheric device",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Атмосферно устройство",
+      "es": "Instrumento atmosférico",
+      "en": "Atmospheric device"
+    },
+    "keywords": {
+      "bg_current": ["atmospheric devices", "atmospheric device", "atmospheric instrument", "atmospheric instruments"],
+      "es": [
+        "dispositivos atmosféricos",
+        "dispositivo atmosférico",
+        "instrumento atmosférico",
+        "instrumentos atmosféricos"
+      ],
+      "en": ["atmospheric devices", "atmospheric device", "atmospheric instrument", "atmospheric instruments"]
+    }
+  },
+  {
+    "path": "object/appliance/electrical appliance",
+    "key": "electrical appliance",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Електроуред",
+      "es": "Electrodoméstico",
+      "en": "Electrical appliance"
+    },
+    "keywords": {
+      "bg_current": ["electrical appliances", "electrical appliance"],
+      "es": ["electrodomésticos", "electrodoméstico"],
+      "en": ["electrical appliances", "electrical appliance"]
+    }
+  },
+  {
+    "path": "object/appliance/light fixture",
+    "key": "light fixture",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Осветително тяло",
+      "es": "Aparato de iluminación",
+      "en": "Light fixture"
+    },
+    "keywords": {
+      "bg_current": ["light fixtures", "light fixture"],
+      "es": ["aparatos de iluminación", "aparato de iluminación"],
+      "en": ["light fixtures", "light fixture"]
+    }
+  },
+  {
+    "path": "object/appliance/music device",
+    "key": "music device",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Музикално устройство",
+      "es": "Equipo de música",
+      "en": "Music device"
+    },
+    "keywords": {
+      "bg_current": [
+        "music devices",
+        "music device",
+        "audio equipment",
+        "audio equipments",
+        "music player",
+        "music players"
+      ],
+      "es": ["aparato de música", "aparatos de música", "equipo de música", "equipos de música"],
+      "en": ["music devices", "music device", "audio equipment", "audio equipments", "music player", "music players"]
+    }
+  },
+  {
+    "path": "object/cleaning product",
+    "key": "cleaning product",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Почистващ продукт",
+      "es": "Producto de limpieza",
+      "en": "Cleaning product"
+    },
+    "keywords": {
+      "bg_current": ["cleaning products", "cleaning product"],
+      "es": ["productos de limpieza", "producto de limpieza"],
+      "en": ["cleaning products", "cleaning product"]
+    }
+  },
+  {
+    "path": "object/hygiene product",
+    "key": "hygiene product",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Хигиенни продукти",
+      "es": "Producto de higiene",
+      "en": "Hygiene product"
+    },
+    "keywords": {
+      "bg_current": ["hygiene products", "hygiene product"],
+      "es": ["productos de higiene", "producto de higiene"],
+      "en": ["hygiene products", "hygiene product"]
+    }
+  },
+  {
+    "path": "object/household",
+    "key": "household",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Домакинство",
+      "es": "Menaje",
+      "en": "Household"
+    },
+    "keywords": {
+      "bg_current": ["household", "household items", "household item"],
+      "es": ["menaje", "menajes"],
+      "en": ["household", "household items", "household item"]
+    }
+  },
+  {
+    "path": "object/household/trousseau",
+    "key": "trousseau",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "зестра",
+      "es": "Ajuar",
+      "en": "Trousseau"
+    },
+    "keywords": {
+      "bg_current": ["trousseau"],
+      "es": ["ajuar", "ajuares"],
+      "en": ["trousseau"]
+    }
+  },
+  {
+    "path": "object/household/cutlery",
+    "key": "cutlery",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Прибори за хранене",
+      "es": "Cubertería",
+      "en": "Cutlery"
+    },
+    "keywords": {
+      "bg_current": ["cutlery"],
+      "es": ["cubertería", "cuberterías"],
+      "en": ["cutlery"]
+    }
+  },
+  {
+    "path": "object/household/utensil",
+    "key": "utensil",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Прибори",
+      "es": "Utensilio de cocina",
+      "en": "Utensil"
+    },
+    "keywords": {
+      "bg_current": ["utensils", "utensil"],
+      "es": ["utensilios de cocina", "utensilios", "utensillio", "utensilio de cocina"],
+      "en": ["utensils", "utensil"]
+    }
+  },
+  {
+    "path": "object/household/crockery",
+    "key": "crockery",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Съдове",
+      "es": "Vajilla",
+      "en": "Crockery"
+    },
+    "keywords": {
+      "bg_current": ["crockery"],
+      "es": ["vajilla", "vajillas"],
+      "en": ["crockery"]
+    }
+  },
+  {
+    "path": "object/fashion",
+    "key": "fashion",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Мода",
+      "es": "Moda",
+      "en": "Fashion"
+    },
+    "keywords": {
+      "bg_current": ["fashion"],
+      "es": ["moda"],
+      "en": ["fashion"]
+    }
+  },
+  {
+    "path": "object/fashion/accessories",
+    "key": "accessories",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Аксесоари",
+      "es": "Complemento",
+      "en": "Accessories"
+    },
+    "keywords": {
+      "bg_current": ["accessories", "accessory"],
+      "es": ["complementos de moda", "accesorios de moda", "accesorio de moda", "complemento de moda"],
+      "en": ["accessories", "accessory"]
+    }
+  },
+  {
+    "path": "object/fashion/jewelry",
+    "key": "jewelry",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Бижута",
+      "es": "Joya",
+      "en": "Jewelry"
+    },
+    "keywords": {
+      "bg_current": ["jewelry", "jewels", "jewellery"],
+      "es": ["joyas", "joya"],
+      "en": ["jewelry", "jewels", "jewellery"]
+    }
+  },
+  {
+    "path": "object/fashion/footwear",
+    "key": "footwear",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Обувки",
+      "es": "Calzado",
+      "en": "Footwear"
+    },
+    "keywords": {
+      "bg_current": ["footwear"],
+      "es": ["calzado"],
+      "en": ["footwear"]
+    }
+  },
+  {
+    "path": "object/fashion/clothes",
+    "key": "clothes",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Облекло",
+      "es": "Ropa",
+      "en": "Clothes"
+    },
+    "keywords": {
+      "bg_current": ["clothing", "clothes", "garment", "garments", "attire"],
+      "es": [
+        "ropa",
+        "ropas",
+        "prenda de vestir",
+        "prendas de vestir",
+        "vestimenta",
+        "vestimentas",
+        "indumentaria",
+        "indumentarias"
+      ],
+      "en": ["clothing", "clothes", "garment", "garments", "attire"]
+    }
+  },
+  {
+    "path": "object/fashion/clothes/costume",
+    "key": "costume",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Дрехи",
+      "es": "Disfraz",
+      "en": "Costume"
+    },
+    "keywords": {
+      "bg_current": ["costumes", "costume"],
+      "es": ["disfraces", "disfraz"],
+      "en": ["costumes", "costume"]
+    }
+  },
+  {
+    "path": "object/fashion/clothes/regional costume",
+    "key": "regional costume",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Регионална носия",
+      "es": "Traje regional",
+      "en": "Regional costume"
+    },
+    "keywords": {
+      "bg_current": ["regional costumes", "regional costume", "regional dress", "regional dresses"],
+      "es": ["trajes regionales", "traje regional"],
+      "en": ["regional costumes", "regional costume", "regional dress", "regional dresses"]
+    }
+  },
+  {
+    "path": "object/fashion/cosmetic",
+    "key": "cosmetic",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Козметика",
+      "es": "Cosmético",
+      "en": "Cosmetic"
+    },
+    "keywords": {
+      "bg_current": ["cosmetics", "cosmetic", "make up"],
+      "es": ["cosméticos", "cosmético"],
+      "en": ["cosmetics", "cosmetic", "make up"]
+    }
+  },
+  {
+    "path": "object/sensory stimulation material",
+    "key": "sensory stimulation material",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Материал за сензорна стимулация",
+      "es": "Material de estimulación sensorial",
+      "en": "Sensory stimulation material"
+    },
+    "keywords": {
+      "bg_current": ["sensory stimulation material"],
+      "es": ["materiales de estimulación sensorial", "material de estimulación sensorial"],
+      "en": ["sensory stimulation material"]
+    }
+  },
+  {
+    "path": "object/publication",
+    "key": "publication",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Публикация",
+      "es": "Publicación",
+      "en": "Publication"
+    },
+    "keywords": {
+      "bg_current": ["publications", "publication"],
+      "es": ["publicaciones", "publicación"],
+      "en": ["publications", "publication"]
+    }
+  },
+  {
+    "path": "object/orthopedic product",
+    "key": "orthopedic product",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Ортопедичен продукт",
+      "es": "Producto ortopédico",
+      "en": "Orthopedic product"
+    },
+    "keywords": {
+      "bg_current": ["orthopedic products", "orthopedic product", "orthopaedic product", "orthopaedic products"],
+      "es": [
+        "productos ortopédicos",
+        "producto ortopédico",
+        "ortesis",
+        "prótesis",
+        "producto de apoyo",
+        "productos de apoyo"
+      ],
+      "en": ["orthopedic products", "orthopedic product", "orthopaedic product", "orthopaedic products"]
+    }
+  },
+  {
+    "path": "object/psychomotor equipment",
+    "key": "psychomotor equipment",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Психомоторно оборудване",
+      "es": "Material de psicomotricidad",
+      "en": "Psychomotor equipment"
+    },
+    "keywords": {
+      "bg_current": ["psychomotor equipment", "psychomotor material"],
+      "es": ["materiales de psicomotricidad", "material de psicomotricidad", "equipamiento de psicomotricidad"],
+      "en": ["psychomotor equipment", "psychomotor material"]
+    }
+  },
+  {
+    "path": "object/weapon",
+    "key": "weapon",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Оръжие",
+      "es": "Arma",
+      "en": "Weapon"
+    },
+    "keywords": {
+      "bg_current": ["weapons", "weapon"],
+      "es": ["armas", "arma"],
+      "en": ["weapons", "weapon"]
+    }
+  },
+  {
+    "path": "object/decorative item",
+    "key": "decorative item",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Декоративен артикул",
+      "es": "Objeto de decoración",
+      "en": "Decorative item"
+    },
+    "keywords": {
+      "bg_current": ["decorative items", "decorative item"],
+      "es": [
+        "objetos decorativos",
+        "objetos de decoración",
+        "objeto de decoración",
+        "objeto decorativo",
+        "decoración",
+        "decoraciones",
+        "adorno",
+        "adornos"
+      ],
+      "en": ["decorative items", "decorative item"]
+    }
+  },
+  {
+    "path": "object/container",
+    "key": "container",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Контейнер",
+      "es": "Recipiente",
+      "en": "Container"
+    },
+    "keywords": {
+      "bg_current": ["containers", "receptacle", "vessel"],
+      "es": ["recipientes", "recipiente", "contenedor", "contenedores", "envase", "envases"],
+      "en": ["containers", "receptacle", "vessel"]
+    }
+  },
+  {
+    "path": "object/core vocabulary-object",
+    "key": "core vocabulary-object",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to objects", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre objetos", "vocabulario nuclear"],
+      "en": ["core vocabulary related to objects", "core vocabulary"]
+    }
+  },
+  {
+    "path": "document/medical documentation",
+    "key": "medical documentation",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Медицинска документация",
+      "es": "Documentación médica",
+      "en": "Medical documentation"
+    },
+    "keywords": {
+      "bg_current": ["medical documentation"],
+      "es": ["documentación médica"],
+      "en": ["medical documentation"]
+    }
+  },
+  {
+    "path": "document/supporting document",
+    "key": "supporting document",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Придружаващ документ",
+      "es": "Documento acreditativo",
+      "en": "Supporting document"
+    },
+    "keywords": {
+      "bg_current": ["supporting documents", "supporting document"],
+      "es": ["documentos acreditativos", "documento acreditativo"],
+      "en": ["supporting documents", "supporting document"]
+    }
+  },
+  {
+    "path": "document/official document",
+    "key": "official document",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Официален документ",
+      "es": "Documento oficial",
+      "en": "Official document"
+    },
+    "keywords": {
+      "bg_current": ["official documents", "official document"],
+      "es": ["documentos oficiales", "documento oficial"],
+      "en": ["official documents", "official document"]
+    }
+  },
+  {
+    "path": "document/educational document",
+    "key": "educational document",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Образователен документ",
+      "es": "Documento educativo",
+      "en": "Educational document"
+    },
+    "keywords": {
+      "bg_current": ["educational documents", "educational document"],
+      "es": ["documentos educativos", "documentos escolares", "documento escolar", "documento educativo"],
+      "en": ["educational documents", "educational document"]
+    }
+  },
+  {
+    "path": "document/information document",
+    "key": "information document",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Информационен документ",
+      "es": "Documento informativo",
+      "en": "Information document"
+    },
+    "keywords": {
+      "bg_current": [
+        "communication documents",
+        "communication document",
+        "informative document",
+        "informative documents",
+        "information document",
+        "information documents"
+      ],
+      "es": ["documentos informativos", "documento informativo"],
+      "en": [
+        "communication documents",
+        "communication document",
+        "informative document",
+        "informative documents",
+        "information document",
+        "information documents"
+      ]
+    }
+  },
+  {
+    "path": "document/court document",
+    "key": "court document",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Съдебен документ",
+      "es": "Documento judicial",
+      "en": "Court document"
+    },
+    "keywords": {
+      "bg_current": ["court documents", "judicial document", "judicial documents", "court document"],
+      "es": ["documentos judiciales", "documento judicial", "escrito judicial", "escritos judiciales"],
+      "en": ["court documents", "judicial document", "judicial documents", "court document"]
+    }
+  },
+  {
+    "path": "document/trade document",
+    "key": "trade document",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Търговски документ",
+      "es": "Documento comercial",
+      "en": "Trade document"
+    },
+    "keywords": {
+      "bg_current": ["trade documents", "trade document", "invoice", "invoices", "ticket", "tickets"],
+      "es": ["documentos comerciales", "documento comercial"],
+      "en": ["trade documents", "trade document", "invoice", "invoices", "ticket", "tickets"]
+    }
+  },
+  {
+    "path": "document/core vocabulary-document",
+    "key": "core vocabulary-document",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to documents", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre documentos", "vocabulario nuclear"],
+      "en": ["core vocabulary related to documents", "core vocabulary"]
+    }
+  },
+  {
+    "path": "place/monument",
+    "key": "monument",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Паметник",
+      "es": "Monumento",
+      "en": "Monument"
+    },
+    "keywords": {
+      "bg_current": ["monuments", "monument"],
+      "es": ["monumentos", "monumento"],
+      "en": ["monuments", "monument"]
+    }
+  },
+  {
+    "path": "place/building",
+    "key": "building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сграда",
+      "es": "Edificio",
+      "en": "Building"
+    },
+    "keywords": {
+      "bg_current": ["buildings", "building", "property", "properties"],
+      "es": ["edificios", "edificio", "edificación", "edificaciones", "inmueble", "inmuebles"],
+      "en": ["buildings", "building", "property", "properties"]
+    }
+  },
+  {
+    "path": "place/building/residential building",
+    "key": "residential building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Жилищна сграда",
+      "es": "Edificio residencial",
+      "en": "Residential building"
+    },
+    "keywords": {
+      "bg_current": ["residential buildings", "residential building", "residence", "residences", "home", "homes"],
+      "es": ["edificios residenciales", "edificio residencial", "residencia", "redidencias", "vivienda", "viviendas"],
+      "en": ["residential buildings", "residential building", "residence", "residences", "home", "homes"]
+    }
+  },
+  {
+    "path": "place/building/residential building/room",
+    "key": "room",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Стая",
+      "es": "Habitación",
+      "en": "Room"
+    },
+    "keywords": {
+      "bg_current": ["rooms", "room"],
+      "es": ["habitaciones", "habitación"],
+      "en": ["rooms", "room"]
+    }
+  },
+  {
+    "path": "place/building/commercial building",
+    "key": "commercial building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Търговска сграда",
+      "es": "Edificio comercial",
+      "en": "Commercial building"
+    },
+    "keywords": {
+      "bg_current": [
+        "commercial buildings",
+        "commercial building",
+        "shop",
+        "shops",
+        "commercial space",
+        "commercial spaces",
+        "commercial area",
+        "commercial areas"
+      ],
+      "es": [
+        "edificios comerciales",
+        "espacios comerciales",
+        "tienda",
+        "edificio comercial",
+        "espacio comercial",
+        "tiendas",
+        "superficie comercial",
+        "superficies comerciales",
+        "edificio para el comercio"
+      ],
+      "en": [
+        "commercial buildings",
+        "commercial building",
+        "shop",
+        "shops",
+        "commercial space",
+        "commercial spaces",
+        "commercial area",
+        "commercial areas"
+      ]
+    }
+  },
+  {
+    "path": "place/building/cultural building",
+    "key": "cultural building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Културна сграда",
+      "es": "Edificio cultural",
+      "en": "Cultural building"
+    },
+    "keywords": {
+      "bg_current": ["cultural buildings", "cultural building", "cultural center", "cultural centers"],
+      "es": ["edificios culturales", "edificio cultural", "centro cultural", "centros culturales"],
+      "en": ["cultural buildings", "cultural building", "cultural center", "cultural centers"]
+    }
+  },
+  {
+    "path": "place/building/catering establishment",
+    "key": "catering establishment",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Кетъринг заведение",
+      "es": "Establecimiento de restauración",
+      "en": "Catering establishment"
+    },
+    "keywords": {
+      "bg_current": ["catering establishments", "catering establishment"],
+      "es": ["establecimientos de restauración", "establecimiento de restauración"],
+      "en": ["catering establishments", "catering establishment"]
+    }
+  },
+  {
+    "path": "place/building/religious building",
+    "key": "religious building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Религиозна сграда",
+      "es": "Edificio religioso",
+      "en": "Religious building"
+    },
+    "keywords": {
+      "bg_current": ["religious buildings", "religious building"],
+      "es": ["edificios religiosos", "edificio religioso", "lugar de culto", "lugares de culto"],
+      "en": ["religious buildings", "religious building"]
+    }
+  },
+  {
+    "path": "place/building/building facility",
+    "key": "building facility",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "сградно съоръжение",
+      "es": "Equipamiento del edificio",
+      "en": "Building facility"
+    },
+    "keywords": {
+      "bg_current": ["building facilities", "building facility"],
+      "es": ["equipamiento de edificios"],
+      "en": ["building facilities", "building facility"]
+    }
+  },
+  {
+    "path": "place/building/industrial building",
+    "key": "industrial building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Индустриална сграда",
+      "es": "Edificio industrial",
+      "en": "Industrial building"
+    },
+    "keywords": {
+      "bg_current": ["industrial buildings", "industrial building", "factory", "factories", "workshop", "workshops"],
+      "es": [
+        "edificios industriales",
+        "taller",
+        "talleres",
+        "fábrica",
+        "fábricas",
+        "factoría",
+        "factorías",
+        "espacio industrial",
+        "espacios industriales",
+        "establecimiento industrial",
+        "establecimientos industriales",
+        "edificio industrial"
+      ],
+      "en": ["industrial buildings", "industrial building", "factory", "factories", "workshop", "workshops"]
+    }
+  },
+  {
+    "path": "place/building/educational_building",
+    "key": "educational_building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "образователна сграда",
+      "es": "Edificio educativo",
+      "en": "Educational_building"
+    },
+    "keywords": {
+      "bg_current": ["educational buildings", "educational building"],
+      "es": ["centros educativos", "centro educativo", "edificio educativo", "edificios educativos"],
+      "en": ["educational buildings", "educational building"]
+    }
+  },
+  {
+    "path": "place/building/medical centre",
+    "key": "medical centre",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Медицински център",
+      "es": "Edificio sanitario",
+      "en": "Medical centre"
+    },
+    "keywords": {
+      "bg_current": ["medical centers", "medical centres", "medical center", "medical centre"],
+      "es": ["edificios sanitarios", "edificio sanitario"],
+      "en": ["medical centers", "medical centres", "medical center", "medical centre"]
+    }
+  },
+  {
+    "path": "place/building/building room",
+    "key": "building room",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "строителна стая",
+      "es": "Sala de edificio",
+      "en": "Building room"
+    },
+    "keywords": {
+      "bg_current": ["building room", "building area", "building space"],
+      "es": ["espacios de edificios", "sala de edificio", "salas de edificio", "espacio del edificio"],
+      "en": ["building room", "building area", "building space"]
+    }
+  },
+  {
+    "path": "place/building/public building",
+    "key": "public building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Обществена сграда",
+      "es": "Edificio público",
+      "en": "Public building"
+    },
+    "keywords": {
+      "bg_current": ["public building", "public buildings", "government building", "government buildings"],
+      "es": ["edificios públicos", "edificio público"],
+      "en": ["public building", "public buildings", "government building", "government buildings"]
+    }
+  },
+  {
+    "path": "place/building/service building",
+    "key": "service building",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сграда за обслужване",
+      "es": "Edificio de servicios",
+      "en": "Service building"
+    },
+    "keywords": {
+      "bg_current": ["service building", "service buildings"],
+      "es": ["edificios de servicios", "edificio de servicios"],
+      "en": ["service building", "service buildings"]
+    }
+  },
+  {
+    "path": "place/facility",
+    "key": "facility",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Съоръжение",
+      "es": "Instalación",
+      "en": "Facility"
+    },
+    "keywords": {
+      "bg_current": ["facilities", "facility"],
+      "es": ["instalaciones", "instalación"],
+      "en": ["facilities", "facility"]
+    }
+  },
+  {
+    "path": "place/facility/recreational facility",
+    "key": "recreational facility",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Съоръжение за отдих",
+      "es": "Instalación recreativa",
+      "en": "Recreational facility"
+    },
+    "keywords": {
+      "bg_current": ["recreational facilities", "recreational facility", "recreational space", "recreational spaces"],
+      "es": ["instalaciones recreativas", "instalación recreativa", "espacios recreativos", "espacio recreativo"],
+      "en": ["recreational facilities", "recreational facility", "recreational space", "recreational spaces"]
+    }
+  },
+  {
+    "path": "place/facility/recreational facility/playground",
+    "key": "playground",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Игрище",
+      "es": "Parque infantil",
+      "en": "Playground"
+    },
+    "keywords": {
+      "bg_current": ["playgrounds", "playpark", "play area", "playground", "playparks", "play areas"],
+      "es": ["parques infantiles", "parque de juegos", "parque infantil", "parque"],
+      "en": ["playgrounds", "playpark", "play area", "playground", "playparks", "play areas"]
+    }
+  },
+  {
+    "path": "place/facility/recycling center",
+    "key": "recycling center",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Център за рециклиране",
+      "es": "Punto Limpio",
+      "en": "Recycling center"
+    },
+    "keywords": {
+      "bg_current": ["recycling centers", "recycling center", "recycling centres", "recycling centre"],
+      "es": ["centros de reciclado", "punto limpio", "centro de reciclado", "puntos limpios"],
+      "en": ["recycling centers", "recycling center", "recycling centres", "recycling centre"]
+    }
+  },
+  {
+    "path": "place/urban area",
+    "key": "urban area",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Градска зона",
+      "es": "Espacio urbano",
+      "en": "Urban area"
+    },
+    "keywords": {
+      "bg_current": ["urban areas", "urban area", "urban space", "urban spaces"],
+      "es": [
+        "espacios urbano",
+        "espacio urbanos",
+        "área urbana",
+        "áreas urbanas",
+        "zona urbana",
+        "zonas urbanas",
+        "núcleo urbano",
+        "núcleos urbanos"
+      ],
+      "en": ["urban areas", "urban area", "urban space", "urban spaces"]
+    }
+  },
+  {
+    "path": "place/urban area/street furniture",
+    "key": "street furniture",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Улични мебели",
+      "es": "Mobiliario urbano",
+      "en": "Street furniture"
+    },
+    "keywords": {
+      "bg_current": ["street furniture"],
+      "es": ["mobiliario urbano"],
+      "en": ["street furniture"]
+    }
+  },
+  {
+    "path": "place/infrastructure",
+    "key": "infrastructure",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "инфраструктура",
+      "es": "Infraestructura",
+      "en": "Infrastructure"
+    },
+    "keywords": {
+      "bg_current": ["Infrastructures", "Infrastructure", "public infrastructure", "public infrastructures"],
+      "es": ["infraestructuras públicas", "infraestructura", "infraestructuras", "infraestructura pública"],
+      "en": ["Infrastructures", "Infrastructure", "public infrastructure", "public infrastructures"]
+    }
+  },
+  {
+    "path": "place/workplace",
+    "key": "workplace",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "работно място",
+      "es": "Lugar de trabajo",
+      "en": "Workplace"
+    },
+    "keywords": {
+      "bg_current": ["workplaces", "workplace"],
+      "es": ["lugar de trabajo"],
+      "en": ["workplaces", "workplace"]
+    }
+  },
+  {
+    "path": "place/rural area",
+    "key": "rural area",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Селски район",
+      "es": "Espacio rural",
+      "en": "Rural area"
+    },
+    "keywords": {
+      "bg_current": ["rural area"],
+      "es": ["espacios rurales", "área rural", "áreas rurales", "espacio rural"],
+      "en": ["rural area"]
+    }
+  },
+  {
+    "path": "place/core vocabulary-place",
+    "key": "core vocabulary-place",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to places", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre lugares", "vocabulario nuclear"],
+      "en": ["core vocabulary related to places", "core vocabulary"]
+    }
+  },
+  {
+    "path": "miscellaneous/covid-19",
+    "key": "covid-19",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "COVID-19",
+      "es": "COVID-19",
+      "en": "COVID-19"
+    },
+    "keywords": {
+      "bg_current": [
+        "COVID-19",
+        "SARS-CoV-2",
+        "Coronavirus disease",
+        "Coronavirus",
+        "coronavirus disease 2019",
+        "COVID19"
+      ],
+      "es": ["COVID-19", "SARS-CoV-2", "Coronavirus"],
+      "en": ["COVID-19", "SARS-CoV-2", "Coronavirus disease", "Coronavirus", "coronavirus disease 2019", "COVID19"]
+    }
+  },
+  {
+    "path": "miscellaneous/categorization",
+    "key": "categorization",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Категоризация",
+      "es": "Categorización",
+      "en": "Categorization"
+    },
+    "keywords": {
+      "bg_current": ["categorization", "categorisation"],
+      "es": ["categorización", "categorías"],
+      "en": ["categorization", "categorisation"]
+    }
+  },
+  {
+    "path": "miscellaneous/international organziation",
+    "key": "international organziation",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Международна организация",
+      "es": "Organismo internacional",
+      "en": "International organization"
+    },
+    "keywords": {
+      "bg_current": [
+        "international organizations",
+        "international organization",
+        "international body",
+        "international agency",
+        "international agencies"
+      ],
+      "es": [
+        "organismos internacionales",
+        "organismo internacional",
+        "organización intergubernamental",
+        "organizaciones intergubernamentales",
+        "agencia internacional",
+        "agencias internacionales"
+      ],
+      "en": [
+        "international organizations",
+        "international organization",
+        "international body",
+        "international agency",
+        "international agencies"
+      ]
+    }
+  },
+  {
+    "path": "miscellaneous/seasons/winter",
+    "key": "winter",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Зима",
+      "es": "Invierno",
+      "en": "Winter"
+    },
+    "keywords": {
+      "bg_current": ["winter"],
+      "es": ["invierno"],
+      "en": ["winter"]
+    }
+  },
+  {
+    "path": "miscellaneous/seasons/summer",
+    "key": "summer",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Лято",
+      "es": "Verano",
+      "en": "Summer"
+    },
+    "keywords": {
+      "bg_current": ["summer"],
+      "es": ["verano"],
+      "en": ["summer"]
+    }
+  },
+  {
+    "path": "miscellaneous/seasons/autumn",
+    "key": "autumn",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Есен",
+      "es": "Otoño",
+      "en": "Autumn"
+    },
+    "keywords": {
+      "bg_current": ["autumn", "fall"],
+      "es": ["otoño"],
+      "en": ["autumn", "fall"]
+    }
+  },
+  {
+    "path": "miscellaneous/seasons/spring",
+    "key": "spring",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Пролет",
+      "es": "Primavera",
+      "en": "Spring"
+    },
+    "keywords": {
+      "bg_current": ["spring"],
+      "es": ["primavera"],
+      "en": ["spring"]
+    }
+  },
+  {
+    "path": "miscellaneous/aragon",
+    "key": "aragon",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Арагон",
+      "es": "Aragón",
+      "en": "Aragon"
+    },
+    "keywords": {
+      "bg_current": ["Aragon"],
+      "es": ["Aragón"],
+      "en": ["Aragon"]
+    }
+  },
+  {
+    "path": "miscellaneous/aragon/huesca",
+    "key": "huesca",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Уеска",
+      "es": "Huesca",
+      "en": "Huesca"
+    },
+    "keywords": {
+      "bg_current": ["Huesca"],
+      "es": ["Huesca"],
+      "en": ["Huesca"]
+    }
+  },
+  {
+    "path": "miscellaneous/aragon/teruel",
+    "key": "teruel",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Теруел",
+      "es": "Teruel",
+      "en": "Teruel"
+    },
+    "keywords": {
+      "bg_current": ["Teruel"],
+      "es": ["Teruel"],
+      "en": ["Teruel"]
+    }
+  },
+  {
+    "path": "miscellaneous/aragon/saragossa",
+    "key": "saragossa",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Сарагоса",
+      "es": "Zaragoza",
+      "en": "Saragossa"
+    },
+    "keywords": {
+      "bg_current": ["Saragossa"],
+      "es": ["Zaragoza"],
+      "en": ["Saragossa"]
+    }
+  },
+  {
+    "path": "miscellaneous/orofacial praxis",
+    "key": "orofacial praxis",
+    "pending": ["keywords_untranslated"],
+    "text": {
+      "bg_current": "Орофациален праксис",
+      "es": "Praxia orofacial",
+      "en": "Orofacial praxis"
+    },
+    "keywords": {
+      "bg_current": ["orofacial praxis"],
+      "es": ["praxias orofaciales", "praxia orofacial"],
+      "en": ["orofacial praxis"]
+    }
+  },
+  {
+    "path": "miscellaneous/core vocabulary-miscellaneous",
+    "key": "core vocabulary-miscellaneous",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary"],
+      "es": ["vocabulario nuclear"],
+      "en": ["core vocabulary"]
+    }
+  }
+]

@@ -1,0 +1,714 @@
+[
+  {
+    "path": "communication/augmentative communication/aac implementation",
+    "key": "aac implementation",
+    "pending": ["text_untranslated", "keywords_empty"],
+    "text": {
+      "bg_current": "AAC implementation",
+      "es": "Implementación SAAC",
+      "en": "AAC implementation"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["habilitación SAAC", "enseñanza SAAC", "implementación SAAC"],
+      "en": []
+    }
+  },
+  {
+    "path": "communication/language/lexicon/adjective/demonym",
+    "key": "demonym",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Demonym",
+      "es": "Gentilicio",
+      "en": "Demonym"
+    },
+    "keywords": {
+      "bg_current": ["demonyms", "demonym"],
+      "es": ["gentilicios", "gentilicio"],
+      "en": ["demonyms", "demonym"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/article",
+    "key": "article",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Article",
+      "es": "Artículo",
+      "en": "Article"
+    },
+    "keywords": {
+      "bg_current": ["articles", "article"],
+      "es": ["artículos", "artículo"],
+      "en": ["articles", "article"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/adversative conjunction",
+    "key": "adversative conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Adversative conjunction",
+      "es": "Conjunción adversativa",
+      "en": "Adversative conjunction"
+    },
+    "keywords": {
+      "bg_current": ["adversative conjunctions", "adversative conjunction"],
+      "es": ["conjunciones adversativas", "conjunción adversativa"],
+      "en": ["adversative conjunctions", "adversative conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/causal conjunction",
+    "key": "causal conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Causal conjunction",
+      "es": "Conjunción causal",
+      "en": "Causal conjunction"
+    },
+    "keywords": {
+      "bg_current": ["causal conjunctions", "causal conjunction"],
+      "es": ["conjunciones causales", "conjunción causal"],
+      "en": ["causal conjunctions", "causal conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/comparative conjunction",
+    "key": "comparative conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Comparative conjunction",
+      "es": "Conjunción comparativa",
+      "en": "Comparative conjunction"
+    },
+    "keywords": {
+      "bg_current": ["comparative conjunctions", "comparative conjunction"],
+      "es": ["conjunciones comparativas", "conjunción comparativa"],
+      "en": ["comparative conjunctions", "comparative conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/concessive conjunction",
+    "key": "concessive conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Concessive conjunction",
+      "es": "Conjunción concesiva",
+      "en": "Concessive conjunction"
+    },
+    "keywords": {
+      "bg_current": ["concessive conjunctions", "concessive conjunction"],
+      "es": ["conjunciones concesivas", "conjunción concesiva"],
+      "en": ["concessive conjunctions", "concessive conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/conditional conjunction",
+    "key": "conditional conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Conditional conjunction",
+      "es": "Conjunción condicional",
+      "en": "Conditional conjunction"
+    },
+    "keywords": {
+      "bg_current": ["conditional conjunctions", "conditional conjunction"],
+      "es": ["conjunciones condicionales", "conjunción condicional"],
+      "en": ["conditional conjunctions", "conditional conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/consecutive conjunction",
+    "key": "consecutive conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Consecutive conjunction",
+      "es": "Conjunción consecutiva",
+      "en": "Consecutive conjunction"
+    },
+    "keywords": {
+      "bg_current": ["consecutive conjunctions", "consecutive conjunction"],
+      "es": ["conjunciones consecutivas", "conjunción consecutiva"],
+      "en": ["consecutive conjunctions", "consecutive conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/copulative conjunction",
+    "key": "copulative conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Copulative conjunction",
+      "es": "Conjunción copulativa",
+      "en": "Copulative conjunction"
+    },
+    "keywords": {
+      "bg_current": ["copulative conjunctions", "copulative conjunction"],
+      "es": ["conjunciones copulativas", "conjunción copulativa"],
+      "en": ["copulative conjunctions", "copulative conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/disjunctive conjunction",
+    "key": "disjunctive conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Disjunctive conjunction",
+      "es": "Conjunción disyuntiva",
+      "en": "Disjunctive conjunction"
+    },
+    "keywords": {
+      "bg_current": ["disjunctive conjunctions", "disjunctive conjunction"],
+      "es": ["conjunciones disyuntivas", "conjunción disyuntiva"],
+      "en": ["disjunctive conjunctions", "disjunctive conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/final conjunction",
+    "key": "final conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Final conjunction",
+      "es": "Conjunción final",
+      "en": "Final conjunction"
+    },
+    "keywords": {
+      "bg_current": ["final conjunctions", "final conjunction", "illative conjunction", "illative conjunctions"],
+      "es": ["conjunciones finales", "conjunción final"],
+      "en": ["final conjunctions", "final conjunction", "illative conjunction", "illative conjunctions"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/conjunction/temporal conjunction",
+    "key": "temporal conjunction",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Temporal conjunction",
+      "es": "Conjunción temporal",
+      "en": "Temporal conjunction"
+    },
+    "keywords": {
+      "bg_current": ["temporal conjunctions", "temporal conjunction"],
+      "es": ["conjunciones temporales", "conjunción temporal"],
+      "en": ["temporal conjunctions", "temporal conjunction"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/expression",
+    "key": "expression",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Expression",
+      "es": "Expresión",
+      "en": "Expression"
+    },
+    "keywords": {
+      "bg_current": ["expressions", "expression"],
+      "es": ["expresiones", "expresión"],
+      "en": ["expressions", "expression"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/expression/polite set expression",
+    "key": "polite set expression",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Polite set expression",
+      "es": "Fórmula de cortesía",
+      "en": "Polite set expression"
+    },
+    "keywords": {
+      "bg_current": [
+        "polite set expressions",
+        "courtesy forms",
+        "polite formulas",
+        "greeting",
+        "greetings",
+        "courtesy form",
+        "polite formula",
+        "polite set expression",
+        "courtesy expression",
+        "courtesy expressions",
+        "politeness expression",
+        "politeness expressions"
+      ],
+      "es": ["fórmulas de cortesía", "fórmula de cortesía", "saludo", "saludos"],
+      "en": [
+        "polite set expressions",
+        "courtesy forms",
+        "polite formulas",
+        "greeting",
+        "greetings",
+        "courtesy form",
+        "polite formula",
+        "polite set expression",
+        "courtesy expression",
+        "courtesy expressions",
+        "politeness expression",
+        "politeness expressions"
+      ]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/expression/set phrase",
+    "key": "set phrase",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Set phrase",
+      "es": "Frase hecha",
+      "en": "Set phrase"
+    },
+    "keywords": {
+      "bg_current": ["set phrases", "fixed expression", "fixed expressions", "set phrase", "idiom", "idioms"],
+      "es": ["frases hechas", "frase hecha"],
+      "en": ["set phrases", "fixed expression", "fixed expressions", "set phrase", "idiom", "idioms"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/interjection",
+    "key": "interjection",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Interjection",
+      "es": "Interjección",
+      "en": "Interjection"
+    },
+    "keywords": {
+      "bg_current": ["interjections", "interjection", "exclamation", "exclamations"],
+      "es": ["interjecciones", "interjección", "exclamación", "exclamaciones"],
+      "en": ["interjections", "interjection", "exclamation", "exclamations"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/interjection/onomatopoeia",
+    "key": "onomatopoeia",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Onomatopoeia",
+      "es": "Onomatopeya",
+      "en": "Onomatopoeia"
+    },
+    "keywords": {
+      "bg_current": ["onomatopoeias", "onomatopoeia", "sound", "sounds"],
+      "es": ["onomatopeyas", "onomatopeya", "sonidos", "sonido"],
+      "en": ["onomatopoeias", "onomatopoeia", "sound", "sounds"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun",
+    "key": "pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Pronoun",
+      "es": "Pronombre",
+      "en": "Pronoun"
+    },
+    "keywords": {
+      "bg_current": ["pronouns", "pronoun"],
+      "es": ["pronombres", "pronombre"],
+      "en": ["pronouns", "pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/demonstrative pronoun",
+    "key": "demonstrative pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Demonstrative pronoun",
+      "es": "Pronombre demostrativo",
+      "en": "Demonstrative pronoun"
+    },
+    "keywords": {
+      "bg_current": ["demonstrative pronouns", "demonstrative pronoun"],
+      "es": ["pronombres demostrativos", "pronombre demostrativo"],
+      "en": ["demonstrative pronouns", "demonstrative pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/exclamatory pronoun",
+    "key": "exclamatory pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Exclamatory  pronoun",
+      "es": "Pronombre exclamativo",
+      "en": "Exclamatory  pronoun"
+    },
+    "keywords": {
+      "bg_current": ["exclamatory  pronouns", "exclamatory  pronoun"],
+      "es": ["pronombres exclamativos", "pronombre exclamativo"],
+      "en": ["exclamatory  pronouns", "exclamatory  pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/indefinite pronoun",
+    "key": "indefinite pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Indefinite pronoun",
+      "es": "Pronombre indefinido",
+      "en": "Indefinite pronoun"
+    },
+    "keywords": {
+      "bg_current": ["indefinite pronouns", "indefinite pronoun"],
+      "es": ["pronombres indefinidos", "pronombre indefinido"],
+      "en": ["indefinite pronouns", "indefinite pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/interrogative pronoun",
+    "key": "interrogative pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Interrogative pronoun",
+      "es": "Pronombre interrogativo",
+      "en": "Interrogative pronoun"
+    },
+    "keywords": {
+      "bg_current": ["interrogative pronouns", "interrogative pronoun"],
+      "es": ["pronombres interrogativos", "pronombre interrogativo"],
+      "en": ["interrogative pronouns", "interrogative pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/personal pronoun",
+    "key": "personal pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Personal pronoun",
+      "es": "Pronombre personal",
+      "en": "Personal pronoun"
+    },
+    "keywords": {
+      "bg_current": ["personal pronouns", "personal pronoun"],
+      "es": ["pronombres personales", "pronombre personal"],
+      "en": ["personal pronouns", "personal pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/pronoun/possessive pronoun",
+    "key": "possessive pronoun",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Possessive pronoun",
+      "es": "Pronombre posesivo",
+      "en": "Possessive pronoun"
+    },
+    "keywords": {
+      "bg_current": ["possessive pronouns", "possessive pronoun"],
+      "es": ["pronombres posesivos", "pronombre posesivo"],
+      "en": ["possessive pronouns", "possessive pronoun"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/verb",
+    "key": "verb",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Verb",
+      "es": "Verbo",
+      "en": "Verb"
+    },
+    "keywords": {
+      "bg_current": ["verbs", "actions", "verb", "action"],
+      "es": ["verbos", "acciones", "verbo", "acción"],
+      "en": ["verbs", "actions", "verb", "action"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/verb/usual verbs",
+    "key": "usual verbs",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Usual verbs",
+      "es": "Verbos usuales",
+      "en": "Usual verbs"
+    },
+    "keywords": {
+      "bg_current": ["usual verbs", "common verbs"],
+      "es": ["verbos frecuentes", "verbos usuales"],
+      "en": ["usual verbs", "common verbs"]
+    }
+  },
+  {
+    "path": "communication/language/lexicon/preposition",
+    "key": "preposition",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Preposition",
+      "es": "Preposición",
+      "en": "Preposition"
+    },
+    "keywords": {
+      "bg_current": ["prepositions", "preposition"],
+      "es": ["preposiciones", "preposición"],
+      "en": ["prepositions", "preposition"]
+    }
+  },
+  {
+    "path": "communication/multimedia buttons",
+    "key": "multimedia buttons",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Multimedia buttons",
+      "es": "Botones multimedia",
+      "en": "Multimedia buttons"
+    },
+    "keywords": {
+      "bg_current": ["icons", "icon", "multimedia buttons"],
+      "es": ["botones multimedia", "botón multimedia", "icono", "iconos", "botones de navegación"],
+      "en": ["icons", "icon", "multimedia buttons"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/gymnastics",
+    "key": "gymnastics",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Gymnastics",
+      "es": "Gimnasia",
+      "en": "Gymnastics"
+    },
+    "keywords": {
+      "bg_current": ["gymnastics"],
+      "es": ["gimnasia"],
+      "en": ["gymnastics"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/gymnastics/rhythmic gymnastics",
+    "key": "rhythmic gymnastics",
+    "pending": ["text_untranslated", "keywords_empty"],
+    "text": {
+      "bg_current": "Rhythmic gymnastics",
+      "es": "Gimnasia rítmica",
+      "en": "Rhythmic gymnastics"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": ["gimnasia rítmica"],
+      "en": ["rhythmic gymnastics"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/gymnastics/acrobatic gymnastics",
+    "key": "acrobatic gymnastics",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Acrobatic gymnastics",
+      "es": "Gimnasia acrobática",
+      "en": "Acrobatic gymnastics"
+    },
+    "keywords": {
+      "bg_current": ["acrobatic gymnastics"],
+      "es": ["gimnasia acrobática", "acrosport"],
+      "en": ["acrobatic gymnastics", "acrosport"]
+    }
+  },
+  {
+    "path": "leisure/sport/sports group/baseball",
+    "key": "baseball",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Baseball",
+      "es": "Béisbol",
+      "en": "Baseball"
+    },
+    "keywords": {
+      "bg_current": ["baseball"],
+      "es": ["béisbol"],
+      "en": ["baseball"]
+    }
+  },
+  {
+    "path": "knowledge/science/natural science/geography",
+    "key": "geography",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Geography",
+      "es": "Geografía",
+      "en": "Geography"
+    },
+    "keywords": {
+      "bg_current": ["geography"],
+      "es": ["geografía"],
+      "en": ["geography"]
+    }
+  },
+  {
+    "path": "knowledge/core vocabulary-knowledge",
+    "key": "core vocabulary-knowledge",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to knowledge", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre conocimiento", "vocabulario nuclear"],
+      "en": ["core vocabulary related to knowledge", "core vocabulary"]
+    }
+  },
+  {
+    "path": "religion/core vocabulary-religion",
+    "key": "core vocabulary-religion",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to religion", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre religión", "vocabulario nuclear"],
+      "en": ["core vocabulary related to religion", "core vocabulary"]
+    }
+  },
+  {
+    "path": "living being/person/indigenouos people",
+    "key": "indigenouos people",
+    "pending": ["text_untranslated", "keywords_empty"],
+    "text": {
+      "bg_current": "Indigenouos people",
+      "es": "Pueblos indígenas",
+      "en": "Indigenous people"
+    },
+    "keywords": {
+      "bg_current": [],
+      "es": [
+        "pueblos indígenas",
+        "pueblo indígena",
+        "pueblo originario",
+        "pueblos originarios",
+        "pueblos aborígenes",
+        "pueblos nativos",
+        "grupo étnico",
+        "grupos étnicos",
+        "pueblo nativo",
+        "pueblo aborigen"
+      ],
+      "en": []
+    }
+  },
+  {
+    "path": "living being/plant/plant classification/fungus",
+    "key": "fungus",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Fungus",
+      "es": "Hongo",
+      "en": "Fungus"
+    },
+    "keywords": {
+      "bg_current": ["fungus"],
+      "es": ["hongos", "hongo"],
+      "en": ["fungus"]
+    }
+  },
+  {
+    "path": "living being/core vocabulary-living being",
+    "key": "core vocabulary-living being",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to living  being", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre seres vivos", "vocabulario nuclear"],
+      "en": ["core vocabulary related to living  being", "core vocabulary"]
+    }
+  },
+  {
+    "path": "time/core vocabulary-time",
+    "key": "core vocabulary-time",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to time", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre tiempo", "vocabulario nuclear"],
+      "en": ["core vocabulary related to time", "core vocabulary"]
+    }
+  },
+  {
+    "path": "object/object property/material",
+    "key": "material",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Material",
+      "es": "Materia",
+      "en": "Material"
+    },
+    "keywords": {
+      "bg_current": ["materials", "material"],
+      "es": ["materias", "materia"],
+      "en": ["materials", "material"]
+    }
+  },
+  {
+    "path": "object/core vocabulary-object",
+    "key": "core vocabulary-object",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to objects", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre objetos", "vocabulario nuclear"],
+      "en": ["core vocabulary related to objects", "core vocabulary"]
+    }
+  },
+  {
+    "path": "document/core vocabulary-document",
+    "key": "core vocabulary-document",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to documents", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre documentos", "vocabulario nuclear"],
+      "en": ["core vocabulary related to documents", "core vocabulary"]
+    }
+  },
+  {
+    "path": "place/core vocabulary-place",
+    "key": "core vocabulary-place",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary related to places", "core vocabulary"],
+      "es": ["vocabulario nuclear sobre lugares", "vocabulario nuclear"],
+      "en": ["core vocabulary related to places", "core vocabulary"]
+    }
+  },
+  {
+    "path": "miscellaneous/core vocabulary-miscellaneous",
+    "key": "core vocabulary-miscellaneous",
+    "pending": ["text_untranslated", "keywords_untranslated"],
+    "text": {
+      "bg_current": "Core vocabulary",
+      "es": "Vocabulario nuclear",
+      "en": "Core vocabulary"
+    },
+    "keywords": {
+      "bg_current": ["core vocabulary"],
+      "es": ["vocabulario nuclear"],
+      "en": ["core vocabulary"]
+    }
+  }
+]
