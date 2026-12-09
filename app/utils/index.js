@@ -121,6 +121,7 @@ export const languages = [
   { code: 'hu', text: 'Magyar' },
   { code: 'it', text: 'Italiano' },
   { code: 'is', text: 'Íslenskur' },
+  { code: 'kk', text: 'Қазақша' },
   { code: 'ko', text: '한국어' },
   { code: 'lt', text: 'Lietuvių' },
   { code: 'lv', text: 'Latviski' },

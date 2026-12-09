@@ -36,6 +36,7 @@ const heTranslationMessages = require('./translations/he.json')
 const hiTranslationMessages = require('./translations/hi.json')
 const hrTranslationMessages = require('./translations/hr.json')
 const huTranslationMessages = require('./translations/hu.json')
+const kkTranslationMessages = require('./translations/kk.json')
 const koTranslationMessages = require('./translations/ko.json')
 const ltTranslationMessages = require('./translations/lt.json')
 const lvTranslationMessages = require('./translations/lv.json')
@@ -82,6 +83,7 @@ const appLocales = [
   'hu',
   'it',
   'is',
+  'kk',
   'ko',
   'lt',
   'lv',
@@ -136,6 +138,7 @@ const translationMessages = {
   hu: formatTranslationMessages('hu', huTranslationMessages),
   it: formatTranslationMessages('it', itTranslationMessages),
   is: formatTranslationMessages('is', isTranslationMessages),
+  kk: formatTranslationMessages('kk', kkTranslationMessages),
   ko: formatTranslationMessages('ko', koTranslationMessages),
   lt: formatTranslationMessages('lt', ltTranslationMessages),
   lv: formatTranslationMessages('lv', lvTranslationMessages),

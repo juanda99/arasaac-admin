@@ -168,6 +168,10 @@ export default defineMessages({
     id: `${scope}.tr`,
     defaultMessage: 'Turkish',
   },
+  kk: {
+    id: `${scope}.kk`,
+    defaultMessage: 'Kazakh',
+  },
   translateOnline: {
     id: `${scope}.translateOnline`,
     defaultMessage: 'Traslate online',
