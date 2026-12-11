@@ -2,6 +2,7 @@ import React, { PureComponent, Fragment } from 'react'
 import PropTypes from 'prop-types'
 import { connect } from 'react-redux'
 import { Link } from 'react-router-dom'
+import { push } from 'connected-react-router'
 import { FormattedMessage, injectIntl } from 'react-intl'
 
 import Paper from '@material-ui/core/Paper'
@@ -42,6 +43,7 @@ import StarBorderIcon from '@material-ui/icons/StarBorder'
 
 import View from 'components/View'
 import api from 'services'
+import { logout } from 'containers/App/actions'
 import { makeSelectHasUser } from 'containers/App/selectors'
 import messages from './messages'
 
@@ -153,6 +155,14 @@ export class SharedActivitiesView extends PureComponent {
     clearTimeout(this.searchTimer)
   }
 
+  handleUnauthorized = err => {
+    if (err && err.message === 'UNAUTHORIZED') {
+      this.props.onUnauthorized()
+      return true
+    }
+    return false
+  }
+
   fetchShares = async () => {
     const { token } = this.props
     const { tab, query, generator, sort, page, rowsPerPage } = this.state
@@ -178,6 +188,7 @@ export class SharedActivitiesView extends PureComponent {
       })
     } catch (err) {
       if (requestId !== this.requestId) return
+      if (this.handleUnauthorized(err)) return
       this.setState({ loading: false, error: true, items: [], total: 0 })
     }
   }
@@ -215,6 +226,7 @@ export class SharedActivitiesView extends PureComponent {
       this.notify(okMessage)
       this.setState({ busyId: null }, this.fetchShares)
     } catch (err) {
+      if (this.handleUnauthorized(err)) return
       this.notify('actionError')
       this.setState({ busyId: null })
     }
@@ -243,6 +255,7 @@ export class SharedActivitiesView extends PureComponent {
       this.notify('deletedOk')
       this.setState({ busyId: null }, this.fetchShares)
     } catch (err) {
+      if (this.handleUnauthorized(err)) return
       this.notify('actionError')
       this.setState({ busyId: null })
     }
@@ -645,10 +658,21 @@ export class SharedActivitiesView extends PureComponent {
 SharedActivitiesView.propTypes = {
   token: PropTypes.string.isRequired,
   intl: PropTypes.object.isRequired,
+  onUnauthorized: PropTypes.func.isRequired,
 }
 
 const mapStateToProps = state => ({
   token: makeSelectHasUser()(state),
 })
 
-export default connect(mapStateToProps)(injectIntl(SharedActivitiesView))
+export const mapDispatchToProps = dispatch => ({
+  onUnauthorized: () => {
+    dispatch(logout())
+    dispatch(push(encodeURI('/signin?redirect=/shared-activities')))
+  },
+})
+
+export default connect(
+  mapStateToProps,
+  mapDispatchToProps,
+)(injectIntl(SharedActivitiesView))

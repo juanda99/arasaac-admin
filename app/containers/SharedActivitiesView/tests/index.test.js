@@ -1,7 +1,9 @@
 import React from 'react'
 import { shallow } from 'enzyme'
+import { push } from 'connected-react-router'
 import api from 'services'
-import { SharedActivitiesView, TABS, generatorLabel, formatDate, SEARCH_DELAY_MS } from '../index'
+import { logout } from 'containers/App/actions'
+import { SharedActivitiesView, mapDispatchToProps, TABS, generatorLabel, formatDate, SEARCH_DELAY_MS } from '../index'
 
 jest.mock('services', () => ({
   SHARES_ADMIN_REQUEST: jest.fn(),
@@ -17,6 +19,7 @@ const interpolate = (msg, values) =>
 
 const mockProps = {
   token: 'test_token',
+  onUnauthorized: jest.fn(),
   intl: {
     formatMessage: interpolate,
     formatDate: d => d.toISOString().slice(0, 10),
@@ -209,10 +212,42 @@ describe('<SharedActivitiesView />', () => {
   })
 
   it('shows an error with a retry button when loading fails', async () => {
-    api.SHARES_ADMIN_REQUEST.mockRejectedValue(new Error('UNAUTHORIZED'))
+    api.SHARES_ADMIN_REQUEST.mockRejectedValue(new Error('Server error'))
     const wrapper = await mount()
     expect(wrapper.state('error')).toBe(true)
     expect(wrapper.find('[data-test="load-error"]').length).toBe(1)
+    expect(mockProps.onUnauthorized).not.toHaveBeenCalled()
+  })
+
+  it('redirects to signin when the session is expired while loading', async () => {
+    api.SHARES_ADMIN_REQUEST.mockRejectedValue(new Error('UNAUTHORIZED'))
+    const wrapper = await mount()
+    expect(mockProps.onUnauthorized).toHaveBeenCalled()
+    expect(wrapper.state('error')).toBe(false)
+  })
+
+  it('redirects to signin when the session is expired during moderation', async () => {
+    api.SHARE_UPDATE_REQUEST.mockRejectedValue(new Error('UNAUTHORIZED'))
+    const wrapper = await mount()
+    await wrapper.instance().handleHide(reported)
+    expect(mockProps.onUnauthorized).toHaveBeenCalledTimes(1)
+    expect(wrapper.state('snackbar')).toBe('')
+  })
+
+  it('redirects to signin when the session is expired during deletion', async () => {
+    api.SHARE_DELETE_REQUEST.mockRejectedValue(new Error('UNAUTHORIZED'))
+    const wrapper = await mount()
+    wrapper.instance().handleAskDelete(reported)
+    await wrapper.instance().handleConfirmDelete()
+    expect(mockProps.onUnauthorized).toHaveBeenCalledTimes(1)
+    expect(wrapper.state('snackbar')).toBe('')
+  })
+
+  it('logs out and redirects back to shared activities on unauthorized', () => {
+    const dispatch = jest.fn()
+    mapDispatchToProps(dispatch).onUnauthorized()
+    expect(dispatch).toHaveBeenNthCalledWith(1, logout())
+    expect(dispatch).toHaveBeenNthCalledWith(2, push('/signin?redirect=/shared-activities'))
   })
 
   it('has a friendly empty state for the reported tab', async () => {
