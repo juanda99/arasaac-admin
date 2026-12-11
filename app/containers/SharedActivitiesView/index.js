@@ -22,6 +22,8 @@ import DialogContent from '@material-ui/core/DialogContent'
 import DialogActions from '@material-ui/core/DialogActions'
 import TextField from '@material-ui/core/TextField'
 import MenuItem from '@material-ui/core/MenuItem'
+import Checkbox from '@material-ui/core/Checkbox'
+import FormControlLabel from '@material-ui/core/FormControlLabel'
 import Chip from '@material-ui/core/Chip'
 import Badge from '@material-ui/core/Badge'
 import CircularProgress from '@material-ui/core/CircularProgress'
@@ -40,9 +42,11 @@ import DeleteIcon from '@material-ui/icons/Delete'
 import FlagIcon from '@material-ui/icons/Flag'
 import StarIcon from '@material-ui/icons/Star'
 import StarBorderIcon from '@material-ui/icons/StarBorder'
+import TranslateIcon from '@material-ui/icons/Translate'
 
 import View from 'components/View'
 import api from 'services'
+import { languages as allLanguages } from 'utils/index'
 import { logout } from 'containers/App/actions'
 import { makeSelectHasUser } from 'containers/App/selectors'
 import messages from './messages'
@@ -71,6 +75,13 @@ export const generatorLabel = (generator, formatMessage) => {
   const found = GENERATORS.find(g => g.value === generator)
   return found ? formatMessage(messages[found.messageKey]) : generator || ''
 }
+
+export const itemLanguages = item => {
+  if (Array.isArray(item.languages)) return item.languages
+  return item.lang ? [item.lang] : []
+}
+
+const LANGUAGE_TEXT_BY_CODE = allLanguages.reduce((acc, l) => ({ ...acc, [l.code]: l.text }), {})
 
 export const formatDate = (value, intl) => {
   if (!value) return '-'
@@ -131,6 +142,7 @@ export class SharedActivitiesView extends PureComponent {
       q: '',
       query: '',
       generator: '',
+      lang: '',
       sort: 'recent',
       page: 0,
       rowsPerPage: 25,
@@ -142,6 +154,7 @@ export class SharedActivitiesView extends PureComponent {
       expanded: {},
       busyId: null,
       toDelete: null,
+      editingLanguages: null,
       snackbar: '',
     }
     this.requestId = 0
@@ -165,7 +178,7 @@ export class SharedActivitiesView extends PureComponent {
 
   fetchShares = async () => {
     const { token } = this.props
-    const { tab, query, generator, sort, page, rowsPerPage } = this.state
+    const { tab, query, generator, lang, sort, page, rowsPerPage } = this.state
     this.requestId += 1
     const { requestId } = this
     this.setState({ loading: true, error: false })
@@ -175,6 +188,7 @@ export class SharedActivitiesView extends PureComponent {
         status: TABS[tab],
         q: query,
         generator,
+        lang,
         sort,
         page: page + 1,
         limit: rowsPerPage,
@@ -206,6 +220,8 @@ export class SharedActivitiesView extends PureComponent {
   }
 
   handleGeneratorChange = event => this.updateAndFetch({ generator: event.target.value })
+
+  handleLanguageChange = event => this.updateAndFetch({ lang: event.target.value })
 
   handleSortChange = event => this.updateAndFetch({ sort: event.target.value })
 
@@ -244,6 +260,55 @@ export class SharedActivitiesView extends PureComponent {
   handleAskDelete = item => this.setState({ toDelete: item })
 
   handleCancelDelete = () => this.setState({ toDelete: null })
+
+  handleOpenEditLanguages = item => {
+    const current = itemLanguages(item)
+    this.setState({
+      editingLanguages: {
+        item,
+        languages: current,
+        lastNonEmpty: current.length ? current : [item.lang || 'es'],
+      },
+    })
+  }
+
+  handleCloseEditLanguages = () => this.setState({ editingLanguages: null })
+
+  handleEditLanguagesSelect = event => {
+    const next = event.target.value
+    this.setState(({ editingLanguages }) => {
+      if (!editingLanguages) return null
+      return {
+        editingLanguages: {
+          ...editingLanguages,
+          languages: next,
+          lastNonEmpty: next.length ? next : editingLanguages.lastNonEmpty,
+        },
+      }
+    })
+  }
+
+  handleEditNoTextToggle = event => {
+    const { checked } = event.target
+    this.setState(({ editingLanguages }) => {
+      if (!editingLanguages) return null
+      const next = checked ? [] : editingLanguages.lastNonEmpty
+      return {
+        editingLanguages: {
+          ...editingLanguages,
+          languages: next,
+        },
+      }
+    })
+  }
+
+  handleSaveLanguages = async () => {
+    const { editingLanguages } = this.state
+    if (!editingLanguages) return
+    const { item, languages } = editingLanguages
+    this.setState({ editingLanguages: null })
+    await this.moderate(item, { languages }, 'languagesOk')
+  }
 
   handleConfirmDelete = async () => {
     const { token } = this.props
@@ -351,6 +416,8 @@ export class SharedActivitiesView extends PureComponent {
     const title = item.title || formatMessage(messages.untitled)
     const openUrl = `${item.url}?edit`
     const author = item.author || {}
+    const langs = itemLanguages(item)
+    const langText = langs.length ? langs.join(', ') : formatMessage(messages.noTextBadge)
     return (
       <Fragment key={item.id}>
         <TableRow hover data-test="share-row">
@@ -364,8 +431,8 @@ export class SharedActivitiesView extends PureComponent {
               {title}
             </a>
             {item.description && <div style={styles.description}>{item.description}</div>}
-            <div style={styles.small}>
-              {generatorLabel(item.generator, formatMessage)} · {item.lang} · {item.id}
+            <div style={styles.small} data-test="share-meta">
+              {generatorLabel(item.generator, formatMessage)} · {langText} · {item.id}
             </div>
           </TableCell>
           <TableCell>
@@ -445,6 +512,18 @@ export class SharedActivitiesView extends PureComponent {
                     data-test="feature"
                   >
                     {item.featured ? <StarIcon fontSize="small" /> : <StarBorderIcon fontSize="small" />}
+                  </IconButton>
+                </span>
+              </Tooltip>
+              <Tooltip title={formatMessage(messages.editLanguages)}>
+                <span>
+                  <IconButton
+                    size="small"
+                    onClick={() => this.handleOpenEditLanguages(item)}
+                    disabled={busy}
+                    data-test="edit-languages"
+                  >
+                    <TranslateIcon fontSize="small" />
                   </IconButton>
                 </span>
               </Tooltip>
@@ -539,7 +618,7 @@ export class SharedActivitiesView extends PureComponent {
   render() {
     const { intl } = this.props
     const { formatMessage } = intl
-    const { tab, q, generator, sort, counts, toDelete, snackbar } = this.state
+    const { tab, q, generator, lang, sort, counts, toDelete, editingLanguages, snackbar } = this.state
     const tabLabel = (key, count, color) => (
       <Badge color={color} badgeContent={count} invisible={!count} max={9999} style={{ paddingRight: '14px' }}>
         <FormattedMessage {...messages[key]} />
@@ -596,6 +675,25 @@ export class SharedActivitiesView extends PureComponent {
           </TextField>
           <TextField
             select
+            value={lang}
+            onChange={this.handleLanguageChange}
+            variant="outlined"
+            size="small"
+            style={{ minWidth: '190px' }}
+            SelectProps={{ displayEmpty: true, inputProps: { 'data-test': 'lang-filter' } }}
+          >
+            <MenuItem value="">
+              <em>{formatMessage(messages.allLanguages)}</em>
+            </MenuItem>
+            <MenuItem value="none">{formatMessage(messages.noText)}</MenuItem>
+            {allLanguages.map(l => (
+              <MenuItem key={l.code} value={l.code}>
+                {l.text} ({l.code})
+              </MenuItem>
+            ))}
+          </TextField>
+          <TextField
+            select
             label={formatMessage(messages.sortBy)}
             value={sort}
             onChange={this.handleSortChange}
@@ -621,6 +719,57 @@ export class SharedActivitiesView extends PureComponent {
           </Tabs>
           {this.renderTable()}
         </Paper>
+
+        <Dialog open={Boolean(editingLanguages)} onClose={this.handleCloseEditLanguages} fullWidth maxWidth="xs">
+          <DialogTitle>{formatMessage(messages.editLanguagesTitle)}</DialogTitle>
+          <DialogContent>
+            {editingLanguages && (
+              <Fragment>
+                <TextField
+                  select
+                  fullWidth
+                  variant="outlined"
+                  size="small"
+                  label={formatMessage(messages.languagesLabel)}
+                  value={editingLanguages.languages}
+                  disabled={editingLanguages.languages.length === 0}
+                  onChange={this.handleEditLanguagesSelect}
+                  margin="dense"
+                  SelectProps={{
+                    multiple: true,
+                    inputProps: { 'data-test': 'edit-languages-select' },
+                    renderValue: selected =>
+                      selected.map(code => LANGUAGE_TEXT_BY_CODE[code] || code.toUpperCase()).join(', '),
+                  }}
+                >
+                  {allLanguages.map(l => (
+                    <MenuItem key={l.code} value={l.code}>
+                      <Checkbox checked={editingLanguages.languages.indexOf(l.code) > -1} size="small" />
+                      {l.text} ({l.code})
+                    </MenuItem>
+                  ))}
+                </TextField>
+                <FormControlLabel
+                  control={
+                    <Checkbox
+                      size="small"
+                      checked={editingLanguages.languages.length === 0}
+                      onChange={this.handleEditNoTextToggle}
+                      inputProps={{ 'data-test': 'edit-languages-notext' }}
+                    />
+                  }
+                  label={formatMessage(messages.noText)}
+                />
+              </Fragment>
+            )}
+          </DialogContent>
+          <DialogActions>
+            <Button onClick={this.handleCloseEditLanguages}>{formatMessage(messages.cancel)}</Button>
+            <Button variant="contained" color="primary" onClick={this.handleSaveLanguages} data-test="save-languages">
+              {formatMessage(messages.save)}
+            </Button>
+          </DialogActions>
+        </Dialog>
 
         <Dialog open={Boolean(toDelete)} onClose={this.handleCancelDelete}>
           <DialogTitle>{formatMessage(messages.confirmDeleteTitle)}</DialogTitle>

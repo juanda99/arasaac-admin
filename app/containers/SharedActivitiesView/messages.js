@@ -284,4 +284,36 @@ export default defineMessages({
     id: 'arasaacadmin.containers.SharedActivitiesView.emptyFeatured',
     defaultMessage: 'No featured activities yet. Mark good examples with the star.',
   },
+  allLanguages: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.allLanguages',
+    defaultMessage: 'All languages',
+  },
+  noText: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.noText',
+    defaultMessage: 'No text (pictograms only)',
+  },
+  noTextBadge: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.noTextBadge',
+    defaultMessage: 'No text',
+  },
+  editLanguages: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.editLanguages',
+    defaultMessage: 'Edit languages',
+  },
+  editLanguagesTitle: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.editLanguagesTitle',
+    defaultMessage: 'Activity languages',
+  },
+  languagesLabel: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.languagesLabel',
+    defaultMessage: 'Languages',
+  },
+  save: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.save',
+    defaultMessage: 'Save',
+  },
+  languagesOk: {
+    id: 'arasaacadmin.containers.SharedActivitiesView.languagesOk',
+    defaultMessage: 'Languages updated',
+  },
 })

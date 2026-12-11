@@ -116,11 +116,12 @@ const api = {
     )
   },
   // ARActivities shared links (moderation)
-  SHARES_ADMIN_REQUEST: ({ token, status, q, generator, sort, page, limit } = {}) => {
+  SHARES_ADMIN_REQUEST: ({ token, status, q, generator, lang, sort, page, limit } = {}) => {
     const query = qs.stringify({
       status: status || undefined,
       q: q || undefined,
       generator: generator || undefined,
+      lang: lang || undefined,
       sort: sort || undefined,
       page: page || undefined,
       limit: limit || undefined,

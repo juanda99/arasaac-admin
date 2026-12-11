@@ -3,7 +3,15 @@ import { shallow } from 'enzyme'
 import { push } from 'connected-react-router'
 import api from 'services'
 import { logout } from 'containers/App/actions'
-import { SharedActivitiesView, mapDispatchToProps, TABS, generatorLabel, formatDate, SEARCH_DELAY_MS } from '../index'
+import {
+  SharedActivitiesView,
+  mapDispatchToProps,
+  TABS,
+  generatorLabel,
+  itemLanguages,
+  formatDate,
+  SEARCH_DELAY_MS,
+} from '../index'
 
 jest.mock('services', () => ({
   SHARES_ADMIN_REQUEST: jest.fn(),
@@ -85,6 +93,7 @@ describe('<SharedActivitiesView />', () => {
       status: 'reported',
       q: '',
       generator: '',
+      lang: '',
       sort: 'recent',
       page: 1,
       limit: 25,
@@ -104,8 +113,12 @@ describe('<SharedActivitiesView />', () => {
     expect(lastRequest()).toMatchObject({ status: 'hidden', page: 1 })
     wrapper.instance().handleGeneratorChange({ target: { value: 'bingo' } })
     expect(lastRequest()).toMatchObject({ status: 'hidden', generator: 'bingo' })
+    wrapper.instance().handleLanguageChange({ target: { value: 'en' } })
+    expect(lastRequest()).toMatchObject({ status: 'hidden', generator: 'bingo', lang: 'en', page: 1 })
+    wrapper.instance().handleLanguageChange({ target: { value: 'none' } })
+    expect(lastRequest()).toMatchObject({ lang: 'none', page: 1 })
     wrapper.instance().handleSortChange({ target: { value: 'reports' } })
-    expect(lastRequest()).toMatchObject({ sort: 'reports', generator: 'bingo' })
+    expect(lastRequest()).toMatchObject({ sort: 'reports', generator: 'bingo', lang: 'none' })
     wrapper.instance().handleChangeRowsPerPage({ target: { value: '50' } })
     expect(lastRequest()).toMatchObject({ limit: 50, page: 1 })
   })
@@ -311,6 +324,39 @@ describe('<SharedActivitiesView />', () => {
     wrapper.update()
     expect(wrapper.find('[data-test="empty"]').html()).toContain('No featured activities yet')
   })
+
+  it('displays multiple languages or "No text" and lets admins edit an activity languages', async () => {
+    const bilingual = { ...reported, languages: ['es', 'en'] }
+    const noText = { ...hiddenItem, id: 'Nt1xK9pQ', languages: [] }
+    api.SHARES_ADMIN_REQUEST.mockResolvedValue(page([bilingual, noText]))
+    const wrapper = await mount()
+    const metas = wrapper.find('[data-test="share-meta"]')
+    expect(metas.at(0).text()).toContain('es, en')
+    expect(metas.at(1).text()).toContain('No text')
+
+    // Open language editor for the bilingual item, change languages and save
+    wrapper.instance().handleOpenEditLanguages(bilingual)
+    expect(wrapper.state('editingLanguages').languages).toEqual(['es', 'en'])
+    wrapper.instance().handleEditLanguagesSelect({ target: { value: ['fr', 'es'] } })
+    await wrapper.instance().handleSaveLanguages()
+    expect(api.SHARE_UPDATE_REQUEST).toHaveBeenCalledWith({
+      id: bilingual.id,
+      data: { languages: ['fr', 'es'] },
+      token: 'test_token',
+    })
+    expect(wrapper.state('snackbar')).toBe('Languages updated')
+
+    // Toggle "No text" and save empty languages []
+    wrapper.instance().handleOpenEditLanguages(bilingual)
+    wrapper.instance().handleEditNoTextToggle({ target: { checked: true } })
+    expect(wrapper.state('editingLanguages').languages).toEqual([])
+    await wrapper.instance().handleSaveLanguages()
+    expect(api.SHARE_UPDATE_REQUEST).toHaveBeenLastCalledWith({
+      id: bilingual.id,
+      data: { languages: [] },
+      token: 'test_token',
+    })
+  })
 })
 
 describe('helpers', () => {
@@ -319,6 +365,13 @@ describe('helpers', () => {
     expect(generatorLabel('generic', formatMessage)).toBe('Board')
     expect(generatorLabel('bingo', formatMessage)).toBe('Bingo')
     expect(generatorLabel('other', formatMessage)).toBe('other')
+  })
+
+  it('resolves item languages with fallback to legacy lang', () => {
+    expect(itemLanguages({ lang: 'es', languages: ['es', 'en'] })).toEqual(['es', 'en'])
+    expect(itemLanguages({ lang: 'es', languages: [] })).toEqual([])
+    expect(itemLanguages({ lang: 'fr' })).toEqual(['fr'])
+    expect(itemLanguages({})).toEqual([])
   })
 
   it('formats dates and tolerates missing ones', () => {
