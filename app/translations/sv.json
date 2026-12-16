@@ -265,6 +265,7 @@
   "arasaacadmin.containers.SharedActivitiesView.unknownAuthor": "Okänd upphovsperson",
   "arasaacadmin.containers.SharedActivitiesView.untitled": "Namnlös",
   "arasaacadmin.containers.SharedActivitiesView.usage": "Använd",
+  "arasaacadmin.containers.SharedActivitiesView.save": "Spara",
   "arasaacadmin.containers.SharedActivitiesView.visits": "{count} besök",
   "arasaacadmin.containers.WorldLocationsView.actions": "Åtgärder",
   "arasaacadmin.containers.WorldLocationsView.addLink": "Lägg till länk",
