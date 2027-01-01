@@ -238,7 +238,7 @@
   "arasaacadmin.containers.SharedActivitiesView.loadError": "Det gick inte att läsa in de delade aktiviteterna",
   "arasaacadmin.containers.SharedActivitiesView.moderatedDismissed": "Rapporter avfärdades av {name} den {date}",
   "arasaacadmin.containers.SharedActivitiesView.moderatedHidden": "Dold av {name} den {date}",
-  "arasaacadmin.containers.SharedActivitiesView.moderatedRestored": "Gjort synlig igen av {name} den {date}",
+  "arasaacadmin.containers.SharedActivitiesView.moderatedRestored": "Visades igen av {name} den {date}",
   "arasaacadmin.containers.SharedActivitiesView.noReason": "(ingen orsak angiven)",
   "arasaacadmin.containers.SharedActivitiesView.open": "Öppna i ARActivities",
   "arasaacadmin.containers.SharedActivitiesView.preview": "Förhandsgranska",
